@@ -1,0 +1,15 @@
+{
+  "query_genes": [
+    "VEGFA",
+    "KDR",
+    "TGFB1"
+  ],
+  "formula_targets": 62,
+  "observed_mean_shortest_path": 2.6129032258064515,
+  "null_mean": 2.7136290322580643,
+  "null_sd": 0.10456416160817739,
+  "zscore": -0.9632918669500963,
+  "empirical_p_closer_than_random": 0.16983016983016982,
+  "n_permutations": 1000,
+  "interpretation": "A negative z score indicates that formula targets are closer to the candidate axis in the CellChatDB PPI than degree-matched random genes."
+}

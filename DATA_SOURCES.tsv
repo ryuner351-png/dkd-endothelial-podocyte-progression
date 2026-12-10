@@ -1,0 +1,14 @@
+resource	layer	analysis_role	accession_or_source	access_url	redistributed_here
+GSE142025	bulk kidney	progression discovery	GSM4217781-GSM4217816	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE142025	no
+GSE30528	bulk glomerular	independent validation	series matrix	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE30528	no
+GSE96804	bulk glomerular	independent validation	series matrix	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE96804	no
+GSE30529	bulk tubulointerstitial	compartment-complementary validation	GSM757014-GSM757035	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE30529	no
+GSE261545	spatial transcriptomics	glomerular spatial compatibility	section and spots	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE261545	no
+GSE307817	spatial FFPE	procurement-confounded boundary	series matrix	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE307817	no
+GSE131882	single-nucleus RNA	primary directional reference	matrix and barcodes	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE131882	no
+GSE209781	single-nucleus RNA	directional replication	matrix and barcodes	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE209781	no
+GSE195460	single-cell RNA	directional sensitivity	matrix and barcodes	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE195460	no
+Sun et al. 2018	pQTL genetics	exploratory MR	OpenGWAS prot-a	https://gwas.mrcieu.ac.uk/	no
+TCMSP 2.3	TCM pharmacology	formula-target annotation	database query	https://tcmsp-e.com/	no
+HERB 2.0	TCM pharmacology	formula-target annotation	database query	http://herb.ac.cn/	no
+ETCM 2.0	TCM pharmacology	formula-target annotation	formula TCMIP-F-F-15917	http://www.tcmip.cn/	no

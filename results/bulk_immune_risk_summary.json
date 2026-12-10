@@ -1,0 +1,711 @@
+{
+  "deconvolution_reference": "GSE131882 Harmony/Leiden cell types with immune subtypes",
+  "cell_types": [
+    "B_Plasma",
+    "CollectingDuct",
+    "DistalTubule",
+    "Endothelial",
+    "Fibroblast",
+    "LoopOfHenle",
+    "Mesangial",
+    "Myeloid",
+    "Podocyte",
+    "ProximalTubule",
+    "T_NK"
+  ],
+  "shared_marker_genes": [
+    "ACTA2",
+    "AQP2",
+    "CD14",
+    "CD3E",
+    "COL1A1",
+    "COL3A1",
+    "CUBN",
+    "DCN",
+    "EGF",
+    "EGFL7",
+    "EMCN",
+    "FLT1",
+    "GNLY",
+    "GPX3",
+    "ITGA8",
+    "JCHAIN",
+    "KDR",
+    "KLRD1",
+    "KRT7",
+    "LRP2",
+    "LUM",
+    "LYZ",
+    "MS4A1",
+    "NKG7",
+    "NPHS1",
+    "NPHS2",
+    "PDGFRB",
+    "PECAM1",
+    "PLA2R1",
+    "PODXL",
+    "PTPRC",
+    "SCNN1G",
+    "SLC12A1",
+    "SLC12A3",
+    "SLC34A1",
+    "TAGLN",
+    "UMOD",
+    "WT1"
+  ],
+  "dataset_qc": {
+    "GSE30528": {
+      "samples_total": 22,
+      "samples_classified": 22,
+      "samples_unclassified": 0,
+      "matrix_samples": 22,
+      "genes_requested": 41,
+      "genes_detected": 41,
+      "missing_genes": [],
+      "group_counts": {
+        "Control": 13,
+        "Disease": 9
+      }
+    },
+    "GSE96804": {
+      "samples_total": 61,
+      "samples_classified": 61,
+      "samples_unclassified": 0,
+      "matrix_samples": 61,
+      "genes_requested": 41,
+      "genes_detected": 41,
+      "missing_genes": [],
+      "group_counts": {
+        "Disease": 41,
+        "Control": 20
+      }
+    },
+    "GSE30529": {
+      "samples_total": 22,
+      "samples_classified": 22,
+      "samples_unclassified": 0,
+      "matrix_samples": 22,
+      "genes_requested": 41,
+      "genes_detected": 41,
+      "missing_genes": [],
+      "group_counts": {
+        "Control": 12,
+        "Disease": 10
+      }
+    },
+    "GSE142025": {
+      "samples_total": 36,
+      "group_counts": {
+        "Advanced": 21,
+        "Control": 9,
+        "Early": 6
+      },
+      "genes_requested": 41,
+      "genes_detected": 41,
+      "missing_genes": []
+    }
+  },
+  "risk_features": [
+    "VEGFA_KDR",
+    "EDN1_EDNRA",
+    "fraction_Myeloid",
+    "fraction_B_Plasma",
+    "fraction_T_NK"
+  ],
+  "risk_coefficients": {
+    "VEGFA_KDR": -1.3734172508932936,
+    "EDN1_EDNRA": -0.01414849724062729,
+    "fraction_Myeloid": -0.10947140202055093,
+    "fraction_B_Plasma": 0.35757056186692165,
+    "fraction_T_NK": -0.2857715706584336
+  },
+  "risk_coefficient_bootstrap": {
+    "VEGFA_KDR": {
+      "bootstrap_median": -1.352437219107135,
+      "bootstrap_ci_low": -1.6773106319521722,
+      "bootstrap_ci_high": -0.8930380239053265,
+      "same_sign_fraction": 1.0
+    },
+    "EDN1_EDNRA": {
+      "bootstrap_median": -0.026145232149428852,
+      "bootstrap_ci_low": -0.3185830853430934,
+      "bootstrap_ci_high": 0.2923568082414772,
+      "same_sign_fraction": 0.538
+    },
+    "fraction_Myeloid": {
+      "bootstrap_median": -0.09835084110796824,
+      "bootstrap_ci_low": -0.2242665687366516,
+      "bootstrap_ci_high": 0.02692191695162599,
+      "same_sign_fraction": 0.932
+    },
+    "fraction_B_Plasma": {
+      "bootstrap_median": 0.3597252796825532,
+      "bootstrap_ci_low": -0.013272998480320618,
+      "bootstrap_ci_high": 0.7079718183616631,
+      "same_sign_fraction": 0.968
+    },
+    "fraction_T_NK": {
+      "bootstrap_median": -0.2675556188482312,
+      "bootstrap_ci_low": -0.5559156600830679,
+      "bootstrap_ci_high": 0.030712576671379783,
+      "same_sign_fraction": 0.964
+    }
+  },
+  "performance": [
+    {
+      "model": "vascular",
+      "dataset": "GSE142025",
+      "validation": "leave-one-out",
+      "auc": 0.9670781893004115,
+      "ci_low": 0.896774193548387,
+      "ci_high": 1.0,
+      "n": 36,
+      "stage_spearman": NaN,
+      "stage_p": NaN
+    },
+    {
+      "model": "vascular",
+      "dataset": "GSE30528",
+      "validation": "external",
+      "auc": 0.9401709401709402,
+      "ci_low": 0.7999218749999999,
+      "ci_high": 1.0,
+      "n": 22,
+      "stage_spearman": NaN,
+      "stage_p": NaN
+    },
+    {
+      "model": "vascular",
+      "dataset": "GSE30529",
+      "validation": "external",
+      "auc": 0.6083333333333333,
+      "ci_low": 0.35895833333333327,
+      "ci_high": 0.8333333333333334,
+      "n": 22,
+      "stage_spearman": NaN,
+      "stage_p": NaN
+    },
+    {
+      "model": "vascular",
+      "dataset": "GSE96804",
+      "validation": "external",
+      "auc": 0.8634146341463415,
+      "ci_low": 0.765208403550163,
+      "ci_high": 0.9452008974837292,
+      "n": 61,
+      "stage_spearman": NaN,
+      "stage_p": NaN
+    },
+    {
+      "model": "immune_deconvolution",
+      "dataset": "GSE142025",
+      "validation": "leave-one-out",
+      "auc": 0.7572016460905349,
+      "ci_low": 0.6009852216748769,
+      "ci_high": 0.9014932266009851,
+      "n": 36,
+      "stage_spearman": NaN,
+      "stage_p": NaN
+    },
+    {
+      "model": "immune_deconvolution",
+      "dataset": "GSE30528",
+      "validation": "external",
+      "auc": 0.8205128205128205,
+      "ci_low": 0.5625,
+      "ci_high": 1.0,
+      "n": 22,
+      "stage_spearman": NaN,
+      "stage_p": NaN
+    },
+    {
+      "model": "immune_deconvolution",
+      "dataset": "GSE30529",
+      "validation": "external",
+      "auc": 0.9083333333333333,
+      "ci_low": 0.75,
+      "ci_high": 1.0,
+      "n": 22,
+      "stage_spearman": NaN,
+      "stage_p": NaN
+    },
+    {
+      "model": "immune_deconvolution",
+      "dataset": "GSE96804",
+      "validation": "external",
+      "auc": 0.7463414634146341,
+      "ci_low": 0.5964217032967033,
+      "ci_high": 0.875,
+      "n": 61,
+      "stage_spearman": NaN,
+      "stage_p": NaN
+    },
+    {
+      "model": "combined_deconvolution",
+      "dataset": "GSE142025",
+      "validation": "leave-one-out",
+      "auc": 0.9588477366255144,
+      "ci_low": 0.8862497763463947,
+      "ci_high": 1.0,
+      "n": 36,
+      "stage_spearman": 0.8073735458378044,
+      "stage_p": 2.689589757300904e-09
+    },
+    {
+      "model": "combined_deconvolution",
+      "dataset": "GSE30528",
+      "validation": "external",
+      "auc": 0.9444444444444444,
+      "ci_low": 0.8047321428571428,
+      "ci_high": 1.0,
+      "n": 22,
+      "stage_spearman": NaN,
+      "stage_p": NaN
+    },
+    {
+      "model": "combined_deconvolution",
+      "dataset": "GSE30529",
+      "validation": "external",
+      "auc": 0.7875000000000001,
+      "ci_low": 0.5743801652892562,
+      "ci_high": 0.9572649572649572,
+      "n": 22,
+      "stage_spearman": NaN,
+      "stage_p": NaN
+    },
+    {
+      "model": "combined_deconvolution",
+      "dataset": "GSE96804",
+      "validation": "external",
+      "auc": 0.8646341463414634,
+      "ci_low": 0.7536218944099379,
+      "ci_high": 0.9466757105943151,
+      "n": 61,
+      "stage_spearman": NaN,
+      "stage_p": NaN
+    },
+    {
+      "model": "immune_marker_score",
+      "dataset": "GSE142025",
+      "validation": "leave-one-out",
+      "auc": 0.7530864197530864,
+      "ci_low": 0.5807692307692308,
+      "ci_high": 0.9012406495165115,
+      "n": 36,
+      "stage_spearman": NaN,
+      "stage_p": NaN
+    },
+    {
+      "model": "immune_marker_score",
+      "dataset": "GSE30528",
+      "validation": "external",
+      "auc": 0.8290598290598291,
+      "ci_low": 0.5726190476190476,
+      "ci_high": 1.0,
+      "n": 22,
+      "stage_spearman": NaN,
+      "stage_p": NaN
+    },
+    {
+      "model": "immune_marker_score",
+      "dataset": "GSE30529",
+      "validation": "external",
+      "auc": 0.9833333333333333,
+      "ci_low": 0.924970238095238,
+      "ci_high": 1.0,
+      "n": 22,
+      "stage_spearman": NaN,
+      "stage_p": NaN
+    },
+    {
+      "model": "immune_marker_score",
+      "dataset": "GSE96804",
+      "validation": "external",
+      "auc": 0.625609756097561,
+      "ci_low": 0.4879461359323789,
+      "ci_high": 0.7647251400560222,
+      "n": 61,
+      "stage_spearman": NaN,
+      "stage_p": NaN
+    },
+    {
+      "model": "combined_marker_score",
+      "dataset": "GSE142025",
+      "validation": "leave-one-out",
+      "auc": 0.9423868312757202,
+      "ci_low": 0.8571428571428571,
+      "ci_high": 1.0,
+      "n": 36,
+      "stage_spearman": NaN,
+      "stage_p": NaN
+    },
+    {
+      "model": "combined_marker_score",
+      "dataset": "GSE30528",
+      "validation": "external",
+      "auc": 0.9358974358974359,
+      "ci_low": 0.7857142857142857,
+      "ci_high": 1.0,
+      "n": 22,
+      "stage_spearman": NaN,
+      "stage_p": NaN
+    },
+    {
+      "model": "combined_marker_score",
+      "dataset": "GSE30529",
+      "validation": "external",
+      "auc": 0.7958333333333334,
+      "ci_low": 0.5726190476190476,
+      "ci_high": 0.966987345041322,
+      "n": 22,
+      "stage_spearman": NaN,
+      "stage_p": NaN
+    },
+    {
+      "model": "combined_marker_score",
+      "dataset": "GSE96804",
+      "validation": "external",
+      "auc": 0.8512195121951219,
+      "ci_low": 0.7440453296703297,
+      "ci_high": 0.9380668640608572,
+      "n": 61,
+      "stage_spearman": NaN,
+      "stage_p": NaN
+    }
+  ],
+  "immune_tests": [
+    {
+      "dataset": "GSE142025",
+      "fraction": "fraction_Myeloid",
+      "control_mean": 0.0,
+      "disease_mean": 0.010824891968906113,
+      "difference": 0.010824891968906113,
+      "hedges_g": 0.4608969866414839,
+      "hedges_g_se": 0.388713917563809,
+      "p_value": 0.1359076776038513,
+      "fdr": 0.1359076776038513
+    },
+    {
+      "dataset": "GSE142025",
+      "fraction": "fraction_T_NK",
+      "control_mean": 0.06395644688330858,
+      "disease_mean": 0.10434321886788264,
+      "difference": 0.04038677198457406,
+      "hedges_g": 0.6896048526663274,
+      "hedges_g_se": 0.3933866757524334,
+      "p_value": 0.09285560679593724,
+      "fdr": 0.1114267281551247
+    },
+    {
+      "dataset": "GSE142025",
+      "fraction": "fraction_B_Plasma",
+      "control_mean": 0.045881414685248076,
+      "disease_mean": 0.1174295887076607,
+      "difference": 0.07154817402241262,
+      "hedges_g": 1.2141995592069743,
+      "hedges_g_se": 0.4106388524848453,
+      "p_value": 0.0032704419942868805,
+      "fdr": 0.013724753754008072
+    },
+    {
+      "dataset": "GSE142025",
+      "fraction": "marker_Myeloid",
+      "control_mean": -0.8056842961267453,
+      "disease_mean": 0.26856143204224714,
+      "difference": 1.0742457281689926,
+      "hedges_g": 1.184281134937329,
+      "hedges_g_se": 0.4094235187233643,
+      "p_value": 0.006862376877004036,
+      "fdr": 0.013724753754008072
+    },
+    {
+      "dataset": "GSE142025",
+      "fraction": "marker_T_NK",
+      "control_mean": -0.5269667329778112,
+      "disease_mean": 0.17565557765927,
+      "difference": 0.7026223106370811,
+      "hedges_g": 0.7734701226691718,
+      "hedges_g_se": 0.39554678570950175,
+      "p_value": 0.07343425157600256,
+      "fdr": 0.11015137736400384
+    },
+    {
+      "dataset": "GSE142025",
+      "fraction": "marker_B_Plasma",
+      "control_mean": -0.7263546755066814,
+      "disease_mean": 0.24211822516889317,
+      "difference": 0.9684729006755746,
+      "hedges_g": 1.121993268571696,
+      "hedges_g_se": 0.4069796534872417,
+      "p_value": 0.005494489176079636,
+      "fdr": 0.013724753754008072
+    },
+    {
+      "dataset": "GSE30528",
+      "fraction": "fraction_Myeloid",
+      "control_mean": 0.0,
+      "disease_mean": 0.04278619996305358,
+      "difference": 0.04278619996305358,
+      "hedges_g": 1.2022285832152133,
+      "hedges_g_se": 0.4699820557455536,
+      "p_value": 0.011391955394553864,
+      "fdr": 0.024498283645185873
+    },
+    {
+      "dataset": "GSE30528",
+      "fraction": "fraction_T_NK",
+      "control_mean": 0.06412015514717545,
+      "disease_mean": 0.08782632979317712,
+      "difference": 0.023706174646001665,
+      "hedges_g": 0.3984968197559364,
+      "hedges_g_se": 0.4377707990194046,
+      "p_value": 0.6401805361005117,
+      "fdr": 0.6401805361005117
+    },
+    {
+      "dataset": "GSE30528",
+      "fraction": "fraction_B_Plasma",
+      "control_mean": 0.03120519519721255,
+      "disease_mean": 0.1067545983205249,
+      "difference": 0.07554940312331235,
+      "hedges_g": 1.5793514197199774,
+      "hedges_g_se": 0.49469584733899835,
+      "p_value": 0.012249141822592936,
+      "fdr": 0.024498283645185873
+    },
+    {
+      "dataset": "GSE30528",
+      "fraction": "marker_Myeloid",
+      "control_mean": -0.39574962700332544,
+      "disease_mean": 0.5716383501159145,
+      "difference": 0.96738797711924,
+      "hedges_g": 1.2293425786535521,
+      "hedges_g_se": 0.47157346504680087,
+      "p_value": 0.019427125606456697,
+      "fdr": 0.029140688409685048
+    },
+    {
+      "dataset": "GSE30528",
+      "fraction": "marker_T_NK",
+      "control_mean": -0.1780368654965342,
+      "disease_mean": 0.2571643612727716,
+      "difference": 0.4352012267693058,
+      "hedges_g": 0.5731161602740221,
+      "hedges_g_se": 0.4421529560177808,
+      "p_value": 0.42293676385905665,
+      "fdr": 0.5075241166308679
+    },
+    {
+      "dataset": "GSE30528",
+      "fraction": "marker_B_Plasma",
+      "control_mean": -0.4444260089963619,
+      "disease_mean": 0.6419486796614117,
+      "difference": 1.0863746886577736,
+      "hedges_g": 1.642003673665436,
+      "hedges_g_se": 0.4993104412777472,
+      "p_value": 0.0033008726972586534,
+      "fdr": 0.01980523618355192
+    },
+    {
+      "dataset": "GSE30529",
+      "fraction": "fraction_Myeloid",
+      "control_mean": 0.0,
+      "disease_mean": 0.008929769495200492,
+      "difference": 0.008929769495200492,
+      "hedges_g": 0.7457063395477967,
+      "hedges_g_se": 0.4426866481421973,
+      "p_value": 0.05321598010000838,
+      "fdr": 0.07982397015001257
+    },
+    {
+      "dataset": "GSE30529",
+      "fraction": "fraction_T_NK",
+      "control_mean": 0.07504665977674999,
+      "disease_mean": 0.07153745777924433,
+      "difference": -0.003509201997505651,
+      "hedges_g": -0.05406038207184179,
+      "hedges_g_se": 0.42825197530660564,
+      "p_value": 0.6681281952781664,
+      "fdr": 0.8017538343337997
+    },
+    {
+      "dataset": "GSE30529",
+      "fraction": "fraction_B_Plasma",
+      "control_mean": 0.04302399792298702,
+      "disease_mean": 0.1359149305126171,
+      "difference": 0.09289093258963008,
+      "hedges_g": 1.5293443094830792,
+      "hedges_g_se": 0.48630239104563655,
+      "p_value": 0.0021685684190888687,
+      "fdr": 0.006505705257266606
+    },
+    {
+      "dataset": "GSE30529",
+      "fraction": "marker_Myeloid",
+      "control_mean": -0.6664262026759616,
+      "disease_mean": 0.799711443211154,
+      "difference": 1.4661376458871156,
+      "hedges_g": 2.6000301873915226,
+      "hedges_g_se": 0.580493983251527,
+      "p_value": 0.0001497777089198701,
+      "fdr": 0.0008986662535192206
+    },
+    {
+      "dataset": "GSE30529",
+      "fraction": "marker_T_NK",
+      "control_mean": -0.08289673755728348,
+      "disease_mean": 0.09947608506874014,
+      "difference": 0.1823728226260236,
+      "hedges_g": 0.1954737567475044,
+      "hedges_g_se": 0.4291873043175388,
+      "p_value": 0.9736992897368464,
+      "fdr": 0.9736992897368464
+    },
+    {
+      "dataset": "GSE30529",
+      "fraction": "marker_B_Plasma",
+      "control_mean": -0.32119520753438435,
+      "disease_mean": 0.385434249041261,
+      "difference": 0.7066294565756454,
+      "hedges_g": 0.9503836446066505,
+      "hedges_g_se": 0.4515099852566055,
+      "p_value": 0.04431379228316605,
+      "fdr": 0.07982397015001257
+    },
+    {
+      "dataset": "GSE96804",
+      "fraction": "fraction_Myeloid",
+      "control_mean": 0.0,
+      "disease_mean": 0.007100402550446038,
+      "difference": 0.007100402550446038,
+      "hedges_g": 0.36743066966588395,
+      "hedges_g_se": 0.2747668915601226,
+      "p_value": 0.10992823385282101,
+      "fdr": 0.21985646770564202
+    },
+    {
+      "dataset": "GSE96804",
+      "fraction": "fraction_T_NK",
+      "control_mean": 0.08677958784099057,
+      "disease_mean": 0.0772723951112813,
+      "difference": -0.009507192729709277,
+      "hedges_g": -0.22011006302465103,
+      "hedges_g_se": 0.27347278157400223,
+      "p_value": 0.8117779545497519,
+      "fdr": 0.932659856866224
+    },
+    {
+      "dataset": "GSE96804",
+      "fraction": "fraction_B_Plasma",
+      "control_mean": 0.04707548559484307,
+      "disease_mean": 0.09765460526415498,
+      "difference": 0.05057911966931191,
+      "hedges_g": 0.8377630650816359,
+      "hedges_g_se": 0.2830955453221585,
+      "p_value": 0.001963298617755595,
+      "fdr": 0.011779791706533569
+    },
+    {
+      "dataset": "GSE96804",
+      "fraction": "marker_Myeloid",
+      "control_mean": -0.07370192032800651,
+      "disease_mean": 0.035952156257563046,
+      "difference": 0.10965407658556955,
+      "hedges_g": 0.11630101435197998,
+      "hedges_g_se": 0.2729489185687372,
+      "p_value": 0.932659856866224,
+      "fdr": 0.932659856866224
+    },
+    {
+      "dataset": "GSE96804",
+      "fraction": "marker_T_NK",
+      "control_mean": 0.25917492479682824,
+      "disease_mean": -0.12642679258381742,
+      "difference": -0.38560171738064564,
+      "hedges_g": -0.5415030499440338,
+      "hedges_g_se": 0.2771168202087203,
+      "p_value": 0.22780656803862576,
+      "fdr": 0.34170985205793863
+    },
+    {
+      "dataset": "GSE96804",
+      "fraction": "marker_B_Plasma",
+      "control_mean": -0.4110264216238896,
+      "disease_mean": 0.20050069347506794,
+      "difference": 0.6115271150989575,
+      "hedges_g": 0.6953490684988318,
+      "hedges_g_se": 0.27991685069782446,
+      "p_value": 0.012540605857090345,
+      "fdr": 0.03762181757127103
+    }
+  ],
+  "immune_random_effects": [
+    {
+      "fraction": "fraction_B_Plasma",
+      "cohorts": "GSE142025;GSE30528;GSE30529;GSE96804",
+      "k": 4,
+      "pooled_effect": 1.1441332462928544,
+      "pooled_se": 0.19344577578382036,
+      "ci_low": 0.7649795257565666,
+      "ci_high": 1.5232869668291422,
+      "tau2": 0.0,
+      "i2": 0.0
+    },
+    {
+      "fraction": "fraction_Myeloid",
+      "cohorts": "GSE142025;GSE30528;GSE30529;GSE96804",
+      "k": 4,
+      "pooled_effect": 0.5819907296413847,
+      "pooled_se": 0.18413411755456066,
+      "ci_low": 0.22108785923444574,
+      "ci_high": 0.9428936000483236,
+      "tau2": 0.0,
+      "i2": 0.0
+    },
+    {
+      "fraction": "fraction_T_NK",
+      "cohorts": "GSE142025;GSE30528;GSE30529;GSE96804",
+      "k": 4,
+      "pooled_effect": 0.1444431887783325,
+      "pooled_se": 0.22058350530334062,
+      "ci_low": -0.28790048161621506,
+      "ci_high": 0.5767868591728801,
+      "tau2": 0.05647267598974083,
+      "i2": 0.2872202736883156
+    },
+    {
+      "fraction": "marker_B_Plasma",
+      "cohorts": "GSE142025;GSE30528;GSE30529;GSE96804",
+      "k": 4,
+      "pooled_effect": 0.9704182335424434,
+      "pooled_se": 0.18994629226183826,
+      "ci_low": 0.5981235007092405,
+      "ci_high": 1.3427129663756463,
+      "tau2": 0.0,
+      "i2": 0.0
+    },
+    {
+      "fraction": "marker_Myeloid",
+      "cohorts": "GSE142025;GSE30528;GSE30529;GSE96804",
+      "k": 4,
+      "pooled_effect": 1.2029498425829315,
+      "pooled_se": 0.5035940651069437,
+      "ci_low": 0.2159054749733218,
+      "ci_high": 2.189994210192541,
+      "tau2": 0.8228045876596135,
+      "i2": 0.8294865411501605
+    },
+    {
+      "fraction": "marker_T_NK",
+      "cohorts": "GSE142025;GSE30528;GSE30529;GSE96804",
+      "k": 4,
+      "pooled_effect": 0.20407734871562527,
+      "pooled_se": 0.3362507628210266,
+      "ci_low": -0.45497414641358686,
+      "ci_high": 0.8631288438448375,
+      "tau2": 0.3041859463868813,
+      "i2": 0.6812263023233855
+    }
+  ],
+  "interpretation_boundary": "The risk score is a cross-sectional progression-associated disease score, not a validated time-to-event prognostic model. GSE30529 is a tubulointerstitial cohort and provides compartment-complementary rather than glomerular validation. Deconvolution is marker-constrained, reference-based NNLS, not a transcriptome-wide cell-fraction estimator."
+}

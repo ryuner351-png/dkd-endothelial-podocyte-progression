@@ -1,0 +1,173 @@
+{
+  "cells_after_qc": 27651,
+  "clusters_at_resolution_1": 26,
+  "rescued_podocytes": 1288,
+  "cluster_stability": [
+    {
+      "resolution_a": 0.8,
+      "resolution_b": 1.0,
+      "adjusted_rand_index": 0.866557471072209
+    },
+    {
+      "resolution_a": 1.0,
+      "resolution_b": 1.2,
+      "adjusted_rand_index": 0.7534749308552713
+    },
+    {
+      "resolution_a": 0.8,
+      "resolution_b": 1.2,
+      "adjusted_rand_index": 0.6748281395497016
+    }
+  ],
+  "cell_type_counts_marker_only": {
+    "ProximalTubule": 7773,
+    "CollectingDuct": 5422,
+    "LoopOfHenle": 4217,
+    "DistalTubule": 3312,
+    "Immune": 2424,
+    "Fibroblast": 1428,
+    "Podocyte": 1384,
+    "Endothelial": 1162,
+    "Mesangial": 529
+  },
+  "cell_type_counts_with_rescue": {
+    "ProximalTubule": 7666,
+    "CollectingDuct": 5348,
+    "LoopOfHenle": 4177,
+    "DistalTubule": 3282,
+    "Immune": 2385,
+    "Podocyte": 1739,
+    "Fibroblast": 1417,
+    "Endothelial": 1151,
+    "Mesangial": 486
+  },
+  "direction_sensitivity": [
+    {
+      "variant": "Harmony_Leiden_marker_only",
+      "metric": "VEGFA_KDR_direction_index",
+      "n_control": 3,
+      "n_dkd": 3,
+      "control_mean": 0.9944015460053178,
+      "dkd_mean": 0.9968191237455192,
+      "difference": 0.0024175777402013487,
+      "ci_low": -0.004105710124361561,
+      "ci_high": 0.012676386158808506,
+      "ci_method": "BCa"
+    },
+    {
+      "variant": "Harmony_Leiden_marker_only",
+      "metric": "VEGFA_FLT1_direction_index",
+      "n_control": 3,
+      "n_dkd": 3,
+      "control_mean": 0.9885451069979144,
+      "dkd_mean": 0.9822822748622112,
+      "difference": -0.006262832135703222,
+      "ci_low": -0.021511633998349766,
+      "ci_high": 0.0055038073269657595,
+      "ci_method": "BCa"
+    },
+    {
+      "variant": "Harmony_Leiden_marker_only",
+      "metric": "FGF1_FGFR3_direction_index",
+      "n_control": 3,
+      "n_dkd": 3,
+      "control_mean": 0.9397620368687435,
+      "dkd_mean": 0.9508874996733087,
+      "difference": 0.011125462804565167,
+      "ci_low": -0.06214346772941859,
+      "ci_high": 0.08424003695297677,
+      "ci_method": "BCa"
+    },
+    {
+      "variant": "Harmony_Leiden_marker_only",
+      "metric": "EDN1_EDNRA_direction_index",
+      "n_control": 3,
+      "n_dkd": 3,
+      "control_mean": -0.6457764709689295,
+      "dkd_mean": -0.7135088731401814,
+      "difference": -0.06773240217125187,
+      "ci_low": -0.7712124355851805,
+      "ci_high": 0.42250207373856064,
+      "ci_method": "BCa"
+    },
+    {
+      "variant": "Harmony_Leiden_marker_only",
+      "metric": "SEMA6A_PLXNA2_direction_index",
+      "n_control": 3,
+      "n_dkd": 3,
+      "control_mean": -0.12291290163695594,
+      "dkd_mean": 0.04288037044072266,
+      "difference": 0.1657932720776786,
+      "ci_low": -0.33341883295133506,
+      "ci_high": 0.6518958167025516,
+      "ci_method": "BCa"
+    },
+    {
+      "variant": "Harmony_Leiden_with_podocyte_rescue",
+      "metric": "VEGFA_KDR_direction_index",
+      "n_control": 3,
+      "n_dkd": 3,
+      "control_mean": 0.9909145712659182,
+      "dkd_mean": 0.9909616945066935,
+      "difference": 4.712324077527086e-05,
+      "ci_low": -0.009450974950819702,
+      "ci_high": 0.01524257004813745,
+      "ci_method": "BCa"
+    },
+    {
+      "variant": "Harmony_Leiden_with_podocyte_rescue",
+      "metric": "VEGFA_FLT1_direction_index",
+      "n_control": 3,
+      "n_dkd": 3,
+      "control_mean": 0.9841737365617509,
+      "dkd_mean": 0.9792456091359281,
+      "difference": -0.004928127425822826,
+      "ci_low": -0.022606516727335713,
+      "ci_high": 0.012282152223582199,
+      "ci_method": "BCa"
+    },
+    {
+      "variant": "Harmony_Leiden_with_podocyte_rescue",
+      "metric": "FGF1_FGFR3_direction_index",
+      "n_control": 3,
+      "n_dkd": 3,
+      "control_mean": 0.8987686089374184,
+      "dkd_mean": 0.9326042452113729,
+      "difference": 0.03383563627395447,
+      "ci_low": -0.09178255512433686,
+      "ci_high": 0.1650391494797272,
+      "ci_method": "BCa"
+    },
+    {
+      "variant": "Harmony_Leiden_with_podocyte_rescue",
+      "metric": "EDN1_EDNRA_direction_index",
+      "n_control": 3,
+      "n_dkd": 3,
+      "control_mean": -0.6374328009382041,
+      "dkd_mean": -0.8262535407995347,
+      "difference": -0.18882073986133063,
+      "ci_low": -0.8946422055768846,
+      "ci_high": 0.20152133475733613,
+      "ci_method": "BCa"
+    },
+    {
+      "variant": "Harmony_Leiden_with_podocyte_rescue",
+      "metric": "SEMA6A_PLXNA2_direction_index",
+      "n_control": 3,
+      "n_dkd": 3,
+      "control_mean": -0.13523306682954733,
+      "dkd_mean": 0.06860036715966991,
+      "difference": 0.20383343398921724,
+      "ci_low": -0.20900373298375896,
+      "ci_high": 0.6166706009621934,
+      "ci_method": "BCa"
+    }
+  ],
+  "methods": [
+    "Harmony integration on 30 TruncatedSVD components with sample as batch.",
+    "15-nearest-neighbor graph followed by Leiden clustering at resolution 0.8, 1.0 and 1.2.",
+    "Cluster annotation uses marker-gene z scores across clusters.",
+    "Podocyte rescue sensitivity requires at least two of NPHS1, NPHS2, WT1 and PLA2R1.",
+    "Direction differences use 5,000-resample BCa bootstrap with percentile fallback."
+  ]
+}

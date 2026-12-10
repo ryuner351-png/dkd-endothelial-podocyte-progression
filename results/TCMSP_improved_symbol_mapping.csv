@@ -1,0 +1,259 @@
+﻿target_name,symbol,mapping_status,confidence
+26S proteasome non-ATPase regulatory subunit 3,UNMAPPED,unmapped,none
+3 beta-hydroxysteroid dehydrogenase/Delta 5-->4-isomerase type 1,UNMAPPED,unmapped,none
+3 beta-hydroxysteroid dehydrogenase/Delta 5-->4-isomerase type 2,UNMAPPED,unmapped,none
+5-hydroxytryptamine 2A receptor,UNMAPPED,unmapped,none
+5-hydroxytryptamine receptor 3A,HTR3A,hgnc_exact_name_or_alias,high
+72 kDa type IV collagenase,UNMAPPED,unmapped,none
+78 kDa glucose-regulated protein,UNMAPPED,unmapped,none
+"ATP synthase subunit beta, mitochondrial",UNMAPPED,unmapped,none
+ATP-binding cassette sub-family G member 2,UNMAPPED,unmapped,none
+Acetyl-CoA carboxylase 1,ACACA,hgnc_exact_name_or_alias,high
+Acetylcholinesterase,ACHE,prior_top_hit,low
+Activator of 90 kDa heat shock protein ATPase homolog 1,UNMAPPED,unmapped,none
+Adenylate cyclase type 2,UNMAPPED,unmapped,none
+Alcohol dehydrogenase 1B,ADH1B,prior_top_hit,low
+Alcohol dehydrogenase 1C,ADH1C,prior_top_hit,low
+Aldo-keto reductase family 1 member C3,AKR1C3,hgnc_exact_name_or_alias,high
+Aldose reductase,AKR1B1,hgnc_exact_name_or_alias,high
+Alpha-1A adrenergic receptor,UNMAPPED,unmapped,none
+Alpha-1B adrenergic receptor,UNMAPPED,unmapped,none
+Alpha-1D adrenergic receptor,UNMAPPED,unmapped,none
+Alpha-2A adrenergic receptor,ADRA2A,hgnc_exact_name_or_alias,high
+Alpha-2C adrenergic receptor,UNMAPPED,unmapped,none
+Amine oxidase [flavin-containing] A,UNMAPPED,unmapped,none
+Amine oxidase [flavin-containing] B,UNMAPPED,unmapped,none
+Amyloid beta A4 protein,UNMAPPED,unmapped,none
+Androgen receptor,AR,hgnc_exact_name_or_alias,high
+Antileukoproteinase,SLPI,hgnc_exact_name_or_alias,high
+Apolipoprotein D,APOD,hgnc_exact_name_or_alias,high
+Apoptosis regulator BAX,UNMAPPED,unmapped,none
+Apoptosis regulator Bcl-2,UNMAPPED,unmapped,none
+"Arachidonate 12-lipoxygenase, 12S-type",ALOX12,prior_top_hit,low
+Arachidonate 5-lipoxygenase,ALOX5,hgnc_exact_name_or_alias,high
+Aryl hydrocarbon receptor,AHR,hgnc_exact_name_or_alias,high
+Baculoviral IAP repeat-containing protein 4,UNMAPPED,unmapped,none
+Baculoviral IAP repeat-containing protein 5,UNMAPPED,unmapped,none
+Bcl-2-like protein 1,UNMAPPED,unmapped,none
+Beta-1 adrenergic receptor,UNMAPPED,unmapped,none
+Beta-2 adrenergic receptor,UNMAPPED,unmapped,none
+Beta-lactamase,MBLAC2,prior_top_hit,low
+C-C motif chemokine 2,UNMAPPED,unmapped,none
+C-X-C motif chemokine 10,UNMAPPED,unmapped,none
+C-X-C motif chemokine 11,UNMAPPED,unmapped,none
+C-X-C motif chemokine 2,UNMAPPED,unmapped,none
+C-reactive protein,CRP,hgnc_exact_name_or_alias,high
+CD40 ligand,CD40LG,hgnc_exact_name_or_alias,high
+"CGMP-inhibited 3',5'-cyclic phosphodiesterase A",UNMAPPED,unmapped,none
+Calcium-activated potassium channel subunit alpha 1,UNMAPPED,unmapped,none
+Calmodulin,CALM1,prior_top_hit,low
+Carbonic anhydrase II,CA2,hgnc_exact_name_or_alias,high
+Caspase-3,CASP3,prior_top_hit,low
+Caspase-7,CASP7,hgnc_exact_name_or_alias,high
+Caspase-8,CASP8,hgnc_exact_name_or_alias,high
+Caspase-9,CASP9,hgnc_exact_name_or_alias,high
+Catalase,CAT,hgnc_exact_name_or_alias,high
+Catenin beta-1,CTNNB1,hgnc_exact_name_or_alias,high
+Cathepsin D,CTSD,hgnc_exact_name_or_alias,high
+Caveolin-1,CAV1,hgnc_exact_name_or_alias,high
+Cell division control protein 2 homolog,UNMAPPED,unmapped,none
+Cell division protein kinase 2,UNMAPPED,unmapped,none
+Cell division protein kinase 4,UNMAPPED,unmapped,none
+Cellular tumor antigen p53,UNMAPPED,unmapped,none
+Chitin synthase 2,UNMAPPED,unmapped,none
+Chymotrypsinogen B,UNMAPPED,unmapped,none
+Claudin-4,CLDN4,hgnc_exact_name_or_alias,high
+Coagulation factor VII,F7,hgnc_exact_name_or_alias,high
+Coagulation factor Xa,UNMAPPED,unmapped,none
+Collagen alpha-1(I) chain,LOC124906817,prior_exact_name,high
+Collagen alpha-1(III) chain,LOC124900217,prior_exact_name,high
+Cyclin-A2,CCNA2,hgnc_exact_name_or_alias,high
+Cyclin-dependent kinase inhibitor 1,UNMAPPED,unmapped,none
+"Cyclin-dependent kinase inhibitor 2A, isoforms 1/2/3",UNMAPPED,unmapped,none
+Cytochrome P450 1A1,UNMAPPED,unmapped,none
+Cytochrome P450 1A2,UNMAPPED,unmapped,none
+Cytochrome P450 1B1,UNMAPPED,unmapped,none
+Cytochrome P450 2B1,UNMAPPED,unmapped,none
+Cytochrome P450 3A4,UNMAPPED,unmapped,none
+Cytochrome P450-cam,UNMAPPED,unmapped,none
+Cytochrome c,CYCS,prior_top_hit,low
+DDB1- and CUL4-associated factor 5,DCAF5,hgnc_exact_name_or_alias,high
+DNA gyrase subunit B,UNMAPPED,unmapped,none
+DNA topoisomerase 1,UNMAPPED,unmapped,none
+DNA topoisomerase 2-alpha,UNMAPPED,unmapped,none
+DNA topoisomerase II,TOP2A,prior_top_hit,low
+Delta-type opioid receptor,UNMAPPED,unmapped,none
+Dipeptidyl peptidase IV,UNMAPPED,unmapped,none
+Dopamine D1 receptor,DRD1,hgnc_exact_name_or_alias,high
+Dual oxidase 2,DUOX2,hgnc_exact_name_or_alias,high
+E-selectin,UNMAPPED,unmapped,none
+E3 ubiquitin-protein ligase Mdm2,UNMAPPED,unmapped,none
+ETS domain-containing protein Elk-1,UNMAPPED,unmapped,none
+Egl nine homolog 1,UNMAPPED,unmapped,none
+Epidermal growth factor receptor,EGFR,hgnc_exact_name_or_alias,high
+Estrogen receptor,ESR1,prior_top_hit,low
+Estrogen receptor beta,ESR2,hgnc_exact_name_or_alias,high
+Estrogen sulfotransferase,UNMAPPED,unmapped,none
+Eukaryotic translation initiation factor 6,EIF6,hgnc_exact_name_or_alias,high
+"Fatty acid-binding protein, epidermal",UNMAPPED,unmapped,none
+Fos-related antigen 1,UNMAPPED,unmapped,none
+Fos-related antigen 2,UNMAPPED,unmapped,none
+G1/S-specific cyclin-D1,CCND1,hgnc_exact_name_or_alias,high
+G2/mitotic-specific cyclin-B1,CCNB1,hgnc_exact_name_or_alias,high
+Gamma-aminobutyric acid receptor subunit alpha-1,UNMAPPED,unmapped,none
+Gamma-aminobutyric-acid receptor alpha-2 subunit,UNMAPPED,unmapped,none
+Gamma-aminobutyric-acid receptor alpha-3 subunit,UNMAPPED,unmapped,none
+Gamma-aminobutyric-acid receptor alpha-5 subunit,UNMAPPED,unmapped,none
+Gamma-aminobutyric-acid receptor subunit alpha-6,UNMAPPED,unmapped,none
+Gap junction alpha-1 protein,UNMAPPED,unmapped,none
+Glucocorticoid receptor,NR3C1,hgnc_exact_name_or_alias,high
+Glutamate receptor 2,GRIA2,hgnc_exact_name_or_alias,high
+Glutathione S-transferase A1,GSTA1,hgnc_exact_name_or_alias,high
+Glutathione S-transferase A2,GSTA2,hgnc_exact_name_or_alias,high
+Glutathione S-transferase Mu 1,GSTM1,hgnc_exact_name_or_alias,high
+Glutathione S-transferase Mu 2,GSTM2,hgnc_exact_name_or_alias,high
+Glutathione S-transferase P,UNMAPPED,unmapped,none
+"Glycogen phosphorylase, muscle form",UNMAPPED,unmapped,none
+Glycogen synthase kinase-3 beta,GSK3B,hgnc_exact_name_or_alias,high
+Heat shock factor protein 1,UNMAPPED,unmapped,none
+Heat shock protein HSP 90,UNMAPPED,unmapped,none
+Heat shock protein beta-1,UNMAPPED,unmapped,none
+Heme oxygenase 1,HMOX1,hgnc_exact_name_or_alias,high
+Hepatocyte growth factor receptor,MET,hgnc_exact_name_or_alias,high
+Hexokinase-2,HK2,hgnc_exact_name_or_alias,high
+Homeobox protein Nkx-3.1,UNMAPPED,unmapped,none
+Hyaluronan synthase 2,HAS2,hgnc_exact_name_or_alias,high
+Hypoxia-inducible factor 1-alpha,UNMAPPED,unmapped,none
+Ig gamma-1 chain C region,UNMAPPED,unmapped,none
+Induced myeloid leukemia cell differentiation protein Mcl-1,UNMAPPED,unmapped,none
+Inhibitor of nuclear factor kappa-B kinase subunit alpha,CHUK,hgnc_exact_name_or_alias,high
+Inhibitor of nuclear factor kappa-B kinase subunit beta,IKBKB,hgnc_exact_name_or_alias,high
+Insulin receptor,INSR,hgnc_exact_name_or_alias,high
+Insulin-like growth factor II,UNMAPPED,unmapped,none
+Insulin-like growth factor-binding protein 3,IGFBP3,hgnc_exact_name_or_alias,high
+Intercellular adhesion molecule 1,ICAM1,hgnc_exact_name_or_alias,high
+Interferon gamma,IFNG,hgnc_exact_name_or_alias,high
+Interferon regulatory factor 1,IRF1,hgnc_exact_name_or_alias,high
+Interleukin-1 alpha,IL1A,hgnc_exact_name_or_alias,high
+Interleukin-1 beta,IL1B,hgnc_exact_name_or_alias,high
+Interleukin-10,IL10,hgnc_exact_name_or_alias,high
+Interleukin-2,IL2,hgnc_exact_name_or_alias,high
+Interleukin-4,IL4,hgnc_exact_name_or_alias,high
+Interleukin-6,IL6,hgnc_exact_name_or_alias,high
+Interleukin-8,CXCL8,hgnc_exact_name_or_alias,high
+Interstitial collagenase,MMP1,hgnc_exact_name_or_alias,high
+Kinetochore protein Nuf2,UNMAPPED,unmapped,none
+Leukotriene A-4 hydrolase,UNMAPPED,unmapped,none
+Lipopolysaccharide-binding protein,LBP,hgnc_exact_name_or_alias,high
+Lysozyme,LYZ,hgnc_exact_name_or_alias,high
+"Maltase-glucoamylase, intestinal",UNMAPPED,unmapped,none
+Matrix metalloproteinase-9,UNMAPPED,unmapped,none
+Microtubule-associated protein 2,MAP2,hgnc_exact_name_or_alias,high
+Mineralocorticoid receptor,NR3C2,hgnc_exact_name_or_alias,high
+Mitogen-activated protein kinase 1,MAPK1,hgnc_exact_name_or_alias,high
+Mitogen-activated protein kinase 14,MAPK14,hgnc_exact_name_or_alias,high
+Mitogen-activated protein kinase 8,MAPK8,hgnc_exact_name_or_alias,high
+Monocyte differentiation antigen CD14,UNMAPPED,unmapped,none
+Mu-type opioid receptor,UNMAPPED,unmapped,none
+Muscarinic acetylcholine receptor M1,UNMAPPED,unmapped,none
+Muscarinic acetylcholine receptor M2,UNMAPPED,unmapped,none
+Muscarinic acetylcholine receptor M3,UNMAPPED,unmapped,none
+Muscarinic acetylcholine receptor M4,UNMAPPED,unmapped,none
+Muscarinic acetylcholine receptor M5,UNMAPPED,unmapped,none
+Myc proto-oncogene protein,UNMAPPED,unmapped,none
+Myeloperoxidase,MPO,hgnc_exact_name_or_alias,high
+NAD(P)H dehydrogenase [quinone] 1,UNMAPPED,unmapped,none
+NAD-dependent deacetylase sirtuin-1,UNMAPPED,unmapped,none
+NADH-ubiquinone oxidoreductase chain 6,MT-ND6,hgnc_exact_name_or_alias,high
+NADPH oxidase 5,NOX5,hgnc_exact_name_or_alias,high
+NADPH--cytochrome P450 reductase,UNMAPPED,unmapped,none
+NF-kappa-B inhibitor alpha,NFKBIA,hgnc_exact_name_or_alias,high
+"Neuronal acetylcholine receptor protein, alpha-7 chain",UNMAPPED,unmapped,none
+Neuronal acetylcholine receptor subunit alpha-2,UNMAPPED,unmapped,none
+Neutrophil cytosol factor 1,UNMAPPED,unmapped,none
+Nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase,UNMAPPED,unmapped,none
+"Nitric oxide synthase, endothelial",UNMAPPED,unmapped,none
+"Nitric oxide synthase, inducible",UNMAPPED,unmapped,none
+"Nitric-oxide synthase, endothelial",UNMAPPED,unmapped,none
+Nuclear factor erythroid 2-related factor 2,UNMAPPED,unmapped,none
+"Nuclear factor of activated T-cells, cytoplasmic 1",UNMAPPED,unmapped,none
+Nuclear receptor coactivator 1,NCOA1,hgnc_exact_name_or_alias,high
+Nuclear receptor coactivator 2,NCOA2,hgnc_exact_name_or_alias,high
+Nuclear receptor subfamily 1 group I member 2,NR1I2,hgnc_exact_name_or_alias,high
+Nuclear receptor subfamily 1 group I member 3,NR1I3,hgnc_exact_name_or_alias,high
+Ornithine decarboxylase,ODC1,hgnc_exact_name_or_alias,high
+Osteopontin,SPP1,hgnc_exact_name_or_alias,high
+Oxidized low-density lipoprotein receptor 1,OLR1,hgnc_exact_name_or_alias,high
+Peroxidase C1A,UNMAPPED,unmapped,none
+Peroxisome proliferator activated receptor delta,PPARD,hgnc_exact_name_or_alias,high
+Peroxisome proliferator activated receptor gamma,PPARG,prior_exact_name,high
+Peroxisome proliferator-activated receptor alpha,PPARA,hgnc_exact_name_or_alias,high
+Peroxisome proliferator-activated receptor delta,PPARD,hgnc_exact_name_or_alias,high
+Peroxisome proliferator-activated receptor gamma,PPARG,prior_top_hit,low
+"Phosphatidylinositol-3,4,5-trisphosphate 3-phosphatase and dual-specificity protein phosphatase PTEN",UNMAPPED,unmapped,none
+"Phosphatidylinositol-4,5-bisphosphate 3-kinase catalytic subunit, gamma isoform",UNMAPPED,unmapped,none
+Plasminogen activator inhibitor 1,UNMAPPED,unmapped,none
+Poly [ADP-ribose] polymerase 1,PARP1,hgnc_exact_name_or_alias,high
+Potassium voltage-gated channel subfamily H member 2,KCNH2,hgnc_exact_name_or_alias,high
+Pro-epidermal growth factor,EGF,hgnc_exact_name_or_alias,high
+Probable E3 ubiquitin-protein ligase HERC5,UNMAPPED,unmapped,none
+Procollagen C-endopeptidase enhancer 1,UNMAPPED,unmapped,none
+Progesterone receptor,PGR,hgnc_exact_name_or_alias,high
+Proliferating cell nuclear antigen,PCNA,hgnc_exact_name_or_alias,high
+Prostaglandin E synthase,PTGES,hgnc_exact_name_or_alias,high
+Prostaglandin E2 receptor EP3 subtype,UNMAPPED,unmapped,none
+Prostaglandin G/H synthase 1,UNMAPPED,unmapped,none
+Prostaglandin G/H synthase 2,PTGS2,hgnc_exact_name_or_alias,high
+Prostatic acid phosphatase,ACP3,hgnc_exact_name_or_alias,high
+Protein CBFA2T1,UNMAPPED,unmapped,none
+Protein kinase C alpha type,UNMAPPED,unmapped,none
+Protein kinase C beta type,UNMAPPED,unmapped,none
+Proto-oncogene c-Fos,UNMAPPED,unmapped,none
+Proto-oncogene serine/threonine-protein kinase Pim-1,UNMAPPED,unmapped,none
+Puromycin-sensitive aminopeptidase,NPEPPS,hgnc_exact_name_or_alias,high
+RAC-alpha serine/threonine-protein kinase,UNMAPPED,unmapped,none
+RAF proto-oncogene serine/threonine-protein kinase,UNMAPPED,unmapped,none
+Ras GTPase-activating protein 1,RASA1,hgnc_exact_name_or_alias,high
+Ras association domain-containing protein 1,UNMAPPED,unmapped,none
+Receptor tyrosine-protein kinase erbB-2,UNMAPPED,unmapped,none
+Receptor tyrosine-protein kinase erbB-3,UNMAPPED,unmapped,none
+Retinoblastoma-associated protein,UNMAPPED,unmapped,none
+Retinoic acid receptor RXR-alpha,UNMAPPED,unmapped,none
+Retinoic acid receptor RXR-beta,UNMAPPED,unmapped,none
+Runt-related transcription factor 2,RUNX2,hgnc_exact_name_or_alias,high
+Serine/threonine-protein kinase Chk1,UNMAPPED,unmapped,none
+Serine/threonine-protein kinase Chk2,LOC124907791,prior_top_hit,low
+Serine/threonine-protein phosphatase 2B catalytic subunit alpha isoform,UNMAPPED,unmapped,none
+Serum albumin,UNMAPPED,unmapped,none
+Serum paraoxonase/arylesterase 1,UNMAPPED,unmapped,none
+Signal transducer and activator of transcription 1-alpha/beta,UNMAPPED,unmapped,none
+Sodium channel protein type 5 subunit alpha,UNMAPPED,unmapped,none
+Sodium-dependent dopamine transporter,SLC6A3,hgnc_exact_name_or_alias,high
+Sodium-dependent noradrenaline transporter,UNMAPPED,unmapped,none
+Sodium-dependent serotonin transporter,UNMAPPED,unmapped,none
+"Solute carrier family 2, facilitated glucose transporter member 4",UNMAPPED,unmapped,none
+Stromelysin-1,MMP3,hgnc_exact_name_or_alias,high
+Stromelysin-2,MMP10,hgnc_exact_name_or_alias,high
+Superoxide dismutase [Cu-Zn],UNMAPPED,unmapped,none
+Thrombin,F2,hgnc_exact_name_or_alias,high
+Thrombomodulin,THBD,hgnc_exact_name_or_alias,high
+Tissue factor,F3,hgnc_exact_name_or_alias,high
+Tissue-type plasminogen activator,UNMAPPED,unmapped,none
+Transcription factor AP-1,UNMAPPED,unmapped,none
+Transcription factor E2F1,UNMAPPED,unmapped,none
+Transcription factor E2F2,UNMAPPED,unmapped,none
+Transcription factor p65,UNMAPPED,unmapped,none
+Transforming growth factor beta-1,TGFB1,hgnc_exact_name_or_alias,high
+Trypsin-1,PRSS1,hgnc_exact_name_or_alias,high
+Tudor domain-containing protein 7,UNMAPPED,unmapped,none
+Tumor necrosis factor,TNF,prior_exact_name,high
+Type I iodothyronine deiodinase,DIO1,hgnc_exact_name_or_alias,high
+Tyrosinase,TYR,hgnc_exact_name_or_alias,high
+Urokinase-type plasminogen activator,UNMAPPED,unmapped,none
+Vascular cell adhesion protein 1,UNMAPPED,unmapped,none
+Vascular endothelial growth factor A,VEGFA,manual_alias,high
+Vascular endothelial growth factor receptor 2,KDR,manual_alias,high
+Xanthine dehydrogenase/oxidase,XDH,hgnc_exact_name_or_alias,high
+cAMP-dependent protein kinase inhibitor alpha,PKIA,hgnc_exact_name_or_alias,high
+mRNA of PKA Catalytic Subunit C-alpha,UNMAPPED,unmapped,none
+"mRNA of Protein-tyrosine phosphatase, non-receptor type 1",UNMAPPED,unmapped,none

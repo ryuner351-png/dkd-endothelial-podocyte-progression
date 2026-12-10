@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "applicable": true,
+  "auditable": true,
+  "verdict": "PASS",
+  "backend": "python-matplotlib",
+  "summary": {
+    "fail": 0,
+    "warn": 0,
+    "comparisons": 4,
+    "exemptions": 1
+  },
+  "tolerances": {
+    "alignment_pt": 1.5,
+    "gutter_pt": 1.5
+  },
+  "layout": {
+    "schema_version": 1,
+    "backend": "python-matplotlib",
+    "figure": {
+      "width_pt": 447.8740157480315,
+      "height_pt": 340.15748031496065
+    },
+    "panels": [
+      {
+        "id": "a",
+        "bbox_pt": [
+          45.437304687499996,
+          197.4789354699803,
+          223.3164757198773,
+          314.9332615649606
+        ],
+        "grid_id": "matplotlib-grid-1",
+        "row_start": 0,
+        "row_stop": 1,
+        "col_start": 0,
+        "col_stop": 1,
+        "panel_label": "a",
+        "panel_label_anchor_pt": [
+          40.43730468750001,
+          317.9332615649607
+        ]
+      },
+      {
+        "id": "b",
+        "bbox_pt": [
+          284.79647571987726,
+          197.4789354699803,
+          439.4740157480315,
+          314.9332615649606
+        ],
+        "grid_id": "matplotlib-grid-1",
+        "row_start": 0,
+        "row_stop": 1,
+        "col_start": 1,
+        "col_stop": 2,
+        "panel_label": "b",
+        "panel_label_anchor_pt": [
+          279.7964757198773,
+          317.9332615649607
+        ]
+      },
+      {
+        "id": "c",
+        "bbox_pt": [
+          45.437304687499996,
+          31.6001953125,
+          223.3164757198773,
+          149.0545214074803
+        ],
+        "grid_id": "matplotlib-grid-1",
+        "row_start": 1,
+        "row_stop": 2,
+        "col_start": 0,
+        "col_stop": 1,
+        "panel_label": "c",
+        "panel_label_anchor_pt": [
+          40.43730468750001,
+          152.05452140748034
+        ]
+      },
+      {
+        "id": "d",
+        "bbox_pt": [
+          284.79647571987726,
+          31.6001953125,
+          439.4740157480315,
+          149.0545214074803
+        ],
+        "grid_id": "matplotlib-grid-1",
+        "row_start": 1,
+        "row_stop": 2,
+        "col_start": 1,
+        "col_stop": 2,
+        "panel_label": "d",
+        "panel_label_anchor_pt": [
+          279.7964757198773,
+          152.05452140748034
+        ]
+      }
+    ],
+    "row_groups": [
+      {
+        "id": "row-1",
+        "panels": [
+          "a",
+          "b"
+        ]
+      },
+      {
+        "id": "row-2",
+        "panels": [
+          "c",
+          "d"
+        ]
+      }
+    ],
+    "column_groups": [
+      {
+        "id": "column-1",
+        "panels": [
+          "a",
+          "c"
+        ]
+      },
+      {
+        "id": "column-2",
+        "panels": [
+          "b",
+          "d"
+        ]
+      }
+    ],
+    "boundary_groups": [],
+    "exemptions": [
+      {
+        "panels": [
+          "a"
+        ],
+        "checks": [
+          "panel-width"
+        ],
+        "reason": "trajectory panel carries direct labels and intentionally uses more width"
+      }
+    ]
+  },
+  "findings": []
+}
