@@ -11,7 +11,8 @@ Added the requested hierarchical priority decision rule without strengthening me
 - Pre-flight: PASS, 0 warnings
 - Numeric-integrity gate: PASS
 - Format audit: PASS
-- DOCX ZIP/OOXML integrity: to be checked after final copy
+- DOCX ZIP/OOXML integrity: PASS
+- DOCX: 227 paragraphs, 7 tables and 10 inline images
 - PDF pages: 38
 - Main tables: 6
 - Extended Data table: 1
@@ -33,6 +34,12 @@ Added the requested hierarchical priority decision rule without strengthening me
 - Reference metadata verification remains 57/57 from v5 because no reference entries changed.
 - Acronym report: advisory only.
 - PDF pages inspected: Table 5 and Table 6 pages at final size.
+
+## Final file hashes
+
+- Markdown SHA-256: `ead98e5faa4877226ebdf38fb738d824e3e179f71f25d5d48bc84a108dba86df`
+- DOCX SHA-256: `c1740d45b70bbabb28629bd039c1f9cff3922c0bd034b73abc9d273c761cd9af`
+- PDF SHA-256: `6deb18b71e3ece9eca688eb09b8ff83cdb30a2b1fb1e05a16b45d03224d1e376`
 
 ## Boundary
 
