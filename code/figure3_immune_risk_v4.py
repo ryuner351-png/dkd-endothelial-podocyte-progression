@@ -39,7 +39,7 @@ immune_meta = pd.read_csv(
 fig, axes = plt.subplots(
     2,
     2,
-    figsize=(158 / 25.4, 126 / 25.4),
+    figsize=(158 / 25.4, 108 / 25.4),
     gridspec_kw={"height_ratios": [1.05, 1], "width_ratios": [1.1, 1]},
 )
 ax_a, ax_b, ax_c, ax_d = axes.ravel()

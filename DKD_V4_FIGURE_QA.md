@@ -8,7 +8,7 @@ Final physical width is 158 mm for placement in the supplied 2.54 cm-margin Word
 
 | Figure | Source preflight | Panel alignment | PDF glyph floor | Collision audit |
 |---|---|---|---|---|
-| Fig. 1 evidence architecture | PASS with expected 158 mm width note | PASS | PASS, 5.5 pt | PASS, 0 fail / 0 warn |
+| Fig. 1 evidence architecture | PASS with expected 158 mm width note | PASS | PASS, 5.3 pt | PASS, 0 fail / 0 warn |
 | Fig. 2 progression validation | PASS with expected width note; bootstrap-resampling warning reviewed | PASS | PASS, 5.8 pt | PASS, 0 fail / 0 warn |
 | Fig. 3 immune and score | PASS with expected width note | PASS | PASS, 5.5 pt | PASS, 0 fail / 0 warn |
 | Fig. 4 spatial direction | PASS with expected width note | PASS | PASS, 5.8 pt | PASS, 0 fail / 0 warn |
@@ -25,7 +25,8 @@ Final physical width is 158 mm for placement in the supplied 2.54 cm-margin Word
 ## Visual panel review
 
 - Panel labels and axes remain legible at final Word size.
-- Figure 3 legend and AUC annotations were repositioned after collision auditing.
+- Figure 1 now distinguishes pQTL support for kidney outcomes from stage progression and uses shortened two-line capability labels.
+- Figure 3 was compressed vertically without reducing font size so its caption no longer splits across Word pages.
 - Figure 6 uses separate linear axes for CKD, eGFR and diabetic eGFR instead of a shared scientific-notation axis.
 - Gene symbols retain canonical HGNC capitalization.
 - Extended Data Figure 1 omits redundant heatmap row labels and states row/bar order in the caption.

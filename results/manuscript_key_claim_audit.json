@@ -1,0 +1,265 @@
+{
+  "checks": [
+    {
+      "claim": "GSE30528 total n",
+      "actual": 22,
+      "expected": 22,
+      "status": "PASS"
+    },
+    {
+      "claim": "GSE30528 control n",
+      "actual": 13,
+      "expected": 13,
+      "status": "PASS"
+    },
+    {
+      "claim": "GSE30528 disease n",
+      "actual": 9,
+      "expected": 9,
+      "status": "PASS"
+    },
+    {
+      "claim": "GSE96804 total n",
+      "actual": 61,
+      "expected": 61,
+      "status": "PASS"
+    },
+    {
+      "claim": "GSE96804 control n",
+      "actual": 20,
+      "expected": 20,
+      "status": "PASS"
+    },
+    {
+      "claim": "GSE96804 disease n",
+      "actual": 41,
+      "expected": 41,
+      "status": "PASS"
+    },
+    {
+      "claim": "GSE30529 total n",
+      "actual": 22,
+      "expected": 22,
+      "status": "PASS"
+    },
+    {
+      "claim": "GSE30529 control n",
+      "actual": 12,
+      "expected": 12,
+      "status": "PASS"
+    },
+    {
+      "claim": "GSE30529 disease n",
+      "actual": 10,
+      "expected": 10,
+      "status": "PASS"
+    },
+    {
+      "claim": "GSE142025 Control n",
+      "actual": 9,
+      "expected": 9,
+      "status": "PASS"
+    },
+    {
+      "claim": "GSE142025 Early n",
+      "actual": 6,
+      "expected": 6,
+      "status": "PASS"
+    },
+    {
+      "claim": "GSE142025 Advanced n",
+      "actual": 21,
+      "expected": 21,
+      "status": "PASS"
+    },
+    {
+      "claim": "VEGFA_KDR pooled effect and CI",
+      "actual": [
+        -2.013426393563267,
+        -3.148840975770679,
+        -0.8780118113558548
+      ],
+      "expected": [
+        -2.013426,
+        -3.148841,
+        -0.878012
+      ],
+      "status": "PASS"
+    },
+    {
+      "claim": "EDN1_EDNRA pooled effect and CI",
+      "actual": [
+        1.1424154403878648,
+        0.8289204129036813,
+        1.4559104678720483
+      ],
+      "expected": [
+        1.142415,
+        0.82892,
+        1.45591
+      ],
+      "status": "PASS"
+    },
+    {
+      "claim": "fraction_B_Plasma pooled effect and CI",
+      "actual": [
+        1.1441332462928544,
+        0.7649795257565666,
+        1.5232869668291422
+      ],
+      "expected": [
+        1.144133,
+        0.76498,
+        1.523287
+      ],
+      "status": "PASS"
+    },
+    {
+      "claim": "fraction_Myeloid pooled effect and CI",
+      "actual": [
+        0.5819907296413847,
+        0.22108785923444574,
+        0.9428936000483236
+      ],
+      "expected": [
+        0.581991,
+        0.221088,
+        0.942894
+      ],
+      "status": "PASS"
+    },
+    {
+      "claim": "fraction_T_NK pooled effect and CI",
+      "actual": [
+        0.1444431887783325,
+        -0.28790048161621506,
+        0.5767868591728801
+      ],
+      "expected": [
+        0.144443,
+        -0.2879,
+        0.576787
+      ],
+      "status": "PASS"
+    },
+    {
+      "claim": "GSE30528 combined-score AUC",
+      "actual": 0.9444444444444444,
+      "expected": 0.944444,
+      "status": "PASS"
+    },
+    {
+      "claim": "GSE30529 combined-score AUC",
+      "actual": 0.7875000000000001,
+      "expected": 0.7875,
+      "status": "PASS"
+    },
+    {
+      "claim": "GSE96804 combined-score AUC",
+      "actual": 0.8646341463414634,
+      "expected": 0.864634,
+      "status": "PASS"
+    },
+    {
+      "claim": "VEGFA-KDR bootstrap coefficient",
+      "actual": {
+        "bootstrap_median": -1.352437219107135,
+        "bootstrap_ci_low": -1.6773106319521722,
+        "bootstrap_ci_high": -0.8930380239053265,
+        "same_sign_fraction": 1.0
+      },
+      "expected": {
+        "median": -1.352437,
+        "ci_low": -1.677311,
+        "ci_high": -0.893038
+      },
+      "status": "PASS"
+    },
+    {
+      "claim": "KDR-eGFR P and BH q",
+      "actual": [
+        0.0001790008645140001,
+        0.002685012967710001
+      ],
+      "expected": [
+        0.000179,
+        0.002685
+      ],
+      "status": "PASS"
+    },
+    {
+      "claim": "SEMA6A-eGFR_diabetes P and BH q",
+      "actual": [
+        0.003244642717239077,
+        0.024334820379293076
+      ],
+      "expected": [
+        0.003245,
+        0.024335
+      ],
+      "status": "PASS"
+    },
+    {
+      "claim": "FGF1-eGFR_diabetes P and BH q",
+      "actual": [
+        0.007660761135179451,
+        0.03830380567589726
+      ],
+      "expected": [
+        0.007661,
+        0.038304
+      ],
+      "status": "PASS"
+    },
+    {
+      "claim": "SEMA6A-CKD P and BH q",
+      "actual": [
+        0.020659847082220063,
+        0.07747442655832523
+      ],
+      "expected": [
+        0.02066,
+        0.077474
+      ],
+      "status": "PASS"
+    },
+    {
+      "claim": "GSE131882 cells after QC",
+      "actual": 27651,
+      "expected": 27651,
+      "status": "PASS"
+    },
+    {
+      "claim": "GSE261545 glomeruli",
+      "actual": 82,
+      "expected": 82,
+      "status": "PASS"
+    },
+    {
+      "claim": "GSE261545 spots",
+      "actual": 345,
+      "expected": 345,
+      "status": "PASS"
+    },
+    {
+      "claim": "VEGFA formula database count",
+      "actual": 3,
+      "expected": 3,
+      "status": "PASS"
+    },
+    {
+      "claim": "KDR formula database count",
+      "actual": 2,
+      "expected": 2,
+      "status": "PASS"
+    },
+    {
+      "claim": "TGFB1 formula database count",
+      "actual": 2,
+      "expected": 2,
+      "status": "PASS"
+    }
+  ],
+  "n_checks": 31,
+  "n_fail": 0
+}

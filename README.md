@@ -6,7 +6,7 @@ This repository contains the reproducible analysis materials for:
 
 Repository URL: https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression
 
-Archived manuscript release: https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression/releases/tag/v1.0.1
+Archived manuscript release: https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression/releases/tag/v1.0.2
 
 ## Study scope
 
@@ -43,7 +43,7 @@ The repository includes manuscript-ready SVG/PDF figures once. High-resolution T
 - B/plasma-cell signal increases across four cohorts (pooled Hedges g = 1.14, 95% CI 0.76 to 1.52, I2 = 0).
 - Myeloid signal increases more modestly (g = 0.58, 0.22 to 0.94), while T/NK changes are inconsistent.
 - The combined progression-associated score reaches external AUCs of 0.94, 0.79 and 0.86, but VEGFA-KDR remains its stable coefficient. It is not a time-to-event prognostic model.
-- MR results are exploratory: 1-3 instruments were available, and VEGFA did not show a robust causal effect.
+- MR results are exploratory: 1-3 instruments were available, VEGFA did not show a robust causal effect, and one-instrument estimates are Wald ratios rather than IVW.
 
 ## Public data
 

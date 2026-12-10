@@ -185,17 +185,27 @@ def mr_methods(hr: pd.DataFrame) -> dict:
     ivw_beta = float(np.sum(weights * ratio) / np.sum(weights))
     ivw_se = float(math.sqrt(1.0 / np.sum(weights)))
     ivw_p = float(2 * stats.norm.sf(abs(ivw_beta / ivw_se)))
-    q = float(np.sum(weights * np.square(ratio - ivw_beta)))
-    q_df = max(1, len(ratio) - 1)
-    q_p = float(stats.chi2.sf(q, q_df))
-    i2 = max(0.0, (q - q_df) / q) if q > 0 else 0.0
+    if len(ratio) >= 2:
+        q = float(np.sum(weights * np.square(ratio - ivw_beta)))
+        q_df = len(ratio) - 1
+        q_p = float(stats.chi2.sf(q, q_df))
+        i2 = max(0.0, (q - q_df) / q) if q > 0 else 0.0
+    else:
+        q = np.nan
+        q_p = np.nan
+        i2 = np.nan
 
-    boot = []
-    for _ in range(2000):
-        sample = RNG.integers(0, len(ratio), len(ratio))
-        boot.append(weighted_median(ratio[sample], weights[sample]))
-    wm_low, wm_high = np.quantile(boot, [0.025, 0.975])
-    wm_beta = weighted_median(ratio, weights)
+    if len(ratio) >= 2:
+        boot = []
+        for _ in range(2000):
+            sample = RNG.integers(0, len(ratio), len(ratio))
+            boot.append(weighted_median(ratio[sample], weights[sample]))
+        wm_low, wm_high = np.quantile(boot, [0.025, 0.975])
+        wm_beta = weighted_median(ratio, weights)
+    else:
+        wm_beta = np.nan
+        wm_low = np.nan
+        wm_high = np.nan
 
     egger_intercept = np.nan
     egger_intercept_p = np.nan
@@ -211,6 +221,7 @@ def mr_methods(hr: pd.DataFrame) -> dict:
 
     return {
         "n_instruments": len(ratio),
+        "primary_method": "Wald ratio" if len(ratio) == 1 else "IVW",
         "mean_f_statistic": float(hr["f_statistic"].mean()),
         "ivw_beta": ivw_beta,
         "ivw_se": ivw_se,
@@ -279,6 +290,10 @@ def main() -> None:
     results = pd.DataFrame(result_rows).sort_values(
         ["outcome", "exposure"]
     )
+    results["bh_q"] = stats.false_discovery_control(
+        results["ivw_p"].to_numpy(float),
+        method="bh",
+    )
     results.to_csv(OUT / "D9_exploratory_MR_results.csv", index=False, encoding="utf-8-sig")
     harmonized_output = (
         pd.concat(harmonized_rows, ignore_index=True)
@@ -294,9 +309,14 @@ def main() -> None:
         "method": [
             "Genome-wide significant pQTL instruments: P < 5e-8.",
             "Physical distance pruning: 1 Mb.",
-            "MR methods: random-effect IVW, weighted median with 2,000 bootstraps, and MR-Egger.",
+        (
+            "MR methods: Wald ratio for one instrument; random-effect IVW and "
+            "weighted median for two or more instruments; MR-Egger where three or "
+            "more instruments permit estimation."
+        ),
             "Palindromic A/T and C/G variants were excluded.",
             "The exposure source is the OpenGWAS Sun et al. 2018 pQTL subset, not the inaccessible UKB-PPP 2023 release.",
+            "Benjamini-Hochberg q values use all 15 exposure-outcome estimates.",
         ],
         "instruments_by_exposure": {
             gene: len(frame) for gene, frame in exposure_ivs.items()

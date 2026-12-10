@@ -8,3 +8,12 @@ data/
 *.log
 .DS_Store
 Thumbs.db
+figures/*.collision-audit.pdf
+figures/*.preflight.json
+figures/*.text-audit.json
+figures/Figure2_bulk_replication.*
+figures/Figure3_spatial_direction.*
+figures/Figure4_singlecell_direction.*
+figures/Figure5_formula_mapping.*
+figures/Figure6_database_crossvalidation.*
+figures/Figure_contact_sheet_vector_qa.png

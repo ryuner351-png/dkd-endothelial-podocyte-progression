@@ -88,10 +88,10 @@ add_panel_label(ax, "a", x=0, y=1.01, x_offset_pt=-12, y_offset_pt=5)
 
 capabilities = [
     "Progression",
-    "Immune",
-    "Spatial",
+    "Immune\nstate",
+    "Spatial\nlocal",
     "Direction",
-    "MR support",
+    "MR\nsupport",
     "Formula",
 ]
 status = {
@@ -104,7 +104,7 @@ status = {
     "GSE131882": [2, 2, 1, 2, 0, 0],
     "GSE209781": [2, 2, 1, 2, 0, 0],
     "GSE195460": [1, 1, 1, 1, 0, 0],
-    "Sun 2018 pQTL": [2, 0, 0, 0, 1, 0],
+    "Sun 2018 pQTL": [1, 0, 0, 0, 1, 0],
     "TCMSP/HERB/ETCM": [0, 0, 0, 0, 0, 2],
 }
 matrix = np.asarray([status[name] for name in dataset_names], dtype=float)
@@ -133,7 +133,7 @@ for row in range(matrix.shape[0]):
 ax_b.set_xlim(-0.5, matrix.shape[1] - 0.5)
 ax_b.set_ylim(matrix.shape[0] - 0.5, -0.5)
 ax_b.set_xticks(range(len(capabilities)))
-ax_b.tick_params(axis="x", labelsize=5.5)
+ax_b.tick_params(axis="x", labelsize=5.3)
 ax_b.set_xticklabels(capabilities)
 ax_b.set_yticks(range(len(dataset_names)))
 ax_b.set_yticklabels(dataset_names)

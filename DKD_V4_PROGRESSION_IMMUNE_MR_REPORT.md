@@ -51,13 +51,15 @@ Features: VEGFA–KDR, EDN1–EDNRA, myeloid fraction, B/plasma fraction and T/N
 
 The combined score tracked GSE142025 stage (Spearman rho = 0.81, P = 2.7 × 10−9). VEGFA–KDR was the only coefficient with a bootstrap interval that excluded zero (median −1.35, 95% interval −1.68 to −0.89; 100% same-sign fits). The score is cross-sectional and progression-associated. It is not a time-to-event prognostic model.
 
+Unlabeled transport sensitivity analyses gave external AUCs of 0.93, 0.75 and 0.86 after within-cohort z standardization and 0.94, 0.74 and 0.87 after rank normalization. Calibration was not assessed.
+
 ## Exploratory Mendelian randomization
 
 - Exposure source: Sun et al. 2018 OpenGWAS `prot-a` pQTL subset.
 - Instrument selection: P < 5 × 10−8.
 - Pruning: approximate 1 Mb physical distance.
 - Palindromic variants removed.
-- Methods: random-effect IVW, weighted median and MR-Egger.
+- Methods: Wald ratio for one instrument; random-effect IVW and weighted median for two or more; MR-Egger only when three or more instruments permitted estimation.
 - Instrument counts: VEGFA 1, KDR 3, FGF1 2, FGFR3 2 and SEMA6A 3.
 
 Selected estimates:
@@ -69,7 +71,16 @@ Selected estimates:
 - SEMA6A–diabetic eGFR: β = −0.0076, P = 0.0032.
 - FGF1–diabetic eGFR: β = −0.017, P = 0.0077, one instrument.
 
+After Benjamini–Hochberg correction across all 15 exposure-outcome estimates:
+
+- KDR–eGFR: q = 0.0027.
+- SEMA6A–diabetic eGFR: q = 0.024.
+- FGF1–diabetic eGFR: q = 0.038.
+- SEMA6A–CKD: q = 0.077.
+
 Interpretation: exploratory sensitivity/prioritization only. The analysis does not establish causality.
+
+For one-instrument analyses, I² is not defined and is reported as not applicable.
 
 ## Formula demotion
 

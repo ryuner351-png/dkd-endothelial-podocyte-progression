@@ -592,6 +592,59 @@ def main() -> None:
     performance.to_csv(OUT / "bulk_progression_risk_performance.csv", index=False, encoding="utf-8-sig")
     features.to_csv(OUT / "bulk_progression_risk_features.csv", index=False, encoding="utf-8-sig")
 
+    transport_rows = []
+    beta = model.named_steps["logisticregression"].coef_[0]
+    intercept = model.named_steps["logisticregression"].intercept_[0]
+    for dataset, frame in features[
+        features["dataset"] != "GSE142025"
+    ].groupby("dataset"):
+        disease = (frame["group"] != "Control").astype(int).to_numpy()
+        transformed = {
+            "training_scaler": model.predict_proba(
+                frame[selected_features].to_numpy()
+            )[:, 1],
+            "within_cohort_z": 1.0
+            / (
+                1.0
+                + np.exp(
+                    -(
+                        StandardScaler().fit_transform(
+                            frame[selected_features].to_numpy()
+                        )
+                        @ beta
+                        + intercept
+                    )
+                )
+            ),
+        }
+        ranks = frame[selected_features].rank(
+            method="average",
+            pct=True,
+        ).to_numpy()
+        normal_scores = stats.norm.ppf(np.clip(ranks, 1e-6, 1 - 1e-6))
+        transformed["rank_normal"] = 1.0 / (
+            1.0 + np.exp(-(normal_scores @ beta + intercept))
+        )
+        for method, score in transformed.items():
+            auc = roc_auc_score(disease, score)
+            low_auc, high_auc = bootstrap_auc(disease, np.asarray(score))
+            transport_rows.append(
+                {
+                    "dataset": dataset,
+                    "normalization": method,
+                    "auc": auc,
+                    "ci_low": low_auc,
+                    "ci_high": high_auc,
+                    "n": len(frame),
+                }
+            )
+    transport_sensitivity = pd.DataFrame(transport_rows)
+    transport_sensitivity.to_csv(
+        OUT / "bulk_progression_transport_sensitivity.csv",
+        index=False,
+        encoding="utf-8-sig",
+    )
+
     immune_tests = []
     immune_effect_rows = []
     for dataset, frame in features.groupby("dataset"):
@@ -703,6 +756,7 @@ def main() -> None:
         "risk_coefficients": model_coefficients,
         "risk_coefficient_bootstrap": coefficient_stability,
         "performance": performance.to_dict(orient="records"),
+        "transport_sensitivity": transport_sensitivity.to_dict(orient="records"),
         "immune_tests": immune_tests.to_dict(orient="records"),
         "immune_random_effects": immune_meta.to_dict(orient="records"),
         "interpretation_boundary": (

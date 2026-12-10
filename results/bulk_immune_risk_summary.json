@@ -373,6 +373,80 @@
       "stage_p": NaN
     }
   ],
+  "transport_sensitivity": [
+    {
+      "dataset": "GSE30528",
+      "normalization": "training_scaler",
+      "auc": 0.9444444444444444,
+      "ci_low": 0.8016115702479338,
+      "ci_high": 1.0,
+      "n": 22
+    },
+    {
+      "dataset": "GSE30528",
+      "normalization": "within_cohort_z",
+      "auc": 0.9316239316239316,
+      "ci_low": 0.7904201680672269,
+      "ci_high": 1.0,
+      "n": 22
+    },
+    {
+      "dataset": "GSE30528",
+      "normalization": "rank_normal",
+      "auc": 0.9401709401709402,
+      "ci_low": 0.8016115702479338,
+      "ci_high": 1.0,
+      "n": 22
+    },
+    {
+      "dataset": "GSE30529",
+      "normalization": "training_scaler",
+      "auc": 0.7875000000000001,
+      "ci_low": 0.568359375,
+      "ci_high": 0.9619273907910271,
+      "n": 22
+    },
+    {
+      "dataset": "GSE30529",
+      "normalization": "within_cohort_z",
+      "auc": 0.75,
+      "ci_low": 0.5047619047619047,
+      "ci_high": 0.9464657738095236,
+      "n": 22
+    },
+    {
+      "dataset": "GSE30529",
+      "normalization": "rank_normal",
+      "auc": 0.7416666666666666,
+      "ci_low": 0.4909741300366301,
+      "ci_high": 0.9375667735042731,
+      "n": 22
+    },
+    {
+      "dataset": "GSE96804",
+      "normalization": "training_scaler",
+      "auc": 0.8646341463414634,
+      "ci_low": 0.7570885509838998,
+      "ci_high": 0.946349593495935,
+      "n": 61
+    },
+    {
+      "dataset": "GSE96804",
+      "normalization": "within_cohort_z",
+      "auc": 0.8560975609756097,
+      "ci_low": 0.7536399169935757,
+      "ci_high": 0.9358974358974358,
+      "n": 61
+    },
+    {
+      "dataset": "GSE96804",
+      "normalization": "rank_normal",
+      "auc": 0.8682926829268293,
+      "ci_low": 0.7725628663263376,
+      "ci_high": 0.9473807345904869,
+      "n": 61
+    }
+  ],
   "immune_tests": [
     {
       "dataset": "GSE142025",

@@ -15,7 +15,7 @@ csl: nature.csl
 
 %% Abstract **Results:** VEGFA–KDR abundance declined along the GSE142025 progression trajectory and in independent glomerular cohorts. In GSE30529, the VEGFA–KDR effect remained directionally negative and EDN1–EDNRA remained positive. Deconvolution identified a consistent increase in B/plasma-cell signal across four cohorts (pooled Hedges g = 1.14, 95% CI 0.76 to 1.52) and a smaller myeloid-cell increase (g = 0.58, 0.22 to 0.94); T/NK changes were not consistent. A five-feature progression-associated score had leave-one-out area under the receiver-operating-characteristic curve (AUC) 0.96 and external AUCs of 0.94, 0.79 and 0.86. Its stable coefficient was VEGFA–KDR rather than the immune fractions. MR estimates were sparse and exploratory; VEGFA did not show a robust causal effect.
 
-%% Abstract **Conclusions:** DN progression is associated with coordinated attenuation of VEGFA–KDR abundance and reproducible immune-composition remodeling. A cross-sectional composite score transports across independent cohorts, but is not a time-to-event prognostic model. Formula databases annotate candidate accessibility and do not establish efficacy, receptor direction, or causality.
+%% Abstract **Conclusions:** Across staged and independent cohorts, more advanced DN was associated with coordinated attenuation of VEGFA–KDR abundance and reproducible immune-composition remodeling. A cross-sectional composite score transports across independent cohorts, but is not a time-to-event prognostic model. Formula databases annotate candidate accessibility and do not establish efficacy, receptor direction, or causality.
 
 %% Keywords **Keywords:** Diabetic Nephropathy; Disease Progression; Immune Microenvironment; VEGFA–KDR; Deconvolution; Mendelian Randomization
 
@@ -35,19 +35,19 @@ We asked three questions. First, which endothelial–podocyte programs track DN 
 
 ## Data sources and analysis units
 
-Bulk discovery and staging used GSE142025 (36 samples: 9 controls, 6 early DN and 21 advanced DN). Independent glomerular validation used GSE30528 (13 controls and 9 diabetic kidney disease [DKD]) and GSE96804 (20 controls and 41 DKD). Independent compartment-complementary validation used microdissected tubulointerstitial GSE30529 (12 controls and 10 DKD; GPL571) [@woroniecka2011]. Spatial localization used GSE261545 and the GSE307817 boundary cohort. Directional analysis used GSE131882, GSE209781 and GSE195460 at the donor or library level. Plasma-protein MR used the Sun et al. 2018 OpenGWAS protein quantitative trait locus (pQTL) summary data [@sun2018]. TCMSP, HERB 2.0 and ETCM 2.0 were used only for exploratory formula-target annotation [@ru2014; @gao2024; @zhang2023].
+Bulk discovery and staging used GSE142025 (36 samples: 9 controls, 6 early DN and 21 advanced DN). Independent glomerular validation used GSE30528 (13 controls and 9 diabetic kidney disease (DKD)) and GSE96804 (20 controls and 41 DKD). Independent compartment-complementary validation used microdissected tubulointerstitial GSE30529 (12 controls and 10 DKD; GPL571) [@woroniecka2011]. Spatial localization used GSE261545 and the GSE307817 boundary cohort. Directional analysis used GSE131882, GSE209781 and GSE195460 at the donor or library level. Plasma-protein MR used the Sun et al. 2018 OpenGWAS protein quantitative trait locus (pQTL) summary data [@sun2018]. TCMSP, HERB 2.0 and ETCM 2.0 were used only for exploratory formula-target annotation [@ru2014; @gao2024; @zhang2023].
 
-Biological samples, donors, glomeruli or libraries were treated as the analysis unit. Spots and cells were never treated as independent patients. GSE30529 measures tubulointerstitial tissue and was therefore used to test cross-compartment direction and immune signals, not as a glomerular replication cohort.
+Biological samples, donors, glomeruli or libraries were treated as the analysis unit. Spots and cells were never treated as independent patients. GSE30529 measures tubulointerstitial tissue and was therefore used to test cross-compartment abundance concordance and immune signals, not as a glomerular replication cohort.
 
 ## Bulk progression statistics
 
-Candidate pair scores were formed by averaging gene-level expression after within-cohort standardization. Disease–control effects were summarized as Hedges g. Glomerular cohorts were combined with DerSimonian–Laird random effects; GSE30529 was analyzed separately because its anatomical compartment differs. Stage associations used GSE142025 control, early and advanced categories. Bias-corrected and accelerated (BCa) bootstrap intervals used 5,000 resamples, and ordered logistic models were retained only as sensitivity analyses because several small-sample coefficients showed quasi-separation.
+Candidate pair scores were formed by averaging gene-level expression after within-cohort standardization. Disease–control effects were summarized as Hedges g. Glomerular cohorts were combined with DerSimonian–Laird random effects; GSE30529 was analyzed separately because its anatomical compartment differs. Stage associations used Pearson correlation with 5,000 label permutations and Benjamini–Hochberg correction across the prespecified pair family. Per-cohort immune comparisons used two-sided Mann–Whitney U tests with within-dataset BH correction before random-effects synthesis. Bias-corrected and accelerated (BCa) bootstrap intervals used 5,000 resamples, and ordered logistic models were retained only as sensitivity analyses because several small-sample coefficients showed quasi-separation.
 
 ## Single-cell-reference deconvolution and progression score
 
-GSE131882 Harmony/Leiden cell labels were used as the reference. Immune cells were split into myeloid, T/NK and B/plasma compartments using marker scores. Marker-constrained non-negative least squares (NNLS) was fitted to each bulk sample with 38 shared marker genes [@newman2015; @kleshchevnikov2022]. A marker-score model without NNLS was fitted as an orthogonal sensitivity analysis.
+GSE131882 Harmony/Leiden cell labels were used as the reference. Immune cells were split into myeloid, T/NK and B/plasma compartments by assigning each immune cell to its highest standardized marker score. Marker-constrained non-negative least squares (NNLS) was fitted to each bulk sample with 38 shared marker genes [@newman2015; @kleshchevnikov2022]. Bulk genes were standardized within cohort and scaled, reference profiles were scaled, and NNLS coefficients were normalized to sum to one. A marker-score model without NNLS was fitted as an orthogonal sensitivity analysis.
 
-Five features were evaluated: VEGFA–KDR, EDN1–EDNRA, myeloid fraction, B/plasma fraction and T/NK fraction. Logistic models used L2 regularization (C = 0.5), standardization within the training fold, leave-one-out validation in GSE142025, and external application to GSE30528, GSE30529 and GSE96804. Vascular-only, immune-only and combined models were compared. Area under the receiver-operating-characteristic curve (AUC) confidence intervals used 2,000 bootstrap resamples; coefficient stability used 500 bootstrap fits. No time-to-event outcome was available, so the result is described as a progression-associated cross-sectional score.
+Five features were evaluated: VEGFA–KDR, EDN1–EDNRA, myeloid fraction, B/plasma fraction and T/NK fraction. Logistic models used L2 regularization (C = 0.5), standardization within the training fold, leave-one-out validation in GSE142025, and external application to GSE30528, GSE30529 and GSE96804. Vascular-only, immune-only and combined models were compared. Area under the receiver-operating-characteristic curve (AUC) confidence intervals used 2,000 bootstrap resamples; coefficient stability used 500 bootstrap fits. External cohorts were never used for model fitting. As unlabeled transport sensitivity analyses, within-cohort z standardization and rank-normal transformation were also evaluated. No time-to-event outcome was available, so the result is described as a progression-associated cross-sectional score.
 
 ## Spatial and single-cell directional analysis
 
@@ -61,7 +61,7 @@ OmniPath `ligrecextra` supplied 6,555 human directed ligand–receptor pairs [@t
 
 ## Exploratory plasma-protein Mendelian randomization
 
-pQTL instruments were selected at P < 5 × 10−8 and pruned by approximate 1 Mb physical distance. Palindromic A/T and C/G variants were removed. Random-effect inverse-variance weighting, weighted median with 2,000 bootstraps and MR-Egger were calculated for chronic kidney disease (CKD), estimated glomerular filtration rate (eGFR) and eGFR among people with diabetes [@burgess2013; @bowden2015; @bowden2016]. Instrument counts were 1–3, and the exposure source was the Sun et al. 2018 OpenGWAS `prot-a` pQTL subset rather than the UK Biobank Pharma Proteomics Project (UKB-PPP) 2023 [@sun2018]. Results are exploratory and are not interpreted as established causal effects.
+pQTL instruments were selected at P < 5 × 10−8 and pruned by approximate 1 Mb physical distance. Palindromic A/T and C/G variants were removed. A Wald ratio was used for one instrument; random-effect inverse-variance weighting (IVW) and weighted median with 2,000 bootstraps were used for two or more instruments; MR-Egger was estimated only when at least three instruments were available. Analyses covered chronic kidney disease (CKD), estimated glomerular filtration rate (eGFR) and eGFR among people with diabetes [@burgess2013; @bowden2015; @bowden2016]. Instrument counts were 1–3, and the exposure source was the Sun et al. 2018 OpenGWAS `prot-a` pQTL subset rather than the UK Biobank Pharma Proteomics Project (UKB-PPP) 2023 [@sun2018]. Benjamini–Hochberg (BH) q values used all 15 exposure-outcome estimates. Results are exploratory and are not interpreted as established causal effects.
 
 ## Formula mapping, multiple testing and reproducibility
 
@@ -97,13 +97,13 @@ Abundance, colocalization and direction are distinct quantities. Spatial compati
 
 ## An evidence architecture centered on progression and immune state
 
-The revised design separates disease progression, immune composition, spatial localization, directional architecture and exploratory translation (Fig. 1a,b). Four bulk cohorts provide progression and external validation, including tubulointerstitial GSE30529. Single-cell data define the reference and directional unit, spatial data test glomerular compatibility, and MR and formula databases are placed downstream of the disease analyses.
+The analysis design separates disease progression, immune composition, spatial localization, directional architecture and exploratory translation (Fig. 1a,b). Four bulk cohorts provide progression and external validation, including tubulointerstitial GSE30529. Single-cell data define the reference and directional unit, spatial data test glomerular compatibility, and MR and formula databases are placed downstream of the disease analyses.
 
 
 
 ![](C:\Users\yunar\Documents\Codex\2026-12-07\c-users-yunar-desktop-1204\outputs\DKD_main_figures\Figure1_evidence_design.png){width=15.8cm}
 
-%% Image Caption **Figure 1.** Evidence architecture for progression, immune remodeling and the endothelial–podocyte interface. a, Resources by modality and analysis unit. Bubble size is proportional to the square root of samples, donors, slices, glomeruli or proteins and is not a precision measure. b, Capability matrix. “yes” and “partial” indicate whether a resource can directly support each inference. Formula databases do not establish disease progression or causality.
+%% Image Caption **Figure 1.** Evidence architecture for progression, immune remodeling and the endothelial–podocyte interface. a, Resources by modality and analysis unit. Bubble size is proportional to the square root of samples, donors, slices, glomeruli or proteins and is not a precision measure. b, Capability matrix. “yes” and “partial” indicate whether a resource can directly support each inference. pQTL MR was marked partial for progression because it tests kidney outcomes rather than stage progression. Formula databases do not establish disease progression or causality.
 
 ## VEGFA-axis abundance tracks progression and validates across compartments
 
@@ -117,21 +117,21 @@ The independent tubulointerstitial cohort GSE30529 showed a directionally concor
 
 ![](C:\Users\yunar\Documents\Codex\2026-12-07\c-users-yunar-desktop-1204\outputs\DKD_main_figures\Figure2_progression_validation.png){width=15.8cm}
 
-%% Image Caption **Figure 2.** Progression-associated vascular attenuation across independent cohorts. a, GSE142025 trajectory centered to the control mean. b,c, Hedges g with bootstrap 95% confidence intervals in independent glomerular cohorts. d, VEGFA–KDR and EDN1–EDNRA in the independent tubulointerstitial GSE30529 cohort. Positive values indicate higher scores in disease. GSE30529 is compartment-complementary and is not pooled with glomerular cohorts.
+%% Image Caption **Figure 2.** Progression-associated vascular attenuation across independent cohorts. a, GSE142025 trajectory centered to the control mean. b–d, Hedges g with bootstrap 95% confidence intervals in independent glomerular cohorts. d, VEGFA–KDR and EDN1–EDNRA in the independent tubulointerstitial GSE30529 cohort. Positive values indicate higher scores in disease. GSE30529 is compartment-complementary and is not pooled with glomerular cohorts.
 
 ## Immune remodeling is reproducible, while the composite score remains vascular
 
-Marker-constrained deconvolution separated B/plasma, myeloid and T/NK compartments (Fig. 3a,b). Across four cohorts, the B/plasma fraction increased with a pooled Hedges g of 1.14 (0.76 to 1.52; I² = 0) and the marker-score sensitivity estimate was 0.97 (0.60 to 1.34). Myeloid signal also increased (fraction g = 0.58, 0.22 to 0.94), but the marker-score estimate was heterogeneous (g = 1.20, 0.22 to 2.19; I² = 0.83). T/NK changes were not consistent (g = 0.14, −0.29 to 0.58).
+Marker-constrained deconvolution separated B/plasma, myeloid and T/NK compartments (Fig. 3a,b). Across four cohorts, the B/plasma fraction increased with a pooled Hedges g of 1.14 (0.76 to 1.52; I² = 0) and the marker-score sensitivity estimate was 0.97 (0.60 to 1.34). Myeloid signal also increased (fraction g = 0.58, 0.22 to 0.94), but the marker-score estimate was heterogeneous (g = 1.20, 0.22 to 2.19; I² = 0.83). The NNLS myeloid fraction was zero-bounded in several control cohorts, so myeloid evidence is weaker than the B/plasma result and depends on the marker-score sensitivity analysis. T/NK changes were not consistent (g = 0.14, −0.29 to 0.58).
 
 A five-feature progression-associated score achieved leave-one-out AUC 0.96 (0.89 to 1.00) in GSE142025 and external AUCs of 0.94 (0.80 to 1.00) in GSE30528, 0.79 (0.57 to 0.96) in GSE30529 and 0.86 (0.75 to 0.95) in GSE96804 (Fig. 3c). The score correlated with GSE142025 stage (Spearman ρ = 0.81, P = 2.7 × 10−9). Vascular-only AUC was 0.94, 0.61 and 0.86; immune-only AUC was 0.82, 0.91 and 0.75 in GSE30528, GSE30529 and GSE96804.
 
-Bootstrap coefficients exposed the model's center of gravity (Fig. 3d). VEGFA–KDR remained negative in 100% of fits (median −1.35, 95% interval −1.68 to −0.89). EDN1–EDNRA and the immune coefficients crossed zero. The score therefore summarizes progression-associated vascular and immune information, but it is not an immune-specific biomarker and not a validated time-to-event prognostic model.
+Bootstrap coefficients exposed the model's center of gravity (Fig. 3d). VEGFA–KDR remained negative in 100% of fits (median −1.35, 95% interval −1.68 to −0.89). EDN1–EDNRA and the immune coefficients crossed zero. The score therefore summarizes progression-associated vascular and immune information, but it is not an immune-specific biomarker and not a validated time-to-event prognostic model. Unlabeled within-cohort z standardization gave external AUCs of 0.93, 0.75 and 0.86; rank normalization gave 0.94, 0.74 and 0.87. The transport signal therefore persisted without using external labels, although calibration was not assessed.
 
 
 
 ![](C:\Users\yunar\Documents\Codex\2026-12-07\c-users-yunar-desktop-1204\outputs\DKD_main_figures\Figure3_immune_progression_risk.png){width=15.8cm}
 
-%% Image Caption **Figure 3.** Immune remodeling and cross-cohort progression-associated score. a, External AUC for vascular-only, immune-only and combined models. b, Random-effects Hedges g for deconvolution fractions and marker-score sensitivity estimates across four cohorts. c, Score distributions in the training and external cohorts; top labels show combined-model AUC. d, Bootstrap coefficients for the combined score. Percentages indicate the fraction of bootstrap fits with the same sign. AUC, area under the receiver-operating-characteristic curve; DKD, diabetic kidney disease.
+%% Image Caption **Figure 3.** Immune remodeling and progression-associated score. a, External AUC for vascular, immune and combined models. b, Immune Hedges g from deconvolution fractions and marker scores. c, Score distributions; labels show AUC. d, Bootstrap coefficients; percentages show same-sign fits. AUC, area under the receiver-operating-characteristic curve; DKD, diabetic kidney disease.
 
 {{< pagebreak >}}
 
@@ -146,6 +146,7 @@ Bootstrap coefficients exposed the model's center of gravity (Fig. 3d). VEGFA–
 | Myeloid fraction | Pooled g = 0.58 (0.22 to 0.94) | Marker-score estimate heterogeneous | Supportive but less stable |
 | T/NK fraction | Pooled g = 0.14 (−0.29 to 0.58) | I² = 0.29 | Not cross-cohort consistent |
 | Combined score | AUC 0.94/0.79/0.86 | Cross-sectional; LOO AUC 0.96 | Transports externally but is not prognostic |
+| Transport sensitivity | Cohort-normalized AUC 0.93/0.75/0.86 | Rank-normal AUC 0.94/0.74/0.87 | Signal persists without external labels |
 | Dominant coefficient | VEGFA–KDR median −1.35 | 100% bootstrap sign stability | Composite score is vascular-centered |
 
 %% Table Note Values are Hedges g with 95% confidence intervals unless stated. AUC, area under the receiver-operating-characteristic curve; CI, confidence interval; LOO, leave-one-out.
@@ -184,7 +185,7 @@ Taken together with the bulk results, the single-cell data favor a model of redu
 
 ## Exploratory genetics and formula mapping remain bounded
 
-MR was feasible for VEGFA, KDR, SEMA6A, FGF1 and FGFR3, but instrument counts were only 1–3 (Fig. 6a–c). VEGFA showed no robust association with CKD (β = −0.0010, 95% interval −0.039 to 0.037) or eGFR (β = 0.0007, −0.0007 to 0.0021). SEMA6A was associated with CKD (β = 0.050, 0.008 to 0.093) and diabetic eGFR (β = −0.0076, −0.0127 to −0.0025). KDR–eGFR was −0.0021 (−0.0032 to −0.0010), but only two instruments were available and heterogeneity was high (I² = 0.88).
+MR was feasible for VEGFA, KDR, SEMA6A, FGF1 and FGFR3, but instrument counts were only 1–3 (Fig. 6a–c). VEGFA showed a near-null Wald-ratio estimate for CKD (β = −0.0010, 95% interval −0.039 to 0.037) or eGFR (β = 0.0007, −0.0007 to 0.0021). SEMA6A had an exploratory positive CKD estimate (β = 0.050, 0.008 to 0.093) and a negative diabetic-eGFR estimate (β = −0.0076, −0.0127 to −0.0025). KDR–eGFR was −0.0021 (−0.0032 to −0.0010), but only two instruments were available and heterogeneity was high (I² = 0.88). After BH correction across all 15 estimates, KDR–eGFR (q = 0.0027), SEMA6A–diabetic eGFR (q = 0.024) and FGF1–diabetic eGFR (q = 0.038) were prioritized; SEMA6A–CKD did not remain below q = 0.05 (q = 0.077).
 
 These estimates use the Sun et al. 2018 `prot-a` pQTL source, approximate physical-distance pruning and no UKB-PPP 2023 replication. With one to three instruments, weak-instrument bias, horizontal pleiotropy and winner's curse cannot be excluded. We therefore treat the MR layer as a prioritization and sensitivity analysis rather than causal evidence.
 
@@ -194,7 +195,7 @@ Formula databases are shown in the final panel rather than as a separate main cl
 
 ![](C:\Users\yunar\Documents\Codex\2026-12-07\c-users-yunar-desktop-1204\outputs\DKD_main_figures\Figure6_exploratory_triangulation.png){width=15.8cm}
 
-%% Image Caption **Figure 6.** Exploratory causal and formula-target triangulation. a–c, Inverse-variance-weighted MR estimates with 95% confidence intervals for CKD, eGFR and eGFR among people with diabetes. Label parentheses show the number of instruments. Blue and red indicate negative and positive point estimates. d, Candidate presence in TCMSP, HERB and ETCM and the number of MR instruments. MR results are exploratory and formula presence does not establish efficacy.
+%% Image Caption **Figure 6.** Exploratory causal and formula-target triangulation. a–c, MR estimates with 95% confidence intervals for CKD, eGFR and eGFR among people with diabetes. One instrument uses the Wald ratio; two or more use random-effect IVW. Label parentheses show the number of instruments. Blue and red indicate negative and positive point estimates. d, Candidate presence in TCMSP, HERB and ETCM and the number of MR instruments. MR results are exploratory, BH q values are reported in Table 3 and Source Data, and formula presence does not establish efficacy.
 
 ## Sensitivity analyses and boundaries
 
@@ -204,51 +205,51 @@ Distance-aware spatial analysis retained a positive VEGFA–KDR preference (0.06
 
 {{< pagebreak >}}
 
-%% Table Caption **Table 3.** Exploratory plasma-protein MR estimates
+%% Table Caption **Table 3.** Selected exploratory plasma-protein MR estimates
 
-| Exposure | Outcome | IVs | IVW β (95% CI) | P | I² |
-|----------|----------------|----------|------------------------------------|----------|------|
-| VEGFA | CKD | 1 | −0.001 (−0.039, 0.037) | 0.961 | 0 |
-| VEGFA | eGFR | 1 | 0.001 (−0.001, 0.002) | 0.317 | 0 |
-| VEGFA | Diabetic eGFR | 1 | −0.003 (−0.007, 0.001) | 0.182 | 0 |
-| KDR | CKD | 2 | 0.013 (−0.015, 0.041) | 0.372 | 0.78 |
-| KDR | eGFR | 2 | −0.0021 (−0.0032, −0.0010) | 0.00018 | 0.88 |
-| SEMA6A | CKD | 3 | 0.050 (0.008, 0.093) | 0.021 | 0 |
-| SEMA6A | eGFR | 2 | −0.002 (−0.003, 0.000) | 0.054 | 0.78 |
-| SEMA6A | Diabetic eGFR | 2 | −0.0076 (−0.0127, −0.0025) | 0.0032 | 0 |
-| FGF1 | Diabetic eGFR | 1 | −0.017 (−0.030, −0.005) | 0.0077 | 0 |
+| Exposure | Outcome | IVs | Method | β (95% CI) | P | BH q | I² |
+|----------|----------------|------|--------|--------------------------|----------|--------|------|
+| VEGFA | CKD | 1 | Wald | −0.001 (−0.039, 0.037) | 0.961 | 0.961 | — |
+| VEGFA | eGFR | 1 | Wald | 0.001 (−0.001, 0.002) | 0.317 | 0.465 | — |
+| VEGFA | Diabetic eGFR | 1 | Wald | −0.003 (−0.007, 0.001) | 0.182 | 0.342 | — |
+| KDR | CKD | 2 | IVW | 0.013 (−0.015, 0.041) | 0.372 | 0.465 | 0.78 |
+| KDR | eGFR | 2 | IVW | −0.0021 (−0.0032, −0.0010) | 0.00018 | 0.0027 | 0.88 |
+| SEMA6A | CKD | 3 | IVW | 0.050 (0.008, 0.093) | 0.021 | 0.077 | 0 |
+| SEMA6A | eGFR | 2 | IVW | −0.002 (−0.003, 0.000) | 0.054 | 0.161 | 0.78 |
+| SEMA6A | Diabetic eGFR | 2 | IVW | −0.0076 (−0.0127, −0.0025) | 0.0032 | 0.024 | 0 |
+| FGF1 | Diabetic eGFR | 1 | Wald | −0.017 (−0.030, −0.005) | 0.0077 | 0.038 | — |
 
-%% Table Note IVs, number of genetic instruments; IVW, inverse-variance weighting; CI, confidence interval. All estimates are exploratory. Instrument counts of one preclude pleiotropy testing; physical-distance pruning is approximate; the pQTL source is Sun et al. 2018 `prot-a`, not UKB-PPP 2023.
+%% Table Note IVs, number of genetic instruments; IVW, inverse-variance weighting; BH, Benjamini–Hochberg; CI, confidence interval. One instrument uses the Wald ratio, and I² is not defined in that setting. BH q values use all 15 exposure-outcome estimates; all 15 results are shown in Fig. 6 and Source Data. All estimates are exploratory. One or two instruments preclude reliable pleiotropy assessment; physical-distance pruning is approximate; the pQTL source is Sun et al. 2018 `prot-a`, not UKB-PPP 2023. CKD estimates are log odds ratios and eGFR estimates are SD-unit changes per genetically predicted SD higher protein.
 
 # 4. Discussion
 
-The revised analysis shifts the central claim from formula-target prediction to disease progression and immune remodeling. Across staged and independent bulk cohorts, lower VEGFA–KDR abundance was the most stable interface signal, while EDN1–EDNRA moved in the opposite direction [@schiffrin2024; @daehn2014; @weil2012]. The single-cell and spatial layers add a bounded interpretation: disease is associated with reduced axis abundance more clearly than with reversal of sender–receiver architecture.
+This analysis centers on disease progression and immune remodeling rather than formula-target prediction. Across staged and independent bulk cohorts, lower VEGFA–KDR abundance was the most stable interface signal, while EDN1–EDNRA moved in the opposite direction [@schiffrin2024; @daehn2014; @weil2012]. The single-cell and spatial layers add a bounded interpretation: disease is associated with reduced axis abundance more clearly than with reversal of sender–receiver architecture.
 
-The immune findings broaden the mechanism beyond endothelial–podocyte signalling. B/plasma-cell signal increased consistently across four cohorts, with a smaller myeloid increase. The B/plasma result was recovered by both NNLS fractions and marker-score sensitivity analysis, whereas T/NK changes were inconsistent. Bulk deconvolution cannot distinguish resident immune populations from circulating cells or tertiary-lymphoid organization; the result should therefore motivate targeted imaging and flow validation [@conway2020; @ferreira2021].
+The immune findings broaden the mechanism beyond endothelial–podocyte signalling. B/plasma-cell signal increased consistently across four cohorts, with a smaller myeloid increase. The B/plasma result was recovered by both NNLS fractions and marker-score sensitivity analysis. Myeloid NNLS estimates were zero-bounded in several controls, so the myeloid result is supportive rather than definitive. T/NK changes were inconsistent. Bulk deconvolution cannot distinguish resident immune populations from circulating cells or tertiary-lymphoid organization; the result should therefore motivate targeted imaging and flow validation [@conway2020; @ferreira2021].
 
-A regularized composite score transported across cohorts, but its coefficients clarify what the score represents. VEGFA–KDR remained stable across bootstrap fits, whereas immune coefficients were less certain and often crossed zero. The score is useful as a compact progression-associated summary, not as an immune biomarker or a substitute for eGFR, albuminuria or time-to-event validation.
+A regularized composite score transported across cohorts, but its coefficients clarify what the score represents. VEGFA–KDR remained stable across bootstrap fits, whereas immune coefficients were less certain and often crossed zero. The score is useful as a compact progression-associated summary, not as an immune biomarker or a substitute for eGFR, albuminuria or time-to-event validation. Within-cohort normalization preserved discrimination, but calibration, decision-curve utility and prospective validation remain to be tested.
 
 Directionality was preserved in the primary single-cell comparison, but the donor-level differences were imprecise and second-cohort estimates were heterogeneous. This supports conservation of a podocyte-oriented VEGFA axis rather than an absence of disease effect [@eremina2003]. Spatial compatibility likewise prioritizes VEGFA–KDR but remains a co-localization-derived inference [@lettieri2023; @keir2016].
 
-The MR analysis does not provide robust causal support for VEGFA. SEMA6A, KDR and FGF1 produced some small P values, but instrument counts, heterogeneity and source limitations make these estimates exploratory. The appropriate conclusion is that genetic data can prioritize proteins for follow-up, not that the endothelial–podocyte axis has been causally established.
+The MR analysis does not provide robust causal support for VEGFA. Some KDR, SEMA6A and FGF1 point estimates survived exploratory BH correction, but one- or two-instrument analyses, heterogeneity and source limitations make these estimates exploratory. The appropriate conclusion is that genetic data can prioritize proteins for follow-up, not that the endothelial–podocyte axis has been causally established.
 
 Formula mapping is deliberately demoted. VEGFA, KDR and TGFB1 have repeated database accessibility, but these databases do not encode receptor agonism, antagonism, tissue exposure or clinical benefit [@tang2021; @shen2024]. The mapping is therefore an annotation layer for hypothesis generation after the progression and immune analyses [@wu2021; @yang2024].
 
-The main limitations are cross-sectional bulk phenotypes, sparse glomerular single-cell donors, absence of continuous eGFR or albuminuria in most cohorts, marker-constrained deconvolution, approximate MR pruning and limited external spatial data. GSE30529 validates the tubulointerstitial compartment but cannot replace glomerular replication. Experimental work should test endothelial KDR perturbation, immune localization and formula exposure with direct tissue measurements.
+The main limitations are cross-sectional bulk phenotypes, sparse glomerular single-cell donors, absence of continuous eGFR or albuminuria in most cohorts, marker-constrained deconvolution with zero-bounded myeloid estimates, no score calibration, approximate MR pruning and limited external spatial data. The external expressions span different platforms; transport analyses were therefore robustness tests rather than clinical validation. GSE30529 validates the tubulointerstitial compartment but cannot replace glomerular replication. Experimental work should test endothelial KDR perturbation, immune localization and formula exposure with direct tissue measurements.
 
 # 5. Conclusion
 
-DN progression is associated with lower VEGFA–KDR abundance and reproducible immune-composition remodeling, particularly a B/plasma-cell signal. A cross-sectional composite score transports across independent cohorts, but its stable component is vascular rather than immune. Spatial and single-cell data support preservation of the principal sender–receiver direction. Exploratory MR and formula databases provide bounded prioritization only; they do not establish causality, receptor modulation or therapeutic efficacy.
+Across staged and independent cohorts, more advanced DN was associated with lower VEGFA–KDR abundance and reproducible immune-composition remodeling, particularly a B/plasma-cell signal. A cross-sectional composite score transports across independent cohorts, but its stable component is vascular rather than immune. Spatial and single-cell data support preservation of the principal sender–receiver direction. Exploratory MR and formula databases provide bounded prioritization only; they do not establish causality, receptor modulation or therapeutic efficacy.
 
 # 6. Declarations
 
 ## Data availability
 
-All primary human datasets are public resources: GSE142025, GSE30528, GSE96804, GSE30529, GSE261545, GSE307817, GSE131882, GSE209781 and GSE195460. Sun et al. 2018 pQTL summary statistics were accessed through OpenGWAS. Derived tables, source data, scripts, checksums and manifests are included in the submission bundle.
+All primary human datasets are public Gene Expression Omnibus (GEO) resources: GSE142025, GSE30528, GSE96804, GSE30529, GSE261545, GSE307817, GSE131882, GSE209781 and GSE195460 (accessed 10 December 2026). Sun et al. 2018 pQTL summary statistics were accessed through OpenGWAS, and TCMSP, HERB 2.0 and ETCM 2.0 records were obtained from their public query interfaces. Derived tables, figure source data, checksums and analysis outputs generated in this study are available in the [project GitHub release](https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression/releases/tag/v1.0.2). Raw GEO and OpenGWAS source data are not redistributed.
 
 ## Code availability
 
-Analysis and figure-generation code are included in the submission bundle. A public repository URL will be added before journal submission.
+Analysis and figure-generation code are available at the [project GitHub repository](https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression) and archived in [release v1.0.2](https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression/releases/tag/v1.0.2).
 
 ## Ethics approval and consent to participate
 
