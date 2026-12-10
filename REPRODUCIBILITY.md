@@ -48,6 +48,7 @@ python code/run_formula_kdr_virtual_screen.py
 python code/validate_kdr_docking.py
 python code/run_kdr_seed_replicates.py
 python code/build_computational_evidence_ladder.py
+python code/build_priority_decision_rule.py
 ```
 
 ## Figure commands
@@ -69,4 +70,4 @@ python code/figure6_database_crossvalidation.py
 
 ## Version
 
-The files in this repository correspond to manuscript release v1.0.3. Commit hash, tag and release metadata provide the exact computational snapshot.
+The files in this repository correspond to manuscript release v1.0.4. Commit hash, tag and release metadata provide the exact computational snapshot.

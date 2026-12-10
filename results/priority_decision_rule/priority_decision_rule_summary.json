@@ -1,0 +1,18 @@
+{
+  "rule_type": "hierarchical gate assignment; no cross-gate weighting",
+  "gates": [
+    "disease progression and independent-cohort relevance",
+    "single-cell and external cell-context support",
+    "MR instrument direction and leave-one-out stability",
+    "formula mapping plus docking protocol and pocket contacts",
+    "cell-assay tractability and chemical-contrast comparator design"
+  ],
+  "compound_tractability_descriptors": [
+    "molecular weight",
+    "TPSA",
+    "hydrogen-bond donors",
+    "rotatable bonds",
+    "CYS917 polar contact"
+  ],
+  "interpretation_boundary": "Descriptor thresholds and chemical-contrast roles prioritize experiments. They do not measure permeability, exposure, binding, selectivity or efficacy."
+}

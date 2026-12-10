@@ -1,0 +1,5 @@
+﻿target,disease_progression,cell_context,genetic_stability,formula_structural,assigned_track,claim_ceiling
+KDR,pass,partial,fail,pass,formula-structural translational hypothesis,not a robust causal anchor
+SEMA6A,partial,partial,pass,no,parallel genetic lead,no formula or docking claim
+FGF1,exploratory,not primary,mixed,no,secondary genetic lead,no translational claim
+FGFR3,exploratory,not primary,single_trans_instrument,no,not prioritized,no translational claim

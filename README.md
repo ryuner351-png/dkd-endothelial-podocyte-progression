@@ -6,7 +6,7 @@ This repository contains the reproducible analysis materials for:
 
 Repository URL: https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression
 
-Archived manuscript release: https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression/releases/tag/v1.0.3
+Archived manuscript release: https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression/releases/tag/v1.0.4
 
 ## Study scope
 
@@ -23,6 +23,7 @@ The project integrates:
 - AutoDock Vina docking of formula components to KDR;
 - exploratory TCMSP/HERB/ETCM formula-target annotation;
 - a pre-specified, not-yet-executed wet-lab validation protocol.
+- a hierarchical priority rule that assigns targets and compounds to evidence tracks without cross-gate weighting.
 
 The main claim concerns disease progression and immune remodeling at the glomerular endothelial-podocyte interface. Genetic, communication-perturbation and docking results are prioritization layers, not causal or efficacy evidence.
 
@@ -88,6 +89,7 @@ The analysis scripts expect the raw public datasets under `data/` using the path
 - Formula-target presence does not establish activation, exposure, efficacy or safety.
 - Docking uses a single 2OH4 receptor conformation and does not establish binding, selectivity, cellular exposure or efficacy.
 - No wet-lab experiment has been executed; the protocol is a future validation plan.
+- KDR and SEMA6A are assigned to different evidence tracks; no single global target ranking is claimed.
 
 ## Licensing
 

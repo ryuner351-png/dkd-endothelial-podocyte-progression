@@ -121,6 +121,21 @@
 - `estimate`, `uncertainty`, `n`: reported quantity and its design boundary.
 - `claim_ceiling`: maximum statement permitted by that layer.
 
+## Priority decision rule
+
+`results/priority_decision_rule/target_priority_rule.csv`
+
+- `disease_progression`, `cell_context`, `genetic_stability`, `formula_structural`: gate states.
+- `assigned_track`: translational, genetic or secondary track.
+- `claim_ceiling`: maximum inference allowed for each target.
+
+`results/priority_decision_rule/compound_priority_rule.csv`
+
+- `mean_vina_kcal_mol`, `seed_sd_kcal_mol`: three-seed docking summary.
+- `molecular_weight`, `TPSA`, `HBD`, `rotatable_bonds`: tractability descriptors.
+- `cys917_polar_contact`: recurrent polar contact flag.
+- `assigned_use`: primary assay panel, reserve analogue or structural comparator.
+
 ## Formula outputs
 
 `results/TCM_three_database_target_consensus.csv`

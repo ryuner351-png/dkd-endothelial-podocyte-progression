@@ -326,6 +326,47 @@ def main() -> None:
             }
         )
 
+    priority_dir = UPGRADE / "priority_decision_rule"
+    target_priority = pd.read_csv(priority_dir / "target_priority_rule.csv").set_index(
+        "target"
+    )
+    checks.append(
+        {
+            "claim": "KDR and SEMA6A occupy separate priority tracks",
+            "actual": {
+                "KDR": target_priority.loc["KDR", "assigned_track"],
+                "SEMA6A": target_priority.loc["SEMA6A", "assigned_track"],
+            },
+            "expected": {
+                "KDR": "formula-structural translational hypothesis",
+                "SEMA6A": "parallel genetic lead",
+            },
+            "status": "PASS"
+            if target_priority.loc["KDR", "assigned_track"]
+            == "formula-structural translational hypothesis"
+            and target_priority.loc["SEMA6A", "assigned_track"]
+            == "parallel genetic lead"
+            else "FAIL",
+        }
+    )
+
+    compound_priority = pd.read_csv(
+        priority_dir / "compound_priority_rule.csv"
+    ).set_index("compound")
+    primary = compound_priority[
+        compound_priority["assigned_use"].str.startswith("Primary panel")
+    ].index.tolist()
+    checks.append(
+        {
+            "claim": "Compound primary panel follows chemical-contrast rule",
+            "actual": primary,
+            "expected": ["luteolin", "quercetin", "baicalein"],
+            "status": "PASS"
+            if primary == ["luteolin", "quercetin", "baicalein"]
+            else "FAIL",
+        }
+    )
+
     single = json.loads(
         (UPGRADE / "GSE131882_HarmonyLeiden_summary.json").read_text(
             encoding="utf-8"
