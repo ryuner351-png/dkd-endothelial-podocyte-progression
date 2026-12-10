@@ -56,4 +56,4 @@ python code/figure6_database_crossvalidation.py
 
 ## Version
 
-The files in this repository correspond to manuscript v4.0.0. Commit hash and archive metadata provide the exact computational snapshot.
+The files in this repository correspond to manuscript release v1.0.1. Commit hash, tag and release metadata provide the exact computational snapshot.

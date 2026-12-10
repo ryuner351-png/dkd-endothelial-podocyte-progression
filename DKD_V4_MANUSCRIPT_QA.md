@@ -6,6 +6,8 @@
 - PDF rendering: `DKD_manuscript_paper_word_format_v4.pdf`
 - Markdown source: `DKD_manuscript_paper_word_format_v4.md`
 - Reference library: 54 records, all cited and matched to in-text keys
+- Public GitHub repository: https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression
+- Archived release linked in the manuscript: https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression/releases/tag/v1.0.1
 
 ## Word export
 
@@ -48,6 +50,7 @@ The final PDF was rendered page by page. The following pages were additionally c
 - references.
 
 No missing figure, truncated table caption, blank final page or unresolved citation marker was found.
+The Data availability and Code availability URLs were verified as clickable PDF hyperlinks.
 
 ## Citation verification
 
