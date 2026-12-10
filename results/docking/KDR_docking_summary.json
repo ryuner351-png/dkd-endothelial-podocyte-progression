@@ -1,0 +1,99 @@
+{
+  "receptor": "C:\\Users\\yunar\\Desktop\\1206\\work\\dkd_study_run\\results\\docking\\KDR_2OH4_receptor.pdbqt",
+  "box": {
+    "center_x": 2.46,
+    "center_y": 34.813,
+    "center_z": 16.278,
+    "size_x": 24.0,
+    "size_y": 24.0,
+    "size_z": 24.0
+  },
+  "vina": "C:\\Users\\yunar\\Desktop\\1206\\work\\dkd_study_run\\tools_vina.exe",
+  "results": [
+    {
+      "name": "GIG_crystal_ligand",
+      "MOL_ID": "GIG",
+      "role": "crystal_ligand_control",
+      "affinity_kcal_mol": -11.94,
+      "rmsd_lb": 0.0,
+      "rmsd_ub": 0.0,
+      "n_modes": 9,
+      "second_affinity_kcal_mol": -11.04,
+      "top_k_mean_affinity": -11.236666666666665,
+      "out_pdbqt": "C:\\Users\\yunar\\Desktop\\1206\\work\\dkd_study_run\\results\\docking\\poses\\GIG_crystal_ligand_out.pdbqt"
+    },
+    {
+      "name": "luteolin",
+      "MOL_ID": "MOL000006",
+      "role": "formula_candidate",
+      "affinity_kcal_mol": -9.613,
+      "rmsd_lb": 0.0,
+      "rmsd_ub": 0.0,
+      "n_modes": 9,
+      "second_affinity_kcal_mol": -8.732,
+      "top_k_mean_affinity": -8.960333333333333,
+      "out_pdbqt": "C:\\Users\\yunar\\Desktop\\1206\\work\\dkd_study_run\\results\\docking\\poses\\luteolin_out.pdbqt"
+    },
+    {
+      "name": "quercetin",
+      "MOL_ID": "MOL000098",
+      "role": "formula_candidate",
+      "affinity_kcal_mol": -9.518,
+      "rmsd_lb": 0.0,
+      "rmsd_ub": 0.0,
+      "n_modes": 9,
+      "second_affinity_kcal_mol": -7.777,
+      "top_k_mean_affinity": -8.194,
+      "out_pdbqt": "C:\\Users\\yunar\\Desktop\\1206\\work\\dkd_study_run\\results\\docking\\poses\\quercetin_out.pdbqt"
+    },
+    {
+      "name": "baicalein",
+      "MOL_ID": "MOL002714",
+      "role": "formula_candidate",
+      "affinity_kcal_mol": -9.338,
+      "rmsd_lb": 0.0,
+      "rmsd_ub": 0.0,
+      "n_modes": 9,
+      "second_affinity_kcal_mol": -8.617,
+      "top_k_mean_affinity": -8.786333333333333,
+      "out_pdbqt": "C:\\Users\\yunar\\Desktop\\1206\\work\\dkd_study_run\\results\\docking\\poses\\baicalein_out.pdbqt"
+    },
+    {
+      "name": "ellagic acid",
+      "MOL_ID": "MOL001002",
+      "role": "formula_candidate",
+      "affinity_kcal_mol": -8.162,
+      "rmsd_lb": 0.0,
+      "rmsd_ub": 0.0,
+      "n_modes": 9,
+      "second_affinity_kcal_mol": -8.159,
+      "top_k_mean_affinity": -8.158666666666667,
+      "out_pdbqt": "C:\\Users\\yunar\\Desktop\\1206\\work\\dkd_study_run\\results\\docking\\poses\\ellagic_acid_out.pdbqt"
+    },
+    {
+      "name": "Bifendate",
+      "MOL_ID": "MOL000387",
+      "role": "formula_candidate",
+      "affinity_kcal_mol": -6.475,
+      "rmsd_lb": 0.0,
+      "rmsd_ub": 0.0,
+      "n_modes": 9,
+      "second_affinity_kcal_mol": -6.456,
+      "top_k_mean_affinity": -6.4526666666666666,
+      "out_pdbqt": "C:\\Users\\yunar\\Desktop\\1206\\work\\dkd_study_run\\results\\docking\\poses\\Bifendate_out.pdbqt"
+    },
+    {
+      "name": "Myricanone",
+      "MOL_ID": "MOL002135",
+      "role": "formula_candidate",
+      "affinity_kcal_mol": -5.718,
+      "rmsd_lb": 0.0,
+      "rmsd_ub": 0.0,
+      "n_modes": 9,
+      "second_affinity_kcal_mol": -5.202,
+      "top_k_mean_affinity": -5.327333333333333,
+      "out_pdbqt": "C:\\Users\\yunar\\Desktop\\1206\\work\\dkd_study_run\\results\\docking\\poses\\Myricanone_out.pdbqt"
+    }
+  ],
+  "boundary": "Focused docking prioritization only. Docking does not establish binding affinity in cells, agonism, antagonism, selectivity or efficacy."
+}

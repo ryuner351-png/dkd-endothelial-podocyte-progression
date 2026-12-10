@@ -1,0 +1,8 @@
+﻿name,MOL_ID,role,affinity_kcal_mol,rmsd_lb,rmsd_ub,n_modes,second_affinity_kcal_mol,top_k_mean_affinity,out_pdbqt
+GIG_crystal_ligand,GIG,crystal_ligand_control,-11.94,0.0,0.0,9,-11.04,-11.236666666666665,C:\Users\yunar\Desktop\1206\work\dkd_study_run\results\docking\poses\GIG_crystal_ligand_out.pdbqt
+luteolin,MOL000006,formula_candidate,-9.613,0.0,0.0,9,-8.732,-8.960333333333333,C:\Users\yunar\Desktop\1206\work\dkd_study_run\results\docking\poses\luteolin_out.pdbqt
+quercetin,MOL000098,formula_candidate,-9.518,0.0,0.0,9,-7.777,-8.194,C:\Users\yunar\Desktop\1206\work\dkd_study_run\results\docking\poses\quercetin_out.pdbqt
+baicalein,MOL002714,formula_candidate,-9.338,0.0,0.0,9,-8.617,-8.786333333333333,C:\Users\yunar\Desktop\1206\work\dkd_study_run\results\docking\poses\baicalein_out.pdbqt
+ellagic acid,MOL001002,formula_candidate,-8.162,0.0,0.0,9,-8.159,-8.158666666666667,C:\Users\yunar\Desktop\1206\work\dkd_study_run\results\docking\poses\ellagic_acid_out.pdbqt
+Bifendate,MOL000387,formula_candidate,-6.475,0.0,0.0,9,-6.456,-6.4526666666666666,C:\Users\yunar\Desktop\1206\work\dkd_study_run\results\docking\poses\Bifendate_out.pdbqt
+Myricanone,MOL002135,formula_candidate,-5.718,0.0,0.0,9,-5.202,-5.327333333333333,C:\Users\yunar\Desktop\1206\work\dkd_study_run\results\docking\poses\Myricanone_out.pdbqt

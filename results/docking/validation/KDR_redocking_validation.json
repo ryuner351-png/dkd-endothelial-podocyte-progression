@@ -1,0 +1,7 @@
+{
+  "pose_id": "GIG_crystal_ligand",
+  "heavy_atom_symmetry_corrected_rmsd_angstrom": 0.8592409440896077,
+  "n_symmetry_mappings": 12,
+  "pass_threshold_2_angstrom": true,
+  "definition": "Element- and connectivity-preserving minimum RMSD between the docked pose and the 2OH4 GIG crystal conformation in the same receptor coordinate frame; no receptor alignment was applied."
+}

@@ -5,6 +5,7 @@
 - Python 3.12
 - NumPy, pandas, SciPy, scikit-learn and matplotlib
 - harmonypy, leidenalg and python-igraph for single-cell integration
+- RDKit, Meeko, Gemmi, NetworkX and AutoDock Vina 1.2.7 for docking
 
 Install with:
 
@@ -27,6 +28,8 @@ data/
   GSE131882_matrix/
   GSE209781_extracted/
   GSE195460/
+  KDR_2OH4.pdb
+  GIG.cif
   annotation_packages/
 ```
 
@@ -37,6 +40,14 @@ The processed results needed to inspect the reported analyses are already in `re
 ```bash
 python code/upgrade_immune_deconvolution_risk.py
 python code/run_d9_exploratory_mr.py
+python code/audit_d9_mr_robustness.py
+python code/run_virtual_perturbation.py
+python code/prepare_kdr_docking_inputs.py
+python code/run_kdr_docking.py
+python code/run_formula_kdr_virtual_screen.py
+python code/validate_kdr_docking.py
+python code/run_kdr_seed_replicates.py
+python code/build_computational_evidence_ladder.py
 ```
 
 ## Figure commands
@@ -50,10 +61,12 @@ python code/figure3_immune_risk_v4.py
 python code/figure3_spatial_direction.py
 python code/figure4_singlecell_direction.py
 python code/figure6_exploratory_triangulation_v4.py
+python code/figure7_evidence_ladder_v5.py
+python code/figure8_docking_prioritization_v5.py
 python code/figure5_formula_mapping.py
 python code/figure6_database_crossvalidation.py
 ```
 
 ## Version
 
-The files in this repository correspond to manuscript release v1.0.2. Commit hash, tag and release metadata provide the exact computational snapshot.
+The files in this repository correspond to manuscript release v1.0.3. Commit hash, tag and release metadata provide the exact computational snapshot.

@@ -224,6 +224,106 @@
       "status": "PASS"
     },
     {
+      "claim": "KDR-eGFR instrument directions are opposite",
+      "actual": [
+        0.0001734454947532738,
+        -0.0032662884648444216
+      ],
+      "expected": "one negative and one positive Wald ratio",
+      "status": "PASS"
+    },
+    {
+      "claim": "SEMA6A diabetic eGFR instrument directions are concordant",
+      "actual": [
+        -0.010384850335980451,
+        -0.006548788474132285
+      ],
+      "expected": "both negative Wald ratios",
+      "status": "PASS"
+    },
+    {
+      "claim": "VEGFA-KDR communication permutation result",
+      "actual": {
+        "difference": -0.18049566412527085,
+        "p": 0.8
+      },
+      "expected": {
+        "difference": -0.180496,
+        "p": 0.8
+      },
+      "status": "PASS"
+    },
+    {
+      "claim": "VEGFA-KDR module coupling permutation result",
+      "actual": {
+        "pearson_r": 0.6277957660946581,
+        "p": 0.1745825417458254
+      },
+      "expected": {
+        "pearson_r": 0.627796,
+        "p": 0.174583
+      },
+      "status": "PASS"
+    },
+    {
+      "claim": "KDR co-crystal redocking RMSD",
+      "actual": 0.8592409440896077,
+      "expected": 0.859241,
+      "status": "PASS"
+    },
+    {
+      "claim": "KDR formula screen inputs, successes and failures",
+      "actual": {
+        "rows": 91,
+        "docked": 88,
+        "failed": 3,
+        "duplicate_inchikey_rows": 0
+      },
+      "expected": {
+        "rows": 91,
+        "docked": 88,
+        "failed": 3,
+        "duplicate_inchikey_rows": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "claim": "luteolin three-seed docking mean and SD",
+      "actual": {
+        "mean": -9.603666666666667,
+        "sd": 0.010066445913694136
+      },
+      "expected": {
+        "mean": -9.603667,
+        "sd": 0.010066
+      },
+      "status": "PASS"
+    },
+    {
+      "claim": "quercetin three-seed docking mean and SD",
+      "actual": {
+        "mean": -9.517666666666667,
+        "sd": 0.00251661147842313
+      },
+      "expected": {
+        "mean": -9.517667,
+        "sd": 0.002517
+      },
+      "status": "PASS"
+    },
+    {
+      "claim": "baicalein three-seed docking mean and SD",
+      "actual": {
+        "mean": -9.347,
+        "sd": 0.007937253933194072
+      },
+      "expected": {
+        "mean": -9.347,
+        "sd": 0.007937
+      },
+      "status": "PASS"
+    },
+    {
       "claim": "GSE131882 cells after QC",
       "actual": 27651,
       "expected": 27651,
@@ -260,6 +360,6 @@
       "status": "PASS"
     }
   ],
-  "n_checks": 31,
+  "n_checks": 40,
   "n_fail": 0
 }

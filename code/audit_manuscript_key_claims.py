@@ -4,6 +4,7 @@ import json
 import math
 from pathlib import Path
 
+import numpy as np
 import pandas as pd
 
 
@@ -176,6 +177,151 @@ def main() -> None:
                 "expected": [p_expected, q_expected],
                 "status": "PASS"
                 if close(row["ivw_p"], p_expected) and close(row["bh_q"], q_expected)
+                else "FAIL",
+            }
+        )
+
+    mr_instruments = pd.read_csv(UPGRADE / "D9_MR_instrument_level.csv")
+    kdr_egfr = mr_instruments[
+        (mr_instruments["exposure"] == "KDR")
+        & (mr_instruments["outcome"] == "eGFR")
+    ]
+    checks.append(
+        {
+            "claim": "KDR-eGFR instrument directions are opposite",
+            "actual": kdr_egfr["wald_ratio"].tolist(),
+            "expected": "one negative and one positive Wald ratio",
+            "status": "PASS"
+            if len(kdr_egfr) == 2
+            and np.sign(kdr_egfr["wald_ratio"]).nunique() == 2
+            else "FAIL",
+        }
+    )
+    sema_diabetes = mr_instruments[
+        (mr_instruments["exposure"] == "SEMA6A")
+        & (mr_instruments["outcome"] == "eGFR_diabetes")
+    ]
+    checks.append(
+        {
+            "claim": "SEMA6A diabetic eGFR instrument directions are concordant",
+            "actual": sema_diabetes["wald_ratio"].tolist(),
+            "expected": "both negative Wald ratios",
+            "status": "PASS"
+            if len(sema_diabetes) == 2
+            and (sema_diabetes["wald_ratio"] < 0).all()
+            else "FAIL",
+        }
+    )
+
+    communication_tests = pd.read_csv(
+        UPGRADE / "virtual_perturbation_communication_group_tests.csv"
+    ).set_index("pair")
+    communication_row = communication_tests.loc["VEGFA>KDR"]
+    checks.append(
+        {
+            "claim": "VEGFA-KDR communication permutation result",
+            "actual": {
+                "difference": communication_row["difference_disease_minus_control"],
+                "p": communication_row["exact_permutation_p"],
+            },
+            "expected": {"difference": -0.180496, "p": 0.8},
+            "status": "PASS"
+            if close(
+                communication_row["difference_disease_minus_control"],
+                -0.180496,
+                tolerance=1e-5,
+            )
+            and close(communication_row["exact_permutation_p"], 0.8)
+            else "FAIL",
+        }
+    )
+
+    coupling = pd.read_csv(UPGRADE / "virtual_perturbation_module_coupling.csv")
+    coupling_row = coupling[coupling["pair"] == "VEGFA>KDR"].iloc[0]
+    checks.append(
+        {
+            "claim": "VEGFA-KDR module coupling permutation result",
+            "actual": {
+                "pearson_r": coupling_row["pearson_r"],
+                "p": coupling_row["pearson_permutation_p"],
+            },
+            "expected": {"pearson_r": 0.627796, "p": 0.174583},
+            "status": "PASS"
+            if close(coupling_row["pearson_r"], 0.627796)
+            and close(coupling_row["pearson_permutation_p"], 0.174583)
+            else "FAIL",
+        }
+    )
+
+    redocking = json.loads(
+        (RESULTS / "docking" / "validation" / "KDR_redocking_validation.json").read_text(
+            encoding="utf-8"
+        )
+    )
+    checks.append(
+        {
+            "claim": "KDR co-crystal redocking RMSD",
+            "actual": redocking["heavy_atom_symmetry_corrected_rmsd_angstrom"],
+            "expected": 0.859241,
+            "status": "PASS"
+            if close(
+                redocking["heavy_atom_symmetry_corrected_rmsd_angstrom"],
+                0.859241,
+            )
+            and redocking["pass_threshold_2_angstrom"]
+            else "FAIL",
+        }
+    )
+
+    screen_audit = json.loads(
+        (
+            RESULTS
+            / "docking"
+            / "formula_screen"
+            / "KDR_formula_virtual_screen_audit.json"
+        ).read_text(encoding="utf-8")
+    )
+    checks.append(
+        {
+            "claim": "KDR formula screen inputs, successes and failures",
+            "actual": {
+                "rows": screen_audit["rows"],
+                "docked": screen_audit["docked"],
+                "failed": screen_audit["failed"],
+                "duplicate_inchikey_rows": screen_audit["duplicate_inchikey_rows"],
+            },
+            "expected": {
+                "rows": 91,
+                "docked": 88,
+                "failed": 3,
+                "duplicate_inchikey_rows": 0,
+            },
+            "status": "PASS"
+            if screen_audit["rows"] == 91
+            and screen_audit["docked"] == 88
+            and screen_audit["failed"] == 3
+            and screen_audit["duplicate_inchikey_rows"] == 0
+            else "FAIL",
+        }
+    )
+
+    seed_summary = pd.read_csv(
+        RESULTS / "docking" / "seed_replicates" / "KDR_seed_replicate_summary.csv"
+    ).set_index("name")
+    for compound, mean_expected, sd_expected in [
+        ("luteolin", -9.603667, 0.010066),
+        ("quercetin", -9.517667, 0.002517),
+        ("baicalein", -9.347000, 0.007937),
+    ]:
+        row = seed_summary.loc[compound]
+        checks.append(
+            {
+                "claim": f"{compound} three-seed docking mean and SD",
+                "actual": {"mean": row["mean"], "sd": row["std"]},
+                "expected": {"mean": mean_expected, "sd": sd_expected},
+                "status": "PASS"
+                if close(row["mean"], mean_expected)
+                and close(row["std"], sd_expected)
                 else "FAIL",
             }
         )

@@ -1,0 +1,83 @@
+{
+  "seeds": [
+    20261210,
+    20261211,
+    20261212
+  ],
+  "exhaustiveness": 32,
+  "ligands": [
+    "Paeoniflorigenone",
+    "Baicalin",
+    "luteolin",
+    "quercetin",
+    "kaempferol",
+    "baicalein",
+    "GIG_crystal_ligand"
+  ],
+  "summary": [
+    {
+      "name": "Baicalin",
+      "mean": -9.831333333333333,
+      "std": 0.01011599393699575,
+      "min": -9.843,
+      "max": -9.825,
+      "count": 3,
+      "range": 0.018000000000000682
+    },
+    {
+      "name": "GIG_crystal_ligand",
+      "mean": -11.883333333333333,
+      "std": 0.08962886439832488,
+      "min": -11.94,
+      "max": -11.78,
+      "count": 3,
+      "range": 0.16000000000000014
+    },
+    {
+      "name": "Paeoniflorigenone",
+      "mean": -9.917333333333334,
+      "std": 0.019756855350315846,
+      "min": -9.935,
+      "max": -9.896,
+      "count": 3,
+      "range": 0.0389999999999997
+    },
+    {
+      "name": "baicalein",
+      "mean": -9.347,
+      "std": 0.007937253933194072,
+      "min": -9.353,
+      "max": -9.338,
+      "count": 3,
+      "range": 0.015000000000000568
+    },
+    {
+      "name": "kaempferol",
+      "mean": -9.433333333333332,
+      "std": 0.003511884584283691,
+      "min": -9.437,
+      "max": -9.43,
+      "count": 3,
+      "range": 0.006999999999999673
+    },
+    {
+      "name": "luteolin",
+      "mean": -9.603666666666667,
+      "std": 0.010066445913694136,
+      "min": -9.613,
+      "max": -9.593,
+      "count": 3,
+      "range": 0.019999999999999574
+    },
+    {
+      "name": "quercetin",
+      "mean": -9.517666666666667,
+      "std": 0.00251661147842313,
+      "min": -9.52,
+      "max": -9.515,
+      "count": 3,
+      "range": 0.004999999999999005
+    }
+  ],
+  "boundary": "Seed variability measures search reproducibility, not experimental binding affinity or target engagement."
+}

@@ -1,0 +1,16 @@
+﻿exposure,outcome,n_instruments,n_cis,n_trans,all_wald_ratios_same_direction,leave_one_out_direction_stable,ivw_i2,bh_q,robustness_classification
+FGF1,CKD,2,0,2,True,True,0.0,0.6794111843291629,fragile_exploratory
+FGFR3,CKD,2,1,1,True,True,0.0,0.4649280318101613,fragile_exploratory
+KDR,CKD,2,1,1,False,False,0.775316582726125,0.4649280318101613,fragile_exploratory
+SEMA6A,CKD,3,1,2,True,True,0.0,0.07747442655832523,fragile_exploratory
+VEGFA,CKD,1,1,0,False,True,,0.9610942321360743,single_instrument_exploratory
+FGF1,eGFR,2,0,2,False,False,0.3458513934251093,0.4649280318101613,fragile_exploratory
+FGFR3,eGFR,1,0,1,False,True,,0.34204207397200476,single_instrument_exploratory
+KDR,eGFR,2,1,1,False,False,0.8831223575925333,0.002685012967710001,fragile_exploratory
+SEMA6A,eGFR,2,1,1,False,False,0.7767063490398565,0.16113937366542644,fragile_exploratory
+VEGFA,eGFR,1,1,0,False,True,,0.4649280318101613,single_instrument_exploratory
+FGF1,eGFR_diabetes,1,0,1,False,True,,0.03830380567589726,single_instrument_exploratory
+FGFR3,eGFR_diabetes,1,0,1,False,True,,0.738381982263591,single_instrument_exploratory
+KDR,eGFR_diabetes,1,0,1,False,True,,0.27399645849779003,single_instrument_exploratory
+SEMA6A,eGFR_diabetes,2,1,1,True,True,0.0,0.024334820379293076,directionally_robust_exploratory
+VEGFA,eGFR_diabetes,1,1,0,False,True,,0.34204207397200476,single_instrument_exploratory

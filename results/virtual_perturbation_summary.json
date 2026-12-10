@@ -1,0 +1,242 @@
+{
+  "samples": [
+    "control.s1",
+    "control.s2",
+    "control.s3",
+    "diabetes.s1",
+    "diabetes.s2",
+    "diabetes.s3"
+  ],
+  "target_genes": [
+    "VEGFA",
+    "KDR",
+    "FLT1",
+    "EDN1",
+    "EDNRA",
+    "TGFB1",
+    "TGFBR1",
+    "PECAM1",
+    "NPHS1"
+  ],
+  "modules": {
+    "Endothelial_identity": [
+      "PECAM1",
+      "EMCN",
+      "KDR",
+      "FLT1",
+      "EGFL7"
+    ],
+    "Endothelial_inflammation": [
+      "ICAM1",
+      "VCAM1",
+      "CCL2",
+      "CXCL8",
+      "IL6",
+      "NFKB1",
+      "RELA",
+      "STAT1"
+    ],
+    "Podocyte_identity": [
+      "NPHS1",
+      "NPHS2",
+      "PODXL",
+      "WT1",
+      "PLA2R1"
+    ],
+    "Podocyte_injury": [
+      "NPHS1",
+      "NPHS2",
+      "PLA2R1",
+      "HIF1A",
+      "SERPINE1"
+    ]
+  },
+  "pair_results": [
+    {
+      "pair": "VEGFA>KDR",
+      "control_score": 1.3060041750311082,
+      "disease_score": 1.1255085109058374,
+      "communication_restoration_proxy": 1.1657400425673898,
+      "legacy_rescue_to_control_score": 1.1657400425673898,
+      "control_minus_disease": 0.18049566412527085,
+      "gap_closure_fraction": 0.22289472634439714,
+      "ligand_KO_delta": 1.1255085109058374,
+      "receptor_KO_delta": 1.1255085109058374
+    },
+    {
+      "pair": "VEGFA>FLT1",
+      "control_score": 16.187415077320964,
+      "disease_score": 18.44274293765775,
+      "communication_restoration_proxy": 13.731783423704842,
+      "legacy_rescue_to_control_score": 13.731783423704842,
+      "control_minus_disease": -2.255327860336788,
+      "gap_closure_fraction": 2.088813603025071,
+      "ligand_KO_delta": 18.44274293765775,
+      "receptor_KO_delta": 18.44274293765775
+    },
+    {
+      "pair": "EDN1>EDNRA_PE",
+      "control_score": 0.00013027575937468508,
+      "disease_score": 0.0002957465688397665,
+      "communication_restoration_proxy": 0.00010054393396108161,
+      "legacy_rescue_to_control_score": 0.00010054393396108161,
+      "control_minus_disease": -0.00016547080946508144,
+      "gap_closure_fraction": 1.1796801835303623,
+      "ligand_KO_delta": 0.0002957465688397665,
+      "receptor_KO_delta": 0.0002957465688397665
+    },
+    {
+      "pair": "EDN1>EDNRA_EP",
+      "control_score": 0.004191424242928302,
+      "disease_score": 0.0031866443505597585,
+      "communication_restoration_proxy": 0.004063898981219529,
+      "legacy_rescue_to_control_score": 0.004063898981219529,
+      "control_minus_disease": 0.0010047798923685431,
+      "gap_closure_fraction": 0.8730813955600163,
+      "ligand_KO_delta": 0.0031866443505597585,
+      "receptor_KO_delta": 0.0031866443505597585
+    },
+    {
+      "pair": "TGFB1>TGFBR1",
+      "control_score": 0.028456505514026703,
+      "disease_score": 0.042488876328005735,
+      "communication_restoration_proxy": 0.028510968231278563,
+      "legacy_rescue_to_control_score": 0.028510968231278563,
+      "control_minus_disease": -0.014032370813979032,
+      "gap_closure_fraction": 0.9961187800711763,
+      "ligand_KO_delta": 0.042488876328005735,
+      "receptor_KO_delta": 0.042488876328005735
+    }
+  ],
+  "communication_group_tests": [
+    {
+      "pair": "VEGFA>KDR",
+      "n_control": 3,
+      "n_disease": 3,
+      "control_mean": 1.3060041750311082,
+      "disease_mean": 1.1255085109058374,
+      "difference_disease_minus_control": -0.18049566412527085,
+      "bootstrap_ci_low": -1.1788122996471633,
+      "bootstrap_ci_high": 0.987679124999605,
+      "exact_permutation_p": 0.8
+    },
+    {
+      "pair": "VEGFA>FLT1",
+      "n_control": 3,
+      "n_disease": 3,
+      "control_mean": 16.187415077320964,
+      "disease_mean": 18.44274293765775,
+      "difference_disease_minus_control": 2.255327860336788,
+      "bootstrap_ci_low": -15.541103634251998,
+      "bootstrap_ci_high": 20.05175935492558,
+      "exact_permutation_p": 0.9
+    },
+    {
+      "pair": "EDN1>EDNRA_PE",
+      "n_control": 3,
+      "n_disease": 3,
+      "control_mean": 0.00013027575937468508,
+      "disease_mean": 0.0002957465688397665,
+      "difference_disease_minus_control": 0.00016547080946508144,
+      "bootstrap_ci_low": -0.0001464433370119335,
+      "bootstrap_ci_high": 0.0004475029216503078,
+      "exact_permutation_p": 0.5
+    },
+    {
+      "pair": "EDN1>EDNRA_EP",
+      "n_control": 3,
+      "n_disease": 3,
+      "control_mean": 0.004191424242928302,
+      "disease_mean": 0.0031866443505597585,
+      "difference_disease_minus_control": -0.0010047798923685431,
+      "bootstrap_ci_low": -0.005758136975525524,
+      "bootstrap_ci_high": 0.0031866443505597585,
+      "exact_permutation_p": 0.8
+    },
+    {
+      "pair": "TGFB1>TGFBR1",
+      "n_control": 3,
+      "n_disease": 3,
+      "control_mean": 0.028456505514026703,
+      "disease_mean": 0.042488876328005735,
+      "difference_disease_minus_control": 0.014032370813979032,
+      "bootstrap_ci_low": -0.006556802385278001,
+      "bootstrap_ci_high": 0.033208692469989684,
+      "exact_permutation_p": 0.4
+    }
+  ],
+  "module_coupling": [
+    {
+      "pair": "VEGFA>KDR",
+      "receiver_module": "Endothelial_identity",
+      "slope": 0.517488738962478,
+      "parametric_p_value": 0.18202214626918845,
+      "pearson_r": 0.6277957660946581,
+      "pearson_permutation_p": 0.1745825417458254,
+      "spearman_rho": 0.3714285714285715,
+      "spearman_permutation_p": 0.49345065493450657,
+      "predicted_KO_module_change": -0.5824379800001982,
+      "predicted_rescue_module_change": 0.020819364586065797,
+      "n": 6
+    },
+    {
+      "pair": "VEGFA>FLT1",
+      "receiver_module": "Endothelial_identity",
+      "slope": 0.03953070824537423,
+      "parametric_p_value": 0.05837656324796532,
+      "pearson_r": 0.795641102459004,
+      "pearson_permutation_p": 0.06379362063793621,
+      "spearman_rho": 1.0,
+      "spearman_permutation_p": 0.0029997000299970002,
+      "predicted_KO_module_change": -0.7290546903129846,
+      "predicted_rescue_module_change": -0.18622756610184246,
+      "n": 6
+    },
+    {
+      "pair": "EDN1>EDNRA_PE",
+      "receiver_module": "Endothelial_identity",
+      "slope": 1268.0967698020495,
+      "parametric_p_value": 0.3615565355699109,
+      "pearson_r": 0.45756093523636177,
+      "pearson_permutation_p": 0.3818618138186181,
+      "spearman_rho": 0.4928053803045812,
+      "spearman_permutation_p": 0.32256774322567744,
+      "predicted_KO_module_change": -0.3750352686257474,
+      "predicted_rescue_module_change": -0.2475358307465092,
+      "n": 6
+    },
+    {
+      "pair": "EDN1>EDNRA_EP",
+      "receiver_module": "Podocyte_injury",
+      "slope": -29.828039216274924,
+      "parametric_p_value": 0.6566053203600724,
+      "pearson_r": -0.23315463251017507,
+      "pearson_permutation_p": 0.7070292970702929,
+      "spearman_rho": -0.028571428571428574,
+      "spearman_permutation_p": 1.0,
+      "predicted_KO_module_change": 0.09505135265681741,
+      "predicted_rescue_module_change": -0.02616678552597841,
+      "n": 6
+    },
+    {
+      "pair": "TGFB1>TGFBR1",
+      "receiver_module": "Podocyte_injury",
+      "slope": 1.5554662219495172,
+      "parametric_p_value": 0.9091717101711526,
+      "pearson_r": 0.06062647214896569,
+      "pearson_permutation_p": 0.9266073392660734,
+      "spearman_rho": -0.08571428571428573,
+      "spearman_permutation_p": 0.922107789221078,
+      "predicted_KO_module_change": -0.06609001193680336,
+      "predicted_rescue_module_change": -0.02174216389797378,
+      "n": 6
+    }
+  ],
+  "inference": {
+    "bootstrap_iterations": 10000,
+    "permutation_iterations": 10000,
+    "communication_test": "Two-sided exact donor-label permutation test of the difference in mean communication score.",
+    "module_coupling_test": "Two-sided permutation test of Pearson and Spearman correlations. The parametric regression p value is retained only as a sensitivity result."
+  },
+  "interpretation_boundary": "Communication-level perturbation changes ligand or receptor expression and recomputes a mass-action score. It is not a gene-regulatory-network KO, a causal experiment, or a validated signalling measurement. Module coupling uses donor-level scores and is exploratory. With six donors, permutation p values are descriptive rather than confirmatory."
+}

@@ -12,3 +12,4 @@ Sun et al. 2018	pQTL genetics	exploratory MR	OpenGWAS prot-a	https://gwas.mrcieu
 TCMSP 2.3	TCM pharmacology	formula-target annotation	database query	https://tcmsp-e.com/	no
 HERB 2.0	TCM pharmacology	formula-target annotation	database query	http://herb.ac.cn/	no
 ETCM 2.0	TCM pharmacology	formula-target annotation	formula TCMIP-F-F-15917	http://www.tcmip.cn/	no
+PDB 2OH4	protein structure	KDR docking and co-crystal redocking	X-ray structure of VEGFR2 with GIG	https://www.rcsb.org/structure/2OH4	derived inputs only

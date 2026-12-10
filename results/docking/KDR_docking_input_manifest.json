@@ -1,0 +1,73 @@
+{
+  "receptor_source": "C:\\Users\\yunar\\Desktop\\1206\\work\\dkd_study_run\\data\\KDR_2OH4.pdb",
+  "receptor_pdbqt": "C:\\Users\\yunar\\Desktop\\1206\\work\\dkd_study_run\\results\\docking\\KDR_2OH4_receptor.pdbqt",
+  "box_center": [
+    2.460111111111111,
+    34.81255555555555,
+    16.27802777777778
+  ],
+  "box_size": [
+    24,
+    24,
+    24
+  ],
+  "ligands": [
+    {
+      "name": "ellagic acid",
+      "MOL_ID": "MOL001002",
+      "smiles": "O=c1oc2c(O)c(O)cc3c(=O)oc4c(O)c(O)cc1c4c23",
+      "role": "formula_candidate",
+      "sdf": "C:\\Users\\yunar\\Desktop\\1206\\work\\dkd_study_run\\results\\docking\\ligands\\ellagic_acid.sdf",
+      "pdbqt": "C:\\Users\\yunar\\Desktop\\1206\\work\\dkd_study_run\\results\\docking\\ligands\\ellagic_acid.pdbqt"
+    },
+    {
+      "name": "Myricanone",
+      "MOL_ID": "MOL002135",
+      "smiles": "COc1c2cc(c(O)c1OC)CCCCC(=O)CCc1ccc(O)c-2c1",
+      "role": "formula_candidate",
+      "sdf": "C:\\Users\\yunar\\Desktop\\1206\\work\\dkd_study_run\\results\\docking\\ligands\\Myricanone.sdf",
+      "pdbqt": "C:\\Users\\yunar\\Desktop\\1206\\work\\dkd_study_run\\results\\docking\\ligands\\Myricanone.pdbqt"
+    },
+    {
+      "name": "baicalein",
+      "MOL_ID": "MOL002714",
+      "smiles": "O=c1cc(-c2ccccc2)oc2cc(O)c(O)c(O)c12",
+      "role": "formula_candidate",
+      "sdf": "C:\\Users\\yunar\\Desktop\\1206\\work\\dkd_study_run\\results\\docking\\ligands\\baicalein.sdf",
+      "pdbqt": "C:\\Users\\yunar\\Desktop\\1206\\work\\dkd_study_run\\results\\docking\\ligands\\baicalein.pdbqt"
+    },
+    {
+      "name": "Bifendate",
+      "MOL_ID": "MOL000387",
+      "smiles": "COC(=O)c1cc(OC)c2c(c1-c1c(C(=O)OC)cc(OC)c3c1OCO3)OCO2",
+      "role": "formula_candidate",
+      "sdf": "C:\\Users\\yunar\\Desktop\\1206\\work\\dkd_study_run\\results\\docking\\ligands\\Bifendate.sdf",
+      "pdbqt": "C:\\Users\\yunar\\Desktop\\1206\\work\\dkd_study_run\\results\\docking\\ligands\\Bifendate.pdbqt"
+    },
+    {
+      "name": "luteolin",
+      "MOL_ID": "MOL000006",
+      "smiles": "O=c1cc(-c2ccc(O)c(O)c2)oc2cc(O)cc(O)c12",
+      "role": "formula_candidate",
+      "sdf": "C:\\Users\\yunar\\Desktop\\1206\\work\\dkd_study_run\\results\\docking\\ligands\\luteolin.sdf",
+      "pdbqt": "C:\\Users\\yunar\\Desktop\\1206\\work\\dkd_study_run\\results\\docking\\ligands\\luteolin.pdbqt"
+    },
+    {
+      "name": "quercetin",
+      "MOL_ID": "MOL000098",
+      "smiles": "O=c1c(O)c(-c2ccc(O)c(O)c2)oc2cc(O)cc(O)c12",
+      "role": "formula_candidate",
+      "sdf": "C:\\Users\\yunar\\Desktop\\1206\\work\\dkd_study_run\\results\\docking\\ligands\\quercetin.sdf",
+      "pdbqt": "C:\\Users\\yunar\\Desktop\\1206\\work\\dkd_study_run\\results\\docking\\ligands\\quercetin.pdbqt"
+    },
+    {
+      "name": "GIG_crystal_ligand",
+      "MOL_ID": "GIG",
+      "smiles": "COC(=O)NC1=NC2=C(N1)C=C(C=C2)OC3=CC=C(C=C3)NC(=O)NC4=C(C=CC(=C4)C(F)(F)F)F",
+      "role": "crystal_ligand_control",
+      "sdf": "C:\\Users\\yunar\\Desktop\\1206\\work\\dkd_study_run\\results\\docking\\ligands\\GIG_crystal_ligand.sdf",
+      "pdbqt": "C:\\Users\\yunar\\Desktop\\1206\\work\\dkd_study_run\\results\\docking\\ligands\\GIG_crystal_ligand.pdbqt"
+    }
+  ],
+  "boundary": "Focused docking, not a broad virtual screen. Docking cannot establish agonist, antagonist or efficacy."
+}

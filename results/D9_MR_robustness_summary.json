@@ -1,0 +1,190 @@
+{
+  "definitions": {
+    "cis": "Within 1 Mb of the GRCh37 gene window.",
+    "fragile_exploratory": "Not robust by at least one of: fewer than two instruments, no cis instrument, discordant Wald ratios, leave-one-out sign change, I2 >= 0.5, or FDR q >= 0.05.",
+    "directionally_robust_exploratory": "All prespecified descriptive criteria pass; this remains exploratory and is not confirmatory causal evidence."
+  },
+  "audit": [
+    {
+      "exposure": "FGF1",
+      "outcome": "CKD",
+      "n_instruments": 2,
+      "n_cis": 0,
+      "n_trans": 2,
+      "all_wald_ratios_same_direction": true,
+      "leave_one_out_direction_stable": true,
+      "ivw_i2": 0.0,
+      "bh_q": 0.6794111843291629,
+      "robustness_classification": "fragile_exploratory"
+    },
+    {
+      "exposure": "FGFR3",
+      "outcome": "CKD",
+      "n_instruments": 2,
+      "n_cis": 1,
+      "n_trans": 1,
+      "all_wald_ratios_same_direction": true,
+      "leave_one_out_direction_stable": true,
+      "ivw_i2": 0.0,
+      "bh_q": 0.4649280318101613,
+      "robustness_classification": "fragile_exploratory"
+    },
+    {
+      "exposure": "KDR",
+      "outcome": "CKD",
+      "n_instruments": 2,
+      "n_cis": 1,
+      "n_trans": 1,
+      "all_wald_ratios_same_direction": false,
+      "leave_one_out_direction_stable": false,
+      "ivw_i2": 0.775316582726125,
+      "bh_q": 0.4649280318101613,
+      "robustness_classification": "fragile_exploratory"
+    },
+    {
+      "exposure": "SEMA6A",
+      "outcome": "CKD",
+      "n_instruments": 3,
+      "n_cis": 1,
+      "n_trans": 2,
+      "all_wald_ratios_same_direction": true,
+      "leave_one_out_direction_stable": true,
+      "ivw_i2": 0.0,
+      "bh_q": 0.07747442655832523,
+      "robustness_classification": "fragile_exploratory"
+    },
+    {
+      "exposure": "VEGFA",
+      "outcome": "CKD",
+      "n_instruments": 1,
+      "n_cis": 1,
+      "n_trans": 0,
+      "all_wald_ratios_same_direction": false,
+      "leave_one_out_direction_stable": true,
+      "ivw_i2": NaN,
+      "bh_q": 0.9610942321360743,
+      "robustness_classification": "single_instrument_exploratory"
+    },
+    {
+      "exposure": "FGF1",
+      "outcome": "eGFR",
+      "n_instruments": 2,
+      "n_cis": 0,
+      "n_trans": 2,
+      "all_wald_ratios_same_direction": false,
+      "leave_one_out_direction_stable": false,
+      "ivw_i2": 0.3458513934251093,
+      "bh_q": 0.4649280318101613,
+      "robustness_classification": "fragile_exploratory"
+    },
+    {
+      "exposure": "FGFR3",
+      "outcome": "eGFR",
+      "n_instruments": 1,
+      "n_cis": 0,
+      "n_trans": 1,
+      "all_wald_ratios_same_direction": false,
+      "leave_one_out_direction_stable": true,
+      "ivw_i2": NaN,
+      "bh_q": 0.34204207397200476,
+      "robustness_classification": "single_instrument_exploratory"
+    },
+    {
+      "exposure": "KDR",
+      "outcome": "eGFR",
+      "n_instruments": 2,
+      "n_cis": 1,
+      "n_trans": 1,
+      "all_wald_ratios_same_direction": false,
+      "leave_one_out_direction_stable": false,
+      "ivw_i2": 0.8831223575925333,
+      "bh_q": 0.002685012967710001,
+      "robustness_classification": "fragile_exploratory"
+    },
+    {
+      "exposure": "SEMA6A",
+      "outcome": "eGFR",
+      "n_instruments": 2,
+      "n_cis": 1,
+      "n_trans": 1,
+      "all_wald_ratios_same_direction": false,
+      "leave_one_out_direction_stable": false,
+      "ivw_i2": 0.7767063490398565,
+      "bh_q": 0.16113937366542644,
+      "robustness_classification": "fragile_exploratory"
+    },
+    {
+      "exposure": "VEGFA",
+      "outcome": "eGFR",
+      "n_instruments": 1,
+      "n_cis": 1,
+      "n_trans": 0,
+      "all_wald_ratios_same_direction": false,
+      "leave_one_out_direction_stable": true,
+      "ivw_i2": NaN,
+      "bh_q": 0.4649280318101613,
+      "robustness_classification": "single_instrument_exploratory"
+    },
+    {
+      "exposure": "FGF1",
+      "outcome": "eGFR_diabetes",
+      "n_instruments": 1,
+      "n_cis": 0,
+      "n_trans": 1,
+      "all_wald_ratios_same_direction": false,
+      "leave_one_out_direction_stable": true,
+      "ivw_i2": NaN,
+      "bh_q": 0.03830380567589726,
+      "robustness_classification": "single_instrument_exploratory"
+    },
+    {
+      "exposure": "FGFR3",
+      "outcome": "eGFR_diabetes",
+      "n_instruments": 1,
+      "n_cis": 0,
+      "n_trans": 1,
+      "all_wald_ratios_same_direction": false,
+      "leave_one_out_direction_stable": true,
+      "ivw_i2": NaN,
+      "bh_q": 0.738381982263591,
+      "robustness_classification": "single_instrument_exploratory"
+    },
+    {
+      "exposure": "KDR",
+      "outcome": "eGFR_diabetes",
+      "n_instruments": 1,
+      "n_cis": 0,
+      "n_trans": 1,
+      "all_wald_ratios_same_direction": false,
+      "leave_one_out_direction_stable": true,
+      "ivw_i2": NaN,
+      "bh_q": 0.27399645849779003,
+      "robustness_classification": "single_instrument_exploratory"
+    },
+    {
+      "exposure": "SEMA6A",
+      "outcome": "eGFR_diabetes",
+      "n_instruments": 2,
+      "n_cis": 1,
+      "n_trans": 1,
+      "all_wald_ratios_same_direction": true,
+      "leave_one_out_direction_stable": true,
+      "ivw_i2": 0.0,
+      "bh_q": 0.024334820379293076,
+      "robustness_classification": "directionally_robust_exploratory"
+    },
+    {
+      "exposure": "VEGFA",
+      "outcome": "eGFR_diabetes",
+      "n_instruments": 1,
+      "n_cis": 1,
+      "n_trans": 0,
+      "all_wald_ratios_same_direction": false,
+      "leave_one_out_direction_stable": true,
+      "ivw_i2": NaN,
+      "bh_q": 0.34204207397200476,
+      "robustness_classification": "single_instrument_exploratory"
+    }
+  ],
+  "interpretation_boundary": "Trans-pQTL instruments can reflect vertical pleiotropy or linkage rather than a target-specific effect. Formal colocalization and conditional analysis were not performed."
+}

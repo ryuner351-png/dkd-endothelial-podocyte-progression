@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="518.740157480315pt" height="413.85826771653547pt" viewBox="0 0 518.740157480315 413.85826771653547">
+<rect width="100%" height="100%" fill="white"/>
+<rect x="46.687" y="28.970" width="170.139" height="126.288" fill="none" stroke="#2c7bb6" stroke-width="1.2"/>
+<text x="48.687" y="38.970" font-family="Arial, sans-serif" font-size="8" fill="#2c7bb6">a</text>
+<rect x="296.052" y="28.970" width="207.126" height="126.288" fill="none" stroke="#2c7bb6" stroke-width="1.2"/>
+<text x="298.052" y="38.970" font-family="Arial, sans-serif" font-size="8" fill="#2c7bb6">b</text>
+<rect x="46.687" y="210.103" width="170.139" height="162.370" fill="none" stroke="#2c7bb6" stroke-width="1.2"/>
+<text x="48.687" y="220.103" font-family="Arial, sans-serif" font-size="8" fill="#2c7bb6">c</text>
+<rect x="296.052" y="210.103" width="207.126" height="162.370" fill="none" stroke="#2c7bb6" stroke-width="1.2"/>
+<text x="298.052" y="220.103" font-family="Arial, sans-serif" font-size="8" fill="#2c7bb6">d</text>
+<text x="4" y="408.858" font-family="Arial, sans-serif" font-size="7" fill="#333">PASS: 0 fail, 0 warn</text>
+</svg>

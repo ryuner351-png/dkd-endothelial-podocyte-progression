@@ -1,0 +1,156 @@
+[
+  {
+    "layer": "genetic_anchor",
+    "hypothesis": "KDR -> eGFR",
+    "method_or_dataset": "Two-sample pQTL Mendelian randomization",
+    "estimate": -0.0020901307589829077,
+    "uncertainty": "95% CI -0.00318 to -0.000997; BH q=0.00269; I2=0.883",
+    "n": "2 instruments (1 cis, 1 trans)",
+    "evidence_status": "fragile_exploratory",
+    "claim_ceiling": "Exploratory genetic prioritization only; not confirmatory causal evidence and not a substitute for colocalization.",
+    "source_file": "results/algorithm_upgrade_v2/D9_MR_robustness_audit.csv"
+  },
+  {
+    "layer": "genetic_anchor",
+    "hypothesis": "SEMA6A -> eGFR_diabetes",
+    "method_or_dataset": "Two-sample pQTL Mendelian randomization",
+    "estimate": -0.007627213476409128,
+    "uncertainty": "95% CI -0.0127 to -0.00255; BH q=0.0243; I2=0",
+    "n": "2 instruments (1 cis, 1 trans)",
+    "evidence_status": "directionally_robust_exploratory",
+    "claim_ceiling": "Exploratory genetic prioritization only; not confirmatory causal evidence and not a substitute for colocalization.",
+    "source_file": "results/algorithm_upgrade_v2/D9_MR_robustness_audit.csv"
+  },
+  {
+    "layer": "bulk_transcriptomic_coupling",
+    "hypothesis": "VEGFA-KDR coupling is lower in diabetic kidney disease",
+    "method_or_dataset": "Random-effects meta-analysis across GSE30528, GSE96804 and GSE142025",
+    "estimate": -2.013426393563267,
+    "uncertainty": "95% CI -3.15 to -0.878; I2=0.874",
+    "n": "3 independent bulk cohorts",
+    "evidence_status": "consistent direction with high cross-cohort heterogeneity",
+    "claim_ceiling": "Cross-sectional association only; the pooled score is not a measured flux.",
+    "source_file": "results/algorithm_upgrade_v2/bulk_random_effects_meta.csv"
+  },
+  {
+    "layer": "single_cell_direction_discovery",
+    "hypothesis": "Podocyte-to-endothelial VEGFA-KDR direction increases in disease",
+    "method_or_dataset": "GSE131882 donor-level direction index",
+    "estimate": 4.712324077527086e-05,
+    "uncertainty": "Exact donor-label permutation p=0.9",
+    "n": "3 control and 3 diabetes donors",
+    "evidence_status": "no convincing internal difference",
+    "claim_ceiling": "Hypothesis-generating directionality only.",
+    "source_file": "results/algorithm_upgrade_v2/GSE131882_Harmony_Leiden_with_podocyte_rescue_direction_indices.csv"
+  },
+  {
+    "layer": "single_cell_direction_replication",
+    "hypothesis": "Podocyte-to-endothelial VEGFA-KDR direction increases in disease",
+    "method_or_dataset": "GSE209781 donor-level direction index",
+    "estimate": 0.4867063890969556,
+    "uncertainty": "Bootstrap 95% CI 0.0099 to 1.0000; exact donor-label permutation p=0.1",
+    "n": "3 control and 3 DKD donors",
+    "evidence_status": "directionally consistent but not significant under the exact test",
+    "claim_ceiling": "External hypothesis support only; no confirmatory effect-size claim.",
+    "source_file": "results/GSE209781_direction_group_summary.csv"
+  },
+  {
+    "layer": "communication_perturbation",
+    "hypothesis": "Restoring control-level VEGFA and KDR expression changes communication",
+    "method_or_dataset": "GSE131882 mass-action communication perturbation",
+    "estimate": -0.18049566412527085,
+    "uncertainty": "Bootstrap 95% CI -1.18 to 0.988; exact permutation p=0.8",
+    "n": "3 control and 3 disease donors",
+    "evidence_status": "pilot only; no statistically resolved disease difference",
+    "claim_ceiling": "Counterfactual communication proxy; not a GRN knockout, overexpression experiment or measured signalling response.",
+    "source_file": "results/algorithm_upgrade_v2/virtual_perturbation_communication_group_tests.csv"
+  },
+  {
+    "layer": "module_coupling",
+    "hypothesis": "VEGFA-KDR communication tracks endothelial identity",
+    "method_or_dataset": "Donor-level communication-to-module correlation",
+    "estimate": 0.6277957660946581,
+    "uncertainty": "Pearson permutation p=0.175; Spearman rho=0.371, permutation p=0.493",
+    "n": "6 donors",
+    "evidence_status": "exploratory and not significant",
+    "claim_ceiling": "Association-level inference only; n=6 cannot support a mechanistic claim.",
+    "source_file": "results/algorithm_upgrade_v2/virtual_perturbation_module_coupling.csv"
+  },
+  {
+    "layer": "structure_validation",
+    "hypothesis": "The docking protocol recovers the 2OH4 crystal ligand pose",
+    "method_or_dataset": "Vina redocking of GIG into VEGFR2/KDR",
+    "estimate": 0.8592409440896077,
+    "uncertainty": "Acceptance threshold <2.0 A",
+    "n": "1 crystal ligand",
+    "evidence_status": "passed",
+    "claim_ceiling": "Protocol validation only; it does not validate candidate activity.",
+    "source_file": "results/docking/validation/KDR_redocking_validation.json"
+  },
+  {
+    "layer": "candidate_prioritization",
+    "hypothesis": "luteolin may occupy the KDR ATP-site region",
+    "method_or_dataset": "Three-seed AutoDock Vina docking",
+    "estimate": -9.603666666666667,
+    "uncertainty": "SD 0.0101; range 0.02 kcal/mol",
+    "n": "3 seeds; 2OH4 receptor",
+    "evidence_status": "stable docking score across seeds",
+    "claim_ceiling": "Structural prioritization only; docking cannot establish binding, agonism, antagonism, selectivity, exposure or efficacy.",
+    "source_file": "results/docking/seed_replicates/KDR_seed_replicate_summary.csv"
+  },
+  {
+    "layer": "candidate_prioritization",
+    "hypothesis": "quercetin may occupy the KDR ATP-site region",
+    "method_or_dataset": "Three-seed AutoDock Vina docking",
+    "estimate": -9.517666666666667,
+    "uncertainty": "SD 0.00252; range 0.005 kcal/mol",
+    "n": "3 seeds; 2OH4 receptor",
+    "evidence_status": "stable docking score across seeds",
+    "claim_ceiling": "Structural prioritization only; docking cannot establish binding, agonism, antagonism, selectivity, exposure or efficacy.",
+    "source_file": "results/docking/seed_replicates/KDR_seed_replicate_summary.csv"
+  },
+  {
+    "layer": "candidate_prioritization",
+    "hypothesis": "baicalein may occupy the KDR ATP-site region",
+    "method_or_dataset": "Three-seed AutoDock Vina docking",
+    "estimate": -9.347,
+    "uncertainty": "SD 0.00794; range 0.015 kcal/mol",
+    "n": "3 seeds; 2OH4 receptor",
+    "evidence_status": "stable docking score across seeds",
+    "claim_ceiling": "Structural prioritization only; docking cannot establish binding, agonism, antagonism, selectivity, exposure or efficacy.",
+    "source_file": "results/docking/seed_replicates/KDR_seed_replicate_summary.csv"
+  },
+  {
+    "layer": "cross_cohort_risk_and_immune_context",
+    "hypothesis": "fraction_B_Plasma is associated with progression state",
+    "method_or_dataset": "Four-cohort deconvolution random-effects meta-analysis",
+    "estimate": 1.1441332462928544,
+    "uncertainty": "95% CI 0.765 to 1.52; I2=0",
+    "n": "4 cohorts",
+    "evidence_status": "consistent cross-cohort association",
+    "claim_ceiling": "Marker-constrained cell-fraction association; it does not establish immune causation or a therapeutic target.",
+    "source_file": "results/algorithm_upgrade_v2/bulk_immune_risk_summary.json"
+  },
+  {
+    "layer": "cross_cohort_risk_and_immune_context",
+    "hypothesis": "fraction_Myeloid is associated with progression state",
+    "method_or_dataset": "Four-cohort deconvolution random-effects meta-analysis",
+    "estimate": 0.5819907296413847,
+    "uncertainty": "95% CI 0.221 to 0.943; I2=0",
+    "n": "4 cohorts",
+    "evidence_status": "consistent cross-cohort association",
+    "claim_ceiling": "Marker-constrained cell-fraction association; it does not establish immune causation or a therapeutic target.",
+    "source_file": "results/algorithm_upgrade_v2/bulk_immune_risk_summary.json"
+  },
+  {
+    "layer": "wet_lab_validation",
+    "hypothesis": "KDR perturbation and candidate compounds alter the VEGFA-KDR axis",
+    "method_or_dataset": "Planned CRISPRi/RNAi, co-culture, CETSA/SPR and barrier assays",
+    "estimate": "not executed",
+    "uncertainty": "not applicable",
+    "n": "planned",
+    "evidence_status": "protocol_only",
+    "claim_ceiling": "No wet-lab claim is permitted until experiments are performed, blinded where applicable, and independently replicated.",
+    "source_file": "outputs/DKD_wet_lab_validation_protocol_v1.md"
+  }
+]

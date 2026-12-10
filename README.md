@@ -2,11 +2,11 @@
 
 This repository contains the reproducible analysis materials for:
 
-> Cross-cohort progression-associated VEGFA attenuation and immune remodeling at the endothelial-podocyte interface in diabetic nephropathy
+> Cross-cohort progression-associated VEGFA attenuation, immune remodeling and evidence-ladder prioritization of a VEGFA–KDR axis in diabetic nephropathy
 
 Repository URL: https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression
 
-Archived manuscript release: https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression/releases/tag/v1.0.2
+Archived manuscript release: https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression/releases/tag/v1.0.3
 
 ## Study scope
 
@@ -18,9 +18,13 @@ The project integrates:
 - single-cell-reference deconvolution;
 - cross-cohort validation of a progression-associated composite score;
 - exploratory plasma-protein Mendelian randomization;
-- exploratory TCMSP/HERB/ETCM formula-target annotation.
+- instrument-level MR robustness auditing;
+- communication-level virtual perturbation;
+- AutoDock Vina docking of formula components to KDR;
+- exploratory TCMSP/HERB/ETCM formula-target annotation;
+- a pre-specified, not-yet-executed wet-lab validation protocol.
 
-The main claim concerns disease progression and immune remodeling at the glomerular endothelial-podocyte interface. Formula-target mapping is an exploratory annotation layer, not evidence of efficacy or receptor modulation.
+The main claim concerns disease progression and immune remodeling at the glomerular endothelial-podocyte interface. Genetic, communication-perturbation and docking results are prioritization layers, not causal or efficacy evidence.
 
 ## Repository contents
 
@@ -43,7 +47,10 @@ The repository includes manuscript-ready SVG/PDF figures once. High-resolution T
 - B/plasma-cell signal increases across four cohorts (pooled Hedges g = 1.14, 95% CI 0.76 to 1.52, I2 = 0).
 - Myeloid signal increases more modestly (g = 0.58, 0.22 to 0.94), while T/NK changes are inconsistent.
 - The combined progression-associated score reaches external AUCs of 0.94, 0.79 and 0.86, but VEGFA-KDR remains its stable coefficient. It is not a time-to-event prognostic model.
-- MR results are exploratory: 1-3 instruments were available, VEGFA did not show a robust causal effect, and one-instrument estimates are Wald ratios rather than IVW.
+- MR results are exploratory: 1–3 instruments were available, KDR–eGFR showed opposite-direction instruments and I² = 0.88, and SEMA6A–diabetic eGFR was the most directionally stable lead.
+- Communication-level perturbation did not resolve a disease difference (VEGFA–KDR exact P = 0.80).
+- KDR co-crystal redocking recovered the 2OH4 GIG pose at 0.86 Å RMSD; luteolin, quercetin and baicalein were prioritized for wet-lab testing.
+- No docking score is treated as binding affinity, receptor modulation or efficacy.
 
 ## Public data
 
@@ -69,6 +76,8 @@ The analysis scripts expect the raw public datasets under `data/` using the path
 | Fig. 4 | `Figure4_spatial_validation_v4` | `results/GSE261545_*`, `results/GSE307817_sample_metrics.csv` |
 | Fig. 5 | `Figure5_singlecell_direction_v4` | `results/GSE131882_*`, `results/GSE209781_*`, `results/GSE195460_*` |
 | Fig. 6 | `Figure6_exploratory_triangulation` | `results/D9_exploratory_MR_results.csv`, `results/TCM_three_database_target_consensus.csv` |
+| Fig. 7 | `Figure7_evidence_ladder_v5` | `results/D9_MR_instrument_level.csv`, `results/virtual_perturbation_*`, `results/integrated_evidence_ladder/` |
+| Fig. 8 | `Figure8_docking_prioritization_v5` | `results/docking/validation/`, `results/docking/seed_replicates/`, `results/docking/formula_screen/` |
 
 ## Availability boundaries
 
@@ -77,6 +86,8 @@ The analysis scripts expect the raw public datasets under `data/` using the path
 - Deconvolution is marker-constrained NNLS, not histological quantification.
 - MR uses the Sun et al. 2018 OpenGWAS pQTL source and approximate physical-distance pruning.
 - Formula-target presence does not establish activation, exposure, efficacy or safety.
+- Docking uses a single 2OH4 receptor conformation and does not establish binding, selectivity, cellular exposure or efficacy.
+- No wet-lab experiment has been executed; the protocol is a future validation plan.
 
 ## Licensing
 

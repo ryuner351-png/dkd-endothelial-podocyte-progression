@@ -53,6 +53,74 @@
 - `ivw_i2`: heterogeneity.
 - weighted-median and MR-Egger fields are included when estimable.
 
+`results/D9_MR_instrument_level.csv`
+
+- `instrument_class`: cis or trans annotation using a ±1 Mb GRCh37 window.
+- `distance_to_gene_bp`: distance from the instrument to the gene-window midpoint.
+- `wald_ratio`, `wald_ratio_se`: instrument-level causal ratio.
+- `ivw_weight`: inverse-variance weight.
+
+`results/D9_MR_leave_one_out.csv`
+
+- `omitted_SNP`: instrument removed in each sensitivity fit.
+- `loo_ivw_beta`, `loo_ivw_se`, `loo_ivw_p`: leave-one-out IVW result.
+- `same_sign_as_full`: directional stability relative to the full model.
+
+`results/D9_MR_robustness_audit.csv`
+
+- `n_cis`, `n_trans`: instrument class counts.
+- `all_wald_ratios_same_direction`: concordance of instrument-level estimates.
+- `robustness_classification`: exploratory robustness category.
+
+## Virtual perturbation outputs
+
+`results/virtual_perturbation_communication_group_tests.csv`
+
+- `difference_disease_minus_control`: donor-level mean communication difference.
+- `bootstrap_ci_low`, `bootstrap_ci_high`: 10,000-resample donor bootstrap interval.
+- `exact_permutation_p`: exact donor-label permutation P value.
+
+`results/virtual_perturbation_module_coupling.csv`
+
+- `pearson_r`, `pearson_permutation_p`: donor-level communication-to-module correlation.
+- `spearman_rho`, `spearman_permutation_p`: rank correlation sensitivity.
+
+`results/virtual_perturbation_rescue_summary.csv`
+
+- `communication_restoration_proxy`: score after resetting disease inputs to control means.
+- `gap_closure_fraction`: descriptive fraction of the observed group gap.
+- The term “restoration proxy” does not denote overexpression or measured signalling rescue.
+
+## Docking outputs
+
+`results/docking/formula_screen/KDR_formula_virtual_screen.csv`
+
+- `MOL_ID`, `molecule_name`: TCMSP structure identifiers.
+- `affinity_kcal_mol`: best Vina search score.
+- `status`: docked, embed failure or docking failure.
+
+`results/docking/seed_replicates/KDR_seed_replicate_summary.csv`
+
+- `mean`, `std`, `min`, `max`: three-seed Vina score distribution.
+
+`results/docking/validation/KDR_redocking_validation.json`
+
+- `heavy_atom_symmetry_corrected_rmsd_angstrom`: co-crystal redocking RMSD.
+- `pass_threshold_2_angstrom`: prespecified protocol-recovery gate.
+
+`results/docking/validation/KDR_pose_residue_contacts.csv`
+
+- `minimum_distance_angstrom`: closest ligand-protein heavy-atom distance.
+- `n_polar_pairs_le_3_5A`: ligand-protein N/O pairs within 3.5 Å.
+
+## Integrated evidence
+
+`results/integrated_evidence_ladder/computational_evidence_ladder.csv`
+
+- `layer`: genetic, transcriptomic, perturbation, structural or wet-lab layer.
+- `estimate`, `uncertainty`, `n`: reported quantity and its design boundary.
+- `claim_ceiling`: maximum statement permitted by that layer.
+
 ## Formula outputs
 
 `results/TCM_three_database_target_consensus.csv`
