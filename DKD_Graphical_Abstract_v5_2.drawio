@@ -1,0 +1,81 @@
+<mxfile host="app.diagrams.net" modified="2026-12-11T00:00:00.000Z" agent="Codex" version="24.0.0">
+  <diagram id="dkd-graphical-abstract" name="DKD Graphical Abstract">
+    <mxGraphModel dx="1200" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="650" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Progression-associated VEGFA–KDR attenuation and evidence-ladder prioritization in diabetic nephropathy" style="text;html=1;align=center;verticalAlign=middle;fontSize=22;fontStyle=1;fontFamily=Arial;fontColor=#272727;" vertex="1" parent="1">
+          <mxGeometry x="80" y="20" width="1040" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="disease" value="Diabetic kidney disease progression" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E7EEF7;strokeColor=#0F4D92;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#272727;" vertex="1" parent="1">
+          <mxGeometry x="40" y="110" width="270" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="podocyte" value="Podocyte-derived VEGFA" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#767676;fontFamily=Arial;fontSize=14;fontColor=#272727;" vertex="1" parent="1">
+          <mxGeometry x="40" y="230" width="250" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="endothelial" value="Endothelial KDR signaling" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#767676;fontFamily=Arial;fontSize=14;fontColor=#272727;" vertex="1" parent="1">
+          <mxGeometry x="40" y="360" width="250" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="immune" value="Immune remodeling\nB/plasma and myeloid signals" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#767676;fontFamily=Arial;fontSize=14;fontColor=#272727;" vertex="1" parent="1">
+          <mxGeometry x="40" y="500" width="250" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="disease-pod" style="endArrow=block;html=1;strokeColor=#0F4D92;strokeWidth=2;endFill=1;" edge="1" parent="1" source="disease" target="podocyte">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pod-end" style="endArrow=block;html=1;strokeColor=#0F4D92;strokeWidth=2;endFill=1;" edge="1" parent="1" source="podocyte" target="endothelial">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="end-immune" style="endArrow=block;html=1;strokeColor=#0F4D92;strokeWidth=2;endFill=1;" edge="1" parent="1" source="endothelial" target="immune">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="evidence" value="Integrated evidence ladder" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5EDD8;strokeColor=#D9A441;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#272727;" vertex="1" parent="1">
+          <mxGeometry x="350" y="105" width="460" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="bulk" value="Four bulk cohorts\nProgression score" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#767676;fontFamily=Arial;fontSize=13;fontColor=#272727;" vertex="1" parent="1">
+          <mxGeometry x="350" y="205" width="210" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="single" value="Spatial and single-cell data\nDirectional context" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#767676;fontFamily=Arial;fontSize=13;fontColor=#272727;" vertex="1" parent="1">
+          <mxGeometry x="595" y="205" width="210" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="mr" value="MR robustness\nKDR fragile\nSEMA6A direction-stable" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#767676;fontFamily=Arial;fontSize=13;fontColor=#272727;" vertex="1" parent="1">
+          <mxGeometry x="350" y="325" width="210" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="perturb" value="Communication perturbation\nUnresolved proxy" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#767676;fontFamily=Arial;fontSize=13;fontColor=#272727;" vertex="1" parent="1">
+          <mxGeometry x="595" y="325" width="210" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="docking" value="KDR docking\n0.86 Å redocking RMSD" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#767676;fontFamily=Arial;fontSize=13;fontColor=#272727;" vertex="1" parent="1">
+          <mxGeometry x="350" y="460" width="455" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="evidence-bulk" style="endArrow=block;html=1;strokeColor=#767676;endFill=1;" edge="1" parent="1" source="evidence" target="bulk"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="evidence-single" style="endArrow=block;html=1;strokeColor=#767676;endFill=1;" edge="1" parent="1" source="evidence" target="single"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="bulk-mr" style="endArrow=block;html=1;strokeColor=#767676;endFill=1;" edge="1" parent="1" source="bulk" target="mr"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="single-perturb" style="endArrow=block;html=1;strokeColor=#767676;endFill=1;" edge="1" parent="1" source="single" target="perturb"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="mr-docking" style="endArrow=block;html=1;strokeColor=#767676;endFill=1;" edge="1" parent="1" source="mr" target="docking"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="perturb-docking" style="endArrow=block;html=1;strokeColor=#767676;endFill=1;" edge="1" parent="1" source="perturb" target="docking"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="tracks" value="Evidence tracks" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E4CCD8;strokeColor=#9A4D8E;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#272727;" vertex="1" parent="1">
+          <mxGeometry x="880" y="105" width="280" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="kdr-track" value="KDR\nFormula–structural track" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3D8D6;strokeColor=#B64342;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#272727;" vertex="1" parent="1">
+          <mxGeometry x="880" y="205" width="280" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="sema-track" value="SEMA6A\nParallel genetic-lead track" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E7EEF7;strokeColor=#0F4D92;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#272727;" vertex="1" parent="1">
+          <mxGeometry x="880" y="310" width="280" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="candidates" value="Primary chemical-contrast panel\nLuteolin • Quercetin • Baicalein" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#B64342;strokeWidth=2;fontFamily=Arial;fontSize=14;fontColor=#272727;" vertex="1" parent="1">
+          <mxGeometry x="860" y="430" width="320" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="wet" value="Wet-lab validation protocol\nKDR perturbation • co-culture • CETSA/SPR" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EEEEEE;strokeColor=#767676;fontFamily=Arial;fontSize=13;fontColor=#272727;" vertex="1" parent="1">
+          <mxGeometry x="840" y="555" width="360" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="tracks-kdr" style="endArrow=block;html=1;strokeColor=#9A4D8E;endFill=1;" edge="1" parent="1" source="tracks" target="kdr-track"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="tracks-sema" style="endArrow=block;html=1;strokeColor=#9A4D8E;endFill=1;" edge="1" parent="1" source="tracks" target="sema-track"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="docking-candidates" style="endArrow=block;html=1;strokeColor=#B64342;strokeWidth=2;endFill=1;" edge="1" parent="1" source="docking" target="candidates"><mxGeometry relative="1" as="geometry"><mxPoint x="810" y="495" as="sourcePoint"/><mxPoint x="860" y="475" as="targetPoint"/></mxGeometry></mxCell>
+        <mxCell id="candidates-wet" style="endArrow=block;html=1;strokeColor=#767676;endFill=1;" edge="1" parent="1" source="candidates" target="wet"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="kdr-candidates" style="endArrow=block;html=1;strokeColor=#B64342;endFill=1;" edge="1" parent="1" source="kdr-track" target="candidates"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="note" value="Pathway activation, direct binding and efficacy require experimental validation." style="text;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#4D4D4D;" vertex="1" parent="1">
+          <mxGeometry x="220" y="610" width="760" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

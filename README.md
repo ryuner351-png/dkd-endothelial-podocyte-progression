@@ -6,7 +6,7 @@ This repository contains the reproducible analysis materials for:
 
 Repository URL: https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression
 
-Archived manuscript release: https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression/releases/tag/v1.0.4
+Archived manuscript release: https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression/releases/tag/v1.0.5
 
 ## Study scope
 
@@ -24,6 +24,7 @@ The project integrates:
 - exploratory TCMSP/HERB/ETCM formula-target annotation;
 - a pre-specified, not-yet-executed wet-lab validation protocol.
 - a hierarchical priority rule that assigns targets and compounds to evidence tracks without cross-gate weighting.
+- a `paper word` formatted manuscript, Supplementary Materials Word file, cover letter and drawio graphical-abstract package.
 
 The main claim concerns disease progression and immune remodeling at the glomerular endothelial-podocyte interface. Genetic, communication-perturbation and docking results are prioritization layers, not causal or efficacy evidence.
 
