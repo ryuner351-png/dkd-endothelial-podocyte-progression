@@ -1,0 +1,105 @@
+%% Title Supplementary Materials
+
+
+
+This supplement provides the complete exploratory MR table, donor-level directional indices, the KDR formula virtual-screen ranking and the compound priority-rule data.
+
+
+
+%% Table Caption **Supplementary Table 1.** Complete exploratory plasma-protein MR estimates
+
+| Exposure | Outcome | IVs | Method | Beta | CI low | CI high | P | BH q | I² |
+|----------------|----------------|----------------|----------------|----------------|----------------|----------------|----------------|----------------|----------------|
+| FGF1 | CKD | 2 | RE IVW (DL) | 0.0223 | -0.0584 | 0.103 | 0.589 | 0.736 | 0 |
+| FGFR3 | CKD | 2 | RE IVW (DL) | 0.0437 | -0.0481 | 0.135 | 0.351 | 0.585 | 0 |
+| KDR | CKD | 2 | RE IVW (DL) | 0.00102 | -0.065 | 0.067 | 0.976 | 0.976 | 0.775 |
+| SEMA6A | CKD | 3 | RE IVW (DL) | 0.0501 | 0.00767 | 0.0925 | 0.021 | 0.103 | 0 |
+| VEGFA | CKD | 1 | Wald ratio | -0.000953 | -0.0392 | 0.0373 | 0.961 | 0.976 | — |
+| FGF1 | eGFR | 2 | RE IVW (DL) | -0.0019 | -0.00623 | 0.00244 | 0.392 | 0.587 | 0.346 |
+| FGFR3 | eGFR | 1 | Wald ratio | -0.00345 | -0.00827 | 0.00138 | 0.162 | 0.456 | — |
+| KDR | eGFR | 2 | RE IVW (DL) | -0.00161 | -0.00498 | 0.00176 | 0.349 | 0.585 | 0.883 |
+| SEMA6A | eGFR | 2 | RE IVW (DL) | -0.00121 | -0.0051 | 0.00267 | 0.540 | 0.736 | 0.777 |
+| VEGFA | eGFR | 1 | Wald ratio | 0.000714 | -0.000686 | 0.00211 | 0.317 | 0.585 | — |
+| FGF1 | eGFR_diabetes | 1 | Wald ratio | -0.0171 | -0.0296 | -0.00452 | 0.008 | 0.057 | — |
+| FGFR3 | eGFR_diabetes | 1 | Wald ratio | 0.00295 | -0.0115 | 0.0174 | 0.689 | 0.795 | — |
+| KDR | eGFR_diabetes | 1 | Wald ratio | -0.00275 | -0.00612 | 0.000619 | 0.110 | 0.411 | — |
+| SEMA6A | eGFR_diabetes | 2 | RE IVW (DL) | -0.00763 | -0.0127 | -0.00255 | 0.003 | 0.049 | 0 |
+| VEGFA | eGFR_diabetes | 1 | Wald ratio | -0.00286 | -0.00706 | 0.00134 | 0.182 | 0.456 | — |
+
+
+
+%% Table Note IVs, genetic instruments; IVW, inverse-variance weighting; DL, DerSimonian–Laird; CI, confidence interval. Two or more instruments use DL random-effects IVW, and single instruments use the Wald ratio. I² is not defined for one instrument. P values use three decimals except values below 0.001.
+
+
+
+%% Table Caption **Supplementary Table 2.** Donor-level directional indices
+
+| Dataset | Donor | Group | VEGFA-KDR direction | VEGFA-FLT1 direction | EDN1-EDNRA direction | SEMA6A-PLXNA2 direction |
+|----------------|----------------|----------------|----------------|----------------|----------------|----------------|
+| GSE131882 | control.s1 | Control | 0.996 | 0.972 | -0.912 | 0.203 |
+| GSE131882 | control.s2 | Control | 1 | 0.999 | 0 | -0.387 |
+| GSE131882 | control.s3 | Control | 0.977 | 0.981 | -1 | -0.221 |
+| GSE131882 | diabetes.s1 | DKD | 0.987 | 0.963 | -0.767 | 0.413 |
+| GSE131882 | diabetes.s2 | DKD | 0.99 | 0.988 | -0.74 | 0.0273 |
+| GSE131882 | diabetes.s3 | DKD | 0.996 | 0.987 | -0.972 | -0.235 |
+| GSE209781 | NM01 | Control | 0.99 | — | 1 | -0.648 |
+| GSE209781 | NM02 | Control | 0.55 | — | 0 | 0 |
+| GSE209781 | NM03 | Control | — | — | — | — |
+| GSE209781 | DKD01 | DKD | 1 | — | -0.528 | 0.133 |
+| GSE209781 | DKD02 | DKD | 1 | — | 1 | -0.447 |
+| GSE209781 | DKD03 | DKD | 1 | — | -0.399 | -0.541 |
+| GSE195460 | Control6 | Control | 0.983 | 0.972 | -0.131 | -0.661 |
+| GSE195460 | DN4 | DKD | 0.988 | 0.981 | -0.949 | -0.48 |
+| GSE195460 | DN5 | DKD | 0.998 | 0.981 | -0.17 | -0.822 |
+
+
+
+%% Table Note Direction indices compare sender-to-receiver with reverse-direction compatibility. GSE195460 contains one control and two DKD libraries.
+
+
+
+%% Table Caption **Supplementary Table 3.** Top 20 KDR formula components from the quick virtual screen
+
+| MOL_ID | Compound | Vina best | Vina second | Herbs | OB | DL |
+|----------------|----------------|----------------|----------------|----------------|----------------|----------------|
+| MOL007016 | Paeoniflorigenone | -9.9 | -8.1 | 赤芍 | 65.3 | 0.367 |
+| MOL002776 | Baicalin | -9.82 | -8.57 | 红花;赤芍 | 40.1 | 0.753 |
+| MOL000006 | luteolin | -9.62 | -8.76 | 红花 | 36.2 | 0.246 |
+| MOL000098 | quercetin | -9.5 | -7.76 | 红花;黄芪 | 46.4 | 0.275 |
+| MOL000422 | kaempferol | -9.43 | -7.58 | 红花;黄芪 | 41.9 | 0.241 |
+| MOL002714 | baicalein | -9.34 | -8.39 | 红花;赤芍 | 33.5 | 0.209 |
+| MOL002719 | 6-Hydroxynaringenin | -9.31 | -8.22 | 红花 | 33.2 | 0.242 |
+| MOL002721 | quercetagetin | -9.28 | -7.58 | 红花 | 45 | 0.31 |
+| MOL000354 | isorhamnetin | -9.25 | -8.58 | 黄芪 | 49.6 | 0.306 |
+| MOL002712 | 6-Hydroxykaempferol | -9.23 | -7.48 | 红花 | 62.1 | 0.273 |
+| MOL001323 | Sitosterol alpha1 | -9.1 | -9 | 桃仁 | 43.3 | 0.784 |
+| MOL005043 | campest-5-en-3beta-ol | -9.06 | -8.39 | 赤芍 | 37.6 | 0.715 |
+| MOL002706 | Phytoene | -9.05 | -9.05 | 红花 | 39.6 | 0.505 |
+| MOL000493 | campesterol | -9.04 | -8.52 | 桃仁 | 37.6 | 0.715 |
+| MOL000449 | Stigmasterol | -9.03 | -8.08 | 当归;红花;赤芍 | 43.8 | 0.757 |
+| MOL007025 | isobenzoylpaeoniflorin | -9.02 | -8.97 | 赤芍 | 31.1 | 0.542 |
+| MOL000417 | Calycosin | -9.01 | -8.92 | 黄芪 | 47.8 | 0.243 |
+| MOL000392 | formononetin | -9 | -8.9 | 黄芪 | 69.7 | 0.212 |
+| MOL000033 | (3S,8S,9S,10R,13R,14S,17R)-10,13-dimethyl-17-[(2R,5S)-5-propan-2-yloctan-2-yl]-2,3,4,7,8,9,11,12,14,15,16,17-dodecahydro-1H-cyclopenta[a]phenanthren-3-ol | -8.94 | -7.89 | 黄芪 | 36.2 | 0.783 |
+| MOL000439 | isomucronulatol-7,2'-di-O-glucosiole | -8.92 | -8.49 | 黄芪 | 49.3 | 0.621 |
+
+
+
+%% Table Note Vina values are search scores in kcal/mol. OB, oral bioavailability; DL, drug-likeness.
+
+
+
+%% Table Caption **Supplementary Table 4.** Compound tractability and assay-priority rule
+
+| Compound | Vina mean | Seed SD | MW | TPSA | HBD | RotB | CYS917 polar | Assigned use |
+|----------------|----------------|----------------|----------------|----------------|----------------|----------------|----------------|----------------|
+| Paeoniflorigenone | -9.92 | 0.0198 | 318 | 82.1 | 1 | 3 | False | Distinct tetracyclic-scaffold comparator |
+| Baicalin | -9.83 | 0.0101 | 446 | 187 | 6 | 4 | True | Glycoside and exposure comparator |
+| luteolin | -9.6 | 0.0101 | 286 | 111 | 4 | 1 | True | Primary panel: B-ring 3',4'-dihydroxy flavone |
+| quercetin | -9.52 | 0.00252 | 302 | 131 | 5 | 1 | True | Primary panel: 3-hydroxy flavonol |
+| kaempferol | -9.43 | 0.00351 | 286 | 111 | 4 | 1 | True | Reserve close analogue of quercetin |
+| baicalein | -9.35 | 0.00794 | 270 | 90.9 | 3 | 1 | True | Primary panel: flavone lacking B-ring hydroxyls |
+
+
+
+%% Table Note MW, molecular weight; TPSA, topological polar surface area; HBD, hydrogen-bond donors; RotB, rotatable bonds. TPSA and rotatable-bond counts provide a provisional assay-tractability check.

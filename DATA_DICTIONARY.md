@@ -49,9 +49,12 @@
 - `exposure`: plasma protein.
 - `outcome`: CKD, eGFR or diabetic eGFR.
 - `n_instruments`: number of pQTL instruments.
-- `ivw_beta`, `ivw_ci_low`, `ivw_ci_high`, `ivw_p`: inverse-variance-weighted estimate.
+- `ivw_beta`, `ivw_ci_low`, `ivw_ci_high`, `ivw_p`: primary DerSimonian–Laird additive random-effects inverse-variance-weighted estimate. Single-instrument rows use the Wald ratio.
 - `ivw_i2`: heterogeneity.
-- weighted-median and MR-Egger fields are included when estimable.
+- `fixed_ivw_*`: fixed-effect sensitivity estimate.
+- `multiplicative_re_*`: multiplicative random-effects sensitivity estimate.
+- `tau2_dl`: DerSimonian–Laird between-instrument variance.
+- weighted-median and MR-Egger fields are not interpreted because the available instrument counts are too small.
 
 `results/D9_MR_instrument_level.csv`
 

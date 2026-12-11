@@ -182,20 +182,42 @@ def mr_methods(hr: pd.DataFrame) -> dict:
     ratio = y / x
     ratio_se = se_y / np.abs(x)
     weights = 1.0 / np.square(ratio_se)
-    ivw_beta = float(np.sum(weights * ratio) / np.sum(weights))
-    ivw_se = float(math.sqrt(1.0 / np.sum(weights)))
-    ivw_p = float(2 * stats.norm.sf(abs(ivw_beta / ivw_se)))
+    fixed_beta = float(np.sum(weights * ratio) / np.sum(weights))
+    fixed_se = float(math.sqrt(1.0 / np.sum(weights)))
+    fixed_p = float(2 * stats.norm.sf(abs(fixed_beta / fixed_se)))
     if len(ratio) >= 2:
-        q = float(np.sum(weights * np.square(ratio - ivw_beta)))
+        q = float(np.sum(weights * np.square(ratio - fixed_beta)))
         q_df = len(ratio) - 1
         q_p = float(stats.chi2.sf(q, q_df))
         i2 = max(0.0, (q - q_df) / q) if q > 0 else 0.0
+        c_dl = float(np.sum(weights) - np.sum(np.square(weights)) / np.sum(weights))
+        tau2 = max(0.0, (q - q_df) / c_dl) if c_dl > 0 else 0.0
+        random_weights = 1.0 / (np.square(ratio_se) + tau2)
+        random_beta = float(
+            np.sum(random_weights * ratio) / np.sum(random_weights)
+        )
+        random_se = float(math.sqrt(1.0 / np.sum(random_weights)))
+        random_p = float(
+            2 * stats.norm.sf(abs(random_beta / random_se))
+        )
+        multiplicative_se = float(
+            fixed_se * math.sqrt(max(1.0, q / q_df))
+        )
+        multiplicative_p = float(
+            2 * stats.norm.sf(abs(fixed_beta / multiplicative_se))
+        )
     else:
         q = np.nan
         q_p = np.nan
         i2 = np.nan
+        tau2 = np.nan
+        random_beta = fixed_beta
+        random_se = fixed_se
+        random_p = fixed_p
+        multiplicative_se = np.nan
+        multiplicative_p = np.nan
 
-    if len(ratio) >= 2:
+    if len(ratio) >= 3:
         boot = []
         for _ in range(2000):
             sample = RNG.integers(0, len(ratio), len(ratio))
@@ -221,16 +243,39 @@ def mr_methods(hr: pd.DataFrame) -> dict:
 
     return {
         "n_instruments": len(ratio),
-        "primary_method": "Wald ratio" if len(ratio) == 1 else "IVW",
+        "primary_method": (
+            "Wald ratio"
+            if len(ratio) == 1
+            else "random-effects IVW (DL)"
+        ),
         "mean_f_statistic": float(hr["f_statistic"].mean()),
-        "ivw_beta": ivw_beta,
-        "ivw_se": ivw_se,
-        "ivw_p": ivw_p,
-        "ivw_ci_low": ivw_beta - 1.96 * ivw_se,
-        "ivw_ci_high": ivw_beta + 1.96 * ivw_se,
+        "ivw_beta": random_beta,
+        "ivw_se": random_se,
+        "ivw_p": random_p,
+        "ivw_ci_low": random_beta - 1.96 * random_se,
+        "ivw_ci_high": random_beta + 1.96 * random_se,
         "ivw_q": q,
         "ivw_q_p": q_p,
         "ivw_i2": i2,
+        "tau2_dl": tau2,
+        "fixed_ivw_beta": fixed_beta,
+        "fixed_ivw_se": fixed_se,
+        "fixed_ivw_p": fixed_p,
+        "fixed_ivw_ci_low": fixed_beta - 1.96 * fixed_se,
+        "fixed_ivw_ci_high": fixed_beta + 1.96 * fixed_se,
+        "multiplicative_re_beta": fixed_beta,
+        "multiplicative_re_se": multiplicative_se,
+        "multiplicative_re_p": multiplicative_p,
+        "multiplicative_re_ci_low": (
+            fixed_beta - 1.96 * multiplicative_se
+            if np.isfinite(multiplicative_se)
+            else np.nan
+        ),
+        "multiplicative_re_ci_high": (
+            fixed_beta + 1.96 * multiplicative_se
+            if np.isfinite(multiplicative_se)
+            else np.nan
+        ),
         "weighted_median_beta": wm_beta,
         "weighted_median_ci_low": float(wm_low),
         "weighted_median_ci_high": float(wm_high),
@@ -309,15 +354,43 @@ def main() -> None:
         "method": [
             "Genome-wide significant pQTL instruments: P < 5e-8.",
             "Physical distance pruning: 1 Mb.",
-        (
-            "MR methods: Wald ratio for one instrument; random-effect IVW and "
-            "weighted median for two or more instruments; MR-Egger where three or "
-            "more instruments permit estimation."
-        ),
+            (
+                "Primary MR method: Wald ratio for one instrument and "
+                "DerSimonian-Laird additive random-effects IVW for two or more "
+                "instruments."
+            ),
+            (
+                "Fixed-effect IVW and multiplicative random-effects IVW are "
+                "reported as sensitivity analyses. Weighted median and MR-Egger "
+                "were not used to define significance because instrument counts "
+                "were too small for reliable pleiotropy-robust inference."
+            ),
             "Palindromic A/T and C/G variants were excluded.",
             "The exposure source is the OpenGWAS Sun et al. 2018 pQTL subset, not the inaccessible UKB-PPP 2023 release.",
             "Benjamini-Hochberg q values use all 15 exposure-outcome estimates.",
         ],
+        "outcome_sources": {
+            "CKD": {
+                "citation": "Wuttke et al. 2019, Nature Genetics",
+                "doi": "10.1038/s41588-019-0407-x",
+                "sample_size": (
+                    "Clinically diagnosed CKD in 452,264 independent individuals"
+                ),
+            },
+            "eGFR": {
+                "citation": "Wuttke et al. 2019, Nature Genetics",
+                "doi": "10.1038/s41588-019-0407-x",
+                "sample_size": (
+                    "Trans-ancestry eGFR meta-analysis and replication, "
+                    "n = 1,046,070"
+                ),
+            },
+            "eGFR_diabetes": {
+                "citation": "Winkler et al. 2022, Communications Biology",
+                "doi": "10.1038/s42003-022-03448-z",
+                "sample_size": "eGFR among 178,691 individuals with diabetes",
+            },
+        },
         "instruments_by_exposure": {
             gene: len(frame) for gene, frame in exposure_ivs.items()
         },

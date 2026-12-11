@@ -2,11 +2,11 @@
 
 This repository contains the reproducible analysis materials for:
 
-> Cross-cohort progression-associated VEGFA attenuation, immune remodeling and evidence-ladder prioritization of a VEGFA–KDR axis in diabetic nephropathy
+> Cross-cohort progression-associated VEGFA attenuation, immune remodeling and evidence-ladder prioritization of a VEGFA–KDR axis in diabetic kidney disease
 
 Repository URL: https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression
 
-Archived manuscript release: https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression/releases/tag/v1.0.5
+Archived manuscript release: https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression/releases/tag/v1.0.6
 
 ## Study scope
 
@@ -49,7 +49,7 @@ The repository includes manuscript-ready SVG/PDF figures once. High-resolution T
 - B/plasma-cell signal increases across four cohorts (pooled Hedges g = 1.14, 95% CI 0.76 to 1.52, I2 = 0).
 - Myeloid signal increases more modestly (g = 0.58, 0.22 to 0.94), while T/NK changes are inconsistent.
 - The combined progression-associated score reaches external AUCs of 0.94, 0.79 and 0.86, but VEGFA-KDR remains its stable coefficient. It is not a time-to-event prognostic model.
-- MR results are exploratory: 1–3 instruments were available, KDR–eGFR showed opposite-direction instruments and I² = 0.88, and SEMA6A–diabetic eGFR was the most directionally stable lead.
+- MR results are exploratory: 1–3 instruments were available. The fixed-effect KDR–eGFR estimate was heterogeneous and not robust under DerSimonian–Laird random effects (P = 0.349, q = 0.585). SEMA6A–diabetic eGFR remained the direction-stable exploratory lead (q = 0.049).
 - Communication-level perturbation did not resolve a disease difference (VEGFA–KDR exact P = 0.80).
 - KDR co-crystal redocking recovered the 2OH4 GIG pose at 0.86 Å RMSD; luteolin, quercetin and baicalein were prioritized for wet-lab testing.
 - No docking score is treated as binding affinity, receptor modulation or efficacy.
@@ -78,8 +78,8 @@ The analysis scripts expect the raw public datasets under `data/` using the path
 | Fig. 4 | `Figure4_spatial_validation_v4` | `results/GSE261545_*`, `results/GSE307817_sample_metrics.csv` |
 | Fig. 5 | `Figure5_singlecell_direction_v4` | `results/GSE131882_*`, `results/GSE209781_*`, `results/GSE195460_*` |
 | Fig. 6 | `Figure6_exploratory_triangulation` | `results/D9_exploratory_MR_results.csv`, `results/TCM_three_database_target_consensus.csv` |
-| Fig. 7 | `Figure7_evidence_ladder_v5` | `results/D9_MR_instrument_level.csv`, `results/virtual_perturbation_*`, `results/integrated_evidence_ladder/` |
-| Fig. 8 | `Figure8_docking_prioritization_v5` | `results/docking/validation/`, `results/docking/seed_replicates/`, `results/docking/formula_screen/` |
+| Fig. 7 | `Figure7_evidence_ladder_v5_3` | `results/D9_MR_instrument_level.csv`, `results/virtual_perturbation_*`, `results/integrated_evidence_ladder/` |
+| Fig. 8 | `Figure8_docking_prioritization_v5_3` | `results/docking/validation/`, `results/docking/seed_replicates/`, `results/docking/formula_screen/` |
 
 ## Availability boundaries
 
@@ -88,7 +88,7 @@ The analysis scripts expect the raw public datasets under `data/` using the path
 - Deconvolution is marker-constrained NNLS, not histological quantification.
 - MR uses the Sun et al. 2018 OpenGWAS pQTL source and approximate physical-distance pruning.
 - Formula-target presence does not establish activation, exposure, efficacy or safety.
-- Docking uses a single 2OH4 receptor conformation and does not establish binding, selectivity, cellular exposure or efficacy.
+- Docking uses a single DFG-out, type II inhibitor-bound 2OH4 conformation. ATP-site occupancy cannot establish KDR activation, binding, selectivity, cellular exposure or efficacy.
 - No wet-lab experiment has been executed; the protocol is a future validation plan.
 - KDR and SEMA6A are assigned to different evidence tracks; no single global target ranking is claimed.
 

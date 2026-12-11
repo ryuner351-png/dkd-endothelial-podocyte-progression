@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import os
 import re
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -17,10 +18,25 @@ OUTPUTS = Path(
     r"C:\Users\yunar\Documents\Codex\2026-12-07"
     r"\c-users-yunar-desktop-1204\outputs"
 )
-BIB = OUTPUTS / "DKD_v5_references.bib"
-OUT_JSON = OUTPUTS / "DKD_v5_reference_verification.json"
-OUT_CSV = OUTPUTS / "DKD_v5_reference_verification.csv"
-OUT_MD = OUTPUTS / "DKD_v5_reference_verification.md"
+BIB = Path(os.environ.get("DKD_BIB", OUTPUTS / "DKD_v5_references.bib"))
+OUT_JSON = Path(
+    os.environ.get(
+        "DKD_REF_JSON",
+        OUTPUTS / "DKD_v5_reference_verification.json",
+    )
+)
+OUT_CSV = Path(
+    os.environ.get(
+        "DKD_REF_CSV",
+        OUTPUTS / "DKD_v5_reference_verification.csv",
+    )
+)
+OUT_MD = Path(
+    os.environ.get(
+        "DKD_REF_MD",
+        OUTPUTS / "DKD_v5_reference_verification.md",
+    )
+)
 
 
 def parse_fields(body: str) -> dict[str, str]:
@@ -58,6 +74,7 @@ def parse_bib(text: str) -> list[dict[str, str]]:
 
 def normalize(value: str) -> str:
     value = value.replace("{", "").replace("}", "")
+    value = re.sub(r"\bvolume\b", "", value, flags=re.IGNORECASE)
     value = re.sub(r"<[^>]+>", "", value)
     value = re.sub(r"[^A-Za-z0-9]+", " ", value).lower()
     return " ".join(value.split())

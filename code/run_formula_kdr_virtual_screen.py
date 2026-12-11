@@ -188,7 +188,8 @@ def main() -> None:
         encoding="utf-8-sig",
     )
     docked = output[output["status"] == "docked"].sort_values(
-        "affinity_kcal_mol"
+        "affinity_kcal_mol",
+        ascending=True,
     )
     docked.head(20).to_csv(
         SCREEN_DIR / "KDR_formula_virtual_screen_top20.csv",

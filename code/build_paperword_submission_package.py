@@ -44,6 +44,9 @@ def build_supplement() -> Path:
     mr = pd.read_csv(UPGRADE / "D9_exploratory_MR_results.csv").copy()
     mr["P"] = mr["ivw_p"].map(format_p)
     mr["BH q"] = mr["bh_q"].map(format_p)
+    mr["primary_method"] = mr["primary_method"].replace(
+        {"random-effects IVW (DL)": "RE IVW (DL)"}
+    )
     mr_table = mr[
         [
             "exposure",
@@ -66,7 +69,7 @@ def build_supplement() -> Path:
             "ivw_beta": "Beta",
             "ivw_ci_low": "CI low",
             "ivw_ci_high": "CI high",
-            "ivw_i2": "I2",
+            "ivw_i2": "I²",
         }
     )
 
@@ -173,7 +176,7 @@ def build_supplement() -> Path:
             "%% Table Caption **Supplementary Table 1.** Complete exploratory plasma-protein MR estimates",
             markdown_table(mr_table),
             "",
-            "%% Table Note IVs, genetic instruments; IVW, inverse-variance weighting; CI, confidence interval. P values use three decimals except values below 0.001.",
+            "%% Table Note IVs, genetic instruments; IVW, inverse-variance weighting; DL, DerSimonian–Laird; CI, confidence interval. Two or more instruments use DL random-effects IVW, and single instruments use the Wald ratio. I² is not defined for one instrument. P values use three decimals except values below 0.001.",
             "",
             "%% Table Caption **Supplementary Table 2.** Donor-level directional indices",
             markdown_table(direction_table),
@@ -191,7 +194,7 @@ def build_supplement() -> Path:
             "%% Table Note MW, molecular weight; TPSA, topological polar surface area; HBD, hydrogen-bond donors; RotB, rotatable bonds. TPSA and rotatable-bond counts provide a provisional assay-tractability check.",
         ]
     )
-    path = OUTPUTS / "DKD_supplementary_tables_v5_2.md"
+    path = OUTPUTS / "DKD_supplementary_tables_v5_3.md"
     path.write_text(document + "\n", encoding="utf-8")
     return path
 
@@ -201,9 +204,9 @@ def build_cover_letter() -> Path:
         [
             "%% Title Cover Letter",
             "Dear Editor,",
-            "We submit our manuscript, “Cross-cohort progression-associated VEGFA attenuation, immune remodeling and evidence-ladder prioritization of a VEGFA–KDR axis in diabetic nephropathy,” for consideration.",
-            "The study integrates four bulk kidney cohorts, spatial data, single-cell data, plasma-protein MR, communication perturbation and KDR docking. Across cohorts, DN progression was associated with lower VEGFA–KDR abundance and reproducible immune remodeling.",
-            "The manuscript makes three contributions. First, it separates cross-cohort disease association from genetic and structural evidence. Second, it assigns KDR and SEMA6A to distinct evidence tracks through a transparent decision rule. Third, it converts docking results into a chemically contrasted panel of compounds for direct experimental testing.",
+            "We submit our manuscript, “Cross-cohort progression-associated VEGFA attenuation, immune remodeling and evidence-ladder prioritization of a VEGFA–KDR axis in diabetic kidney disease,” for consideration.",
+            "The study integrates four bulk kidney cohorts, spatial data, single-cell data, plasma-protein MR, communication perturbation and KDR docking. Across cohorts, DKD progression was associated with lower VEGFA–KDR abundance and reproducible immune remodeling.",
+            "The revision applies DerSimonian–Laird random-effects IVW as the primary MR estimator: KDR–eGFR is no longer significant (P = 0.349, q = 0.585), whereas SEMA6A–diabetic eGFR remains an exploratory direction-stable signal (q = 0.049). The manuscript makes three contributions. First, it separates cross-cohort disease association from genetic and structural evidence. Second, it assigns KDR and SEMA6A to distinct evidence tracks through a transparent decision rule. Third, it converts docking results into a chemically contrasted panel of compounds for direct experimental testing.",
             "A detailed wet-lab protocol accompanies the manuscript. The protocol specifies KDR perturbation, podocyte–endothelial co-culture, direct target-engagement assays and candidate dose-response experiments.",
             "All human datasets are public. The analysis code, processed tables, figure source data, docking results and editable figures are available in the linked repository.",
             "The manuscript is original and has been approved by all authors.",
@@ -211,7 +214,7 @@ def build_cover_letter() -> Path:
             "The Authors",
         ]
     )
-    path = OUTPUTS / "DKD_cover_letter_v5_2.md"
+    path = OUTPUTS / "DKD_cover_letter_v5_3.md"
     path.write_text(document + "\n", encoding="utf-8")
     return path
 
