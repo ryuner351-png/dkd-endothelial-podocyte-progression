@@ -73,8 +73,8 @@ def main() -> None:
 
     bulk = pd.read_csv(UPGRADE / "bulk_random_effects_meta.csv").set_index("pair")
     bulk_expected = {
-        "VEGFA_KDR": (-2.013426, -3.148841, -0.878012),
-        "EDN1_EDNRA": (1.142415, 0.828920, 1.455910),
+        "VEGFA_KDR": (-2.013703, -3.147889, -0.879516),
+        "EDN1_EDNRA": (1.144338, 0.825967, 1.462708),
     }
     for pair, (effect, low, high) in bulk_expected.items():
         row = bulk.loc[pair]
@@ -163,10 +163,10 @@ def main() -> None:
 
     mr = pd.read_csv(UPGRADE / "D9_exploratory_MR_results.csv")
     mr_checks = [
-        ("KDR", "eGFR", 0.000179, 0.002685),
-        ("SEMA6A", "eGFR_diabetes", 0.003245, 0.024335),
-        ("FGF1", "eGFR_diabetes", 0.007661, 0.038304),
-        ("SEMA6A", "CKD", 0.020660, 0.077474),
+        ("KDR", "eGFR", 0.348892, 0.584666),
+        ("SEMA6A", "eGFR_diabetes", 0.003245, 0.048670),
+        ("FGF1", "eGFR_diabetes", 0.007661, 0.057456),
+        ("SEMA6A", "CKD", 0.020660, 0.103299),
     ]
     for exposure, outcome, p_expected, q_expected in mr_checks:
         row = mr[(mr["exposure"] == exposure) & (mr["outcome"] == outcome)].iloc[0]
@@ -194,6 +194,100 @@ def main() -> None:
             "status": "PASS"
             if len(kdr_egfr) == 2
             and np.sign(kdr_egfr["wald_ratio"]).nunique() == 2
+            else "FAIL",
+        }
+    )
+
+    sema_abo = mr_instruments[
+        (mr_instruments["exposure"] == "SEMA6A")
+        & (mr_instruments["outcome"] == "eGFR_diabetes")
+        & (mr_instruments["instrument_class"] == "cis")
+    ].iloc[0]
+    abo_sensitivity = json.loads(
+        (UPGRADE / "D9_MR_robustness_summary.json").read_text(encoding="utf-8")
+    )["abo_sensitivity"]
+    checks.append(
+        {
+            "claim": "SEMA6A diabetic eGFR cis-only ABO sensitivity",
+            "actual": {
+                "beta": abo_sensitivity["beta"],
+                "p": abo_sensitivity["p"],
+                "q": abo_sensitivity["bh_q"],
+            },
+            "expected": {
+                "beta": sema_abo["wald_ratio"],
+                "p": 0.033587,
+                "q": 0.167933,
+            },
+            "status": "PASS"
+            if close(abo_sensitivity["beta"], sema_abo["wald_ratio"], 1e-8)
+            and close(abo_sensitivity["p"], 0.033587, 5e-5)
+            and close(abo_sensitivity["bh_q"], 0.167933, 5e-5)
+            else "FAIL",
+        }
+    )
+
+    direction_meta = pd.read_csv(
+        UPGRADE / "direction_two_cohort_random_effects_meta.csv"
+    )
+    marker_meta = direction_meta[
+        (direction_meta["variant"] == "Harmony_Leiden_marker_only")
+        & (direction_meta["pair"] == "VEGFA_KDR_direction_index")
+    ].iloc[0]
+    checks.append(
+        {
+            "claim": "Updated two-cohort single-cell random-effects sensitivity",
+            "actual": [
+                marker_meta["pooled_difference"],
+                marker_meta["ci_low"],
+                marker_meta["ci_high"],
+                marker_meta["i2"],
+            ],
+            "expected": [0.088562, -0.127832, 0.304955, 0.756133],
+            "status": "PASS"
+            if all(
+                close(a, e, 1e-4)
+                for a, e in zip(
+                    [
+                        marker_meta["pooled_difference"],
+                        marker_meta["ci_low"],
+                        marker_meta["ci_high"],
+                        marker_meta["i2"],
+                    ],
+                    [0.088562, -0.127832, 0.304955, 0.756133],
+                )
+            )
+            else "FAIL",
+        }
+    )
+
+    gse209 = pd.read_csv(RESULTS / "GSE209781_direction_group_summary.csv")
+    gse209_vegfa = gse209[
+        gse209["direction_metric"] == "VEGFA_KDR_direction_index"
+    ].iloc[0]
+    checks.append(
+        {
+            "claim": "GSE209781 evaluable VEGFA-KDR donor difference",
+            "actual": gse209_vegfa["difference_dkd_minus_control"],
+            "expected": 0.230060,
+            "status": "PASS"
+            if close(gse209_vegfa["difference_dkd_minus_control"], 0.230060, 1e-5)
+            else "FAIL",
+        }
+    )
+
+    external = pd.read_csv(RESULTS / "external_bulk_validation.csv")
+    gse30529 = external[
+        (external["dataset"] == "GSE30529")
+        & (external["metric"] == "VEGFA>KDR")
+    ].iloc[0]
+    checks.append(
+        {
+            "claim": "GSE30529 VEGFA-KDR Hedges g",
+            "actual": gse30529["hedges_g"],
+            "expected": -0.553134,
+            "status": "PASS"
+            if close(gse30529["hedges_g"], -0.553134, 1e-5)
             else "FAIL",
         }
     )

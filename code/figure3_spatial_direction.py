@@ -18,7 +18,7 @@ from figure_utils import (
 from audit_panel_alignment import require_matplotlib_panel_alignment
 
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(r"C:\Users\yunar\Desktop\1206\work\dkd_study_run")
 RESULTS = ROOT / "results"
 OUTPUT = Path(__file__).resolve().parent / "Figure4_spatial_validation_v4"
 plt.rcParams["font.family"] = "sans-serif"
@@ -45,11 +45,12 @@ pair_values = spatial.loc[
 row_centered = pair_values - pair_values.mean(axis=1, keepdims=True)
 scale = np.maximum(pair_values.std(axis=1, keepdims=True), 1e-9)
 relative = row_centered / scale
+pair_fdr = spatial.loc[spatial_pairs, "fdr"].to_numpy(float)
 
 fig, axes = plt.subplots(
     2,
     2,
-    figsize=(158 / 25.4, 115 / 25.4),
+    figsize=(183 / 25.4, 122 / 25.4),
 )
 ax_a, ax_b, ax_c, ax_d = axes.ravel()
 
@@ -84,7 +85,38 @@ ax_a.set_yticklabels(spatial_labels)
 ax_a.tick_params(length=0)
 for spine in ax_a.spines.values():
     spine.set_visible(False)
-ax_a.set_title("GSE261545 pair score by class", loc="left", fontweight="bold", pad=10)
+for row, (pair, fdr_value) in enumerate(zip(spatial_pairs, pair_fdr)):
+    if fdr_value >= 0.05:
+        ax_a.text(
+            2.48,
+            row,
+            "NS",
+            ha="right",
+            va="center",
+            fontsize=5.8,
+            color=(
+                "white"
+                if abs(relative[row, -1]) > 0.8
+                else PALETTE["neutral_dark"]
+            ),
+            fontstyle="italic",
+        )
+ax_a.set_title(
+    "GSE261545 pair score by class (row-scaled)",
+    loc="left",
+    fontweight="bold",
+    pad=10,
+)
+ax_a.text(
+    0.0,
+    -0.28,
+    "Colours scale each row separately; printed values are untransformed.",
+    transform=ax_a.transAxes,
+    ha="left",
+    va="top",
+    fontsize=5.7,
+    color=PALETTE["neutral_dark"],
+)
 add_panel_label(ax_a, "a")
 
 direction_rows = direction.loc[pairs]

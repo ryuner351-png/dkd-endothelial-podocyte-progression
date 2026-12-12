@@ -54,7 +54,7 @@ ax_ladder, ax_mr, ax_comm, ax_couple = axes.ravel()
 # a. Evidence ladder: distinct layers and the strongest statement each layer supports.
 ladder_rows = [
     ("Genetic", "KDR → eGFR", "Fragile", "#F1D7D5"),
-    ("Genetic", "SEMA6A → diabetic eGFR", "Direction-stable", "#DCE8F3"),
+    ("Genetic", "SEMA6A → diabetic eGFR", "ABO-dependent", "#F5EDD8"),
     ("Bulk", "VEGFA–KDR lower in DKD", "Heterogeneous", "#DCE8F3"),
     ("Single-cell", "Podocyte → endothelial", "Imprecise", "#F5EDD8"),
     ("Perturbation", "Expression-restoration proxy", "Unresolved", "#F5EDD8"),

@@ -1,0 +1,12 @@
+﻿gene_symbol,tcmsp_supported,tcmsp_edges,tcmsp_ingredients,herb_supported,herb_edges,herb_herbs,herb_min_fdr,etcm_supported,etcm_edges,etcm_ingredients,etcm_max_similarity,database_support_count,consensus_tier,swisstarget_predictions,swisstarget_max_probability
+VEGFA,1,11,5,1,2,红花;黄芪,1.39346403435695e-06,1,51,51,0.986,3,three_database_consensus,5,0.691895900904428
+KDR,1,2,2,0,0,,,1,9,9,1.0,2,two_database_support,44,1.0
+TGFB1,1,20,2,1,1,黄芪,0.00988119985769723,0,0,0,,2,two_database_support,0,
+FGF1,0,0,0,0,0,,,1,50,50,0.986,1,single_database_only,1,0.00789706198625643
+FLT1,0,0,0,0,0,,,1,1,1,0.805,1,single_database_only,8,0.4447408059185166
+NOS3,0,0,0,1,1,黄芪,0.00180030496424537,0,0,0,,1,single_database_only,0,
+EDN1,0,0,0,0,0,,,0,0,0,,0,not_detected,0,
+EDNRA,0,0,0,0,0,,,0,0,0,,0,not_detected,13,0.1665881897571259
+FGFR3,0,0,0,0,0,,,0,0,0,,0,not_detected,2,0.0008110284450145927
+PLXNA2,0,0,0,0,0,,,0,0,0,,0,not_detected,0,
+SEMA6A,0,0,0,0,0,,,0,0,0,,0,not_detected,0,

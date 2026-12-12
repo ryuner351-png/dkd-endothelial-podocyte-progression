@@ -1,0 +1,77 @@
+{
+  "GSE30528": {
+    "status": "analyzed",
+    "n_samples_used": 22,
+    "group_counts": {
+      "Control": 13,
+      "Disease": 9
+    },
+    "available_targets": [
+      "EDN1",
+      "EDNRA",
+      "EMCN",
+      "FGF1",
+      "FGFR3",
+      "FLT1",
+      "KDR",
+      "NPHS1",
+      "NPHS2",
+      "PECAM1",
+      "PLXNA2",
+      "PODXL",
+      "SEMA6A",
+      "VEGFA",
+      "WT1"
+    ]
+  },
+  "GSE30529": {
+    "status": "analyzed",
+    "n_samples_used": 22,
+    "group_counts": {
+      "Control": 12,
+      "Disease": 10
+    },
+    "available_targets": [
+      "EDN1",
+      "EDNRA",
+      "EMCN",
+      "FGF1",
+      "FGFR3",
+      "FLT1",
+      "KDR",
+      "NPHS1",
+      "NPHS2",
+      "PECAM1",
+      "PLXNA2",
+      "PODXL",
+      "SEMA6A",
+      "VEGFA",
+      "WT1"
+    ]
+  },
+  "GSE96804": {
+    "status": "analyzed",
+    "n_samples_used": 61,
+    "group_counts": {
+      "Disease": 41,
+      "Control": 20
+    },
+    "available_targets": [
+      "EDN1",
+      "EDNRA",
+      "EMCN",
+      "FGF1",
+      "FGFR3",
+      "FLT1",
+      "KDR",
+      "NPHS1",
+      "NPHS2",
+      "PECAM1",
+      "PLXNA2",
+      "PODXL",
+      "SEMA6A",
+      "VEGFA",
+      "WT1"
+    ]
+  }
+}

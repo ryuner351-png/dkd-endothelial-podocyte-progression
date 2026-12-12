@@ -94,7 +94,11 @@ for row, (pair, fdr_value) in enumerate(zip(spatial_pairs, pair_fdr)):
             ha="right",
             va="center",
             fontsize=5.8,
-            color=PALETTE["neutral_dark"],
+            color=(
+                "white"
+                if abs(relative[row, -1]) > 0.8
+                else PALETTE["neutral_dark"]
+            ),
             fontstyle="italic",
         )
 ax_a.set_title(

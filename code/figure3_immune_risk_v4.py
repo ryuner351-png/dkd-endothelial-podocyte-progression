@@ -11,12 +11,14 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 
+FIGURE_SKILL = Path(r"C:\Users\yunar\.codex\skills\nature-figure")
+sys.path.insert(0, str(FIGURE_SKILL / "scripts"))
 from audit_panel_alignment import require_matplotlib_panel_alignment
 
 from figure_utils import PALETTE, add_panel_label, apply_style
 
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(r"C:\Users\yunar\Desktop\1206\work\dkd_study_run")
 RESULTS = ROOT / "results" / "algorithm_upgrade_v2"
 OUTPUT = Path(__file__).resolve().parent / "Figure3_immune_progression_risk"
 apply_style()
@@ -146,13 +148,36 @@ ax_b.set_xlabel("Hedges g (DKD − control)")
 ax_b.set_title("Immune signals across four cohorts", loc="left", fontweight="bold", pad=13)
 add_panel_label(ax_b, "b")
 
-# c. Distribution of the combined progression-associated score.
+# c. Distribution of the combined progression-associated linear predictor.
+# A probability is not plotted because external-platform coefficients produced
+# numerical saturation at 1.0. The linear predictor preserves ranking while
+# avoiding the misleading appearance of complete separation.
 cohort_order = ["GSE142025", "GSE30528", "GSE30529", "GSE96804"]
+risk_features = summary["risk_features"]
+risk_coefficients = summary["risk_coefficients"]
+training = features[features["dataset"] == "GSE142025"].copy()
+training_means = training[risk_features].mean()
+training_sds = training[risk_features].std(ddof=0).replace(0, 1.0)
+features["linear_predictor"] = sum(
+    risk_coefficients[feature]
+    * ((features[feature] - training_means[feature]) / training_sds[feature])
+    for feature in risk_features
+)
+features["linear_predictor_display"] = (
+    features.groupby("dataset")["linear_predictor"]
+    .transform(lambda values: (values - values.mean()) / values.std(ddof=0))
+)
 group_colors = {"Control": PALETTE["blue"], "Disease": PALETTE["red"]}
 for index, dataset in enumerate(cohort_order):
     frame = features[features["dataset"] == dataset]
     for group in ["Control", "Disease"]:
-        values = frame.loc[frame["group"] == group, "risk_score"].to_numpy(float)
+        if group == "Control":
+            selected = frame["group"] == "Control"
+        elif dataset == "GSE142025":
+            selected = frame["group"] != "Control"
+        else:
+            selected = frame["group"] == "Disease"
+        values = frame.loc[selected, "linear_predictor_display"].to_numpy(float)
         center = index + (-0.14 if group == "Control" else 0.14)
         jitter = np.linspace(-0.045, 0.045, len(values))
         ax_c.scatter(
@@ -179,8 +204,9 @@ combined = (
 for index, dataset in enumerate(cohort_order):
     ax_c.text(
         index,
-        1.05,
+        1.02,
         f"AUC {combined.loc[dataset, 'auc']:.2f}",
+        transform=ax_c.get_xaxis_transform(),
         ha="center",
         va="bottom",
         fontsize=5.8,
@@ -190,12 +216,8 @@ ax_c.set_xticks(np.arange(len(cohort_order)))
 ax_c.set_xticklabels(["GSE142025\n(training)", "GSE30528", "GSE30529", "GSE96804"])
 ax_c.minorticks_off()
 ax_c.tick_params(axis="x", which="both", length=0, pad=12)
-ax_c.set_ylim(-0.05, 1.13)
-ax_c.set_ylabel("Combined score")
-ax_c.set_title("Score separation and transport", loc="left", fontweight="bold", pad=13)
-ax_c.scatter([], [], color=PALETTE["blue"], s=12, label="Control")
-ax_c.scatter([], [], color=PALETTE["red"], s=12, label="Disease")
-ax_c.legend(ncol=2, loc="upper left", bbox_to_anchor=(0.0, 0.88))
+ax_c.set_ylabel("Within-cohort standardized\nlinear predictor")
+ax_c.set_title("Transport of the linear predictor", loc="left", fontweight="bold", pad=13)
 add_panel_label(ax_c, "c")
 
 # d. Bootstrap stability of combined-model coefficients.

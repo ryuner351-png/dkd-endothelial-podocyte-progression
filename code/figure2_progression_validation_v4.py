@@ -10,12 +10,14 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 
+FIGURE_SKILL = Path(r"C:\Users\yunar\.codex\skills\nature-figure")
+sys.path.insert(0, str(FIGURE_SKILL / "scripts"))
 from audit_panel_alignment import require_matplotlib_panel_alignment
 
 from figure_utils import PALETTE, add_panel_label, apply_style, forest_plot
 
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(r"C:\Users\yunar\Desktop\1206\work\dkd_study_run")
 RESULTS = ROOT / "results"
 UPGRADE = RESULTS / "algorithm_upgrade_v2"
 OUTPUT = Path(__file__).resolve().parent / "Figure2_progression_validation"
@@ -116,27 +118,25 @@ for axis, dataset, panel, title in [
     forest_plot(axis, labels, estimates, low, high, "Hedges g (DKD − control)")
     axis.set_title(title, loc="left", fontweight="bold", pad=11)
     add_panel_label(axis, panel)
-    if dataset == "GSE96804":
-        axis.tick_params(axis="y", left=False, labelleft=False)
+    axis.set_xlabel("Hedges g (DKD − control)")
 
 # d. Compartment-complementary tubulointerstitial cohort.
-tubular = features[features["dataset"] == "GSE30529"]
-pairs_tubular = [("VEGFA_KDR", "VEGFA–KDR"), ("EDN1_EDNRA", "EDN1–EDNRA")]
-estimates, lows, highs, tubular_labels = [], [], [], []
-for column, label in pairs_tubular:
-    disease = tubular.loc[tubular["group"] != "Control", column].to_numpy(float)
-    control = tubular.loc[tubular["group"] == "Control", column].to_numpy(float)
-    low, high, estimate = bootstrap_effect(disease, control)
-    estimates.append(estimate)
-    lows.append(low)
-    highs.append(high)
-    tubular_labels.append(label)
+tubular_rows = external[external["dataset"] == "GSE30529"].set_index("metric")
+estimates = np.asarray([tubular_rows.loc[pair, "hedges_g"] for pair in pairs], float)
+lows = np.asarray(
+    [tubular_rows.loc[pair, "bootstrap_ci_low"] for pair in pairs],
+    float,
+)
+highs = np.asarray(
+    [tubular_rows.loc[pair, "bootstrap_ci_high"] for pair in pairs],
+    float,
+)
 forest_plot(
     ax_30529,
-    tubular_labels,
-    np.asarray(estimates),
-    np.asarray(lows),
-    np.asarray(highs),
+    labels,
+    estimates,
+    lows,
+    highs,
     "Hedges g (DKD − control)",
 )
 ax_30529.set_title("GSE30529 (tubulointerstitial)", loc="left", fontweight="bold", pad=11)

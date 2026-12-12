@@ -163,14 +163,21 @@ features["linear_predictor"] = sum(
     * ((features[feature] - training_means[feature]) / training_sds[feature])
     for feature in risk_features
 )
+features["linear_predictor_display"] = (
+    features.groupby("dataset")["linear_predictor"]
+    .transform(lambda values: (values - values.mean()) / values.std(ddof=0))
+)
 group_colors = {"Control": PALETTE["blue"], "Disease": PALETTE["red"]}
 for index, dataset in enumerate(cohort_order):
     frame = features[features["dataset"] == dataset]
     for group in ["Control", "Disease"]:
-        values = frame.loc[
-            frame["group"] == group,
-            "linear_predictor",
-        ].to_numpy(float)
+        if group == "Control":
+            selected = frame["group"] == "Control"
+        elif dataset == "GSE142025":
+            selected = frame["group"] != "Control"
+        else:
+            selected = frame["group"] == "Disease"
+        values = frame.loc[selected, "linear_predictor_display"].to_numpy(float)
         center = index + (-0.14 if group == "Control" else 0.14)
         jitter = np.linspace(-0.045, 0.045, len(values))
         ax_c.scatter(
@@ -209,7 +216,7 @@ ax_c.set_xticks(np.arange(len(cohort_order)))
 ax_c.set_xticklabels(["GSE142025\n(training)", "GSE30528", "GSE30529", "GSE96804"])
 ax_c.minorticks_off()
 ax_c.tick_params(axis="x", which="both", length=0, pad=12)
-ax_c.set_ylabel("Combined-model linear predictor")
+ax_c.set_ylabel("Within-cohort standardized\nlinear predictor")
 ax_c.set_title("Transport of the linear predictor", loc="left", fontweight="bold", pad=13)
 add_panel_label(ax_c, "c")
 

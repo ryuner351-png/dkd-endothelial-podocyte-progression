@@ -24,9 +24,30 @@ plt.rcParams["pdf.fonttype"] = 42
 # pdf.fonttype=42
 apply_style()
 
-composition = pd.read_csv(RESULTS / "GSE131882_cell_composition.csv")
-direction = pd.read_csv(RESULTS / "GSE131882_direction_indices.csv")
-group_summary = pd.read_csv(RESULTS / "GSE131882_direction_group_summary.csv")
+composition = pd.read_csv(
+    RESULTS
+    / "algorithm_upgrade_v2"
+    / "GSE131882_HarmonyLeiden_marker_only_cell_composition.csv"
+).rename(columns={"cell_type_marker_only": "cell_type"})
+direction = pd.read_csv(
+    RESULTS
+    / "algorithm_upgrade_v2"
+    / "GSE131882_Harmony_Leiden_marker_only_direction_indices.csv"
+)
+sensitivity = pd.read_csv(
+    RESULTS / "algorithm_upgrade_v2" / "GSE131882_direction_sensitivity.csv"
+)
+group_summary = (
+    sensitivity[sensitivity["variant"] == "Harmony_Leiden_marker_only"]
+    .rename(
+        columns={
+            "metric": "direction_metric",
+            "difference": "difference_dkd_minus_control",
+            "ci_low": "bootstrap_ci_low",
+            "ci_high": "bootstrap_ci_high",
+        }
+    )
+)
 validation_209 = pd.read_csv(RESULTS / "GSE209781_direction_indices.csv")
 validation_195 = pd.read_csv(RESULTS / "GSE195460_direction_indices.csv")
 

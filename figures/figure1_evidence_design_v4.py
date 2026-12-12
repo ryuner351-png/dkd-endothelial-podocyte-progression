@@ -37,7 +37,8 @@ datasets = [
     ("GSE209781", "Single-cell", 6, "3 vs 3 donors"),
     ("GSE195460", "Single-cell", 3, "3 libraries"),
     ("Sun 2018 pQTL", "Genetics", 5, "5 proteins"),
-    ("TCMSP/HERB/ETCM", "Formula", 3, "3 databases"),
+    ("CKDGen outcomes", "Genetics", 3, "3 GWAS"),
+    ("TCMSP/HERB/ETCM", "Formula", 3, "3 DBs"),
 ]
 modalities = ["Bulk", "Spatial", "Single-cell", "Genetics", "Formula"]
 modality_tick_labels = ["Bulk", "Spatial", "sc/sn", "Genetics", "Formula"]
@@ -107,6 +108,7 @@ status = {
     "GSE209781": [1, 2, 0, 2, 0, 0],
     "GSE195460": [1, 1, 0, 1, 0, 0],
     "Sun 2018 pQTL": [1, 0, 0, 0, 1, 0],
+    "CKDGen outcomes": [1, 0, 0, 0, 2, 0],
     "TCMSP/HERB/ETCM": [0, 0, 0, 0, 0, 2],
 }
 matrix = np.asarray([status[name] for name in dataset_names], dtype=float)

@@ -10,6 +10,8 @@ import matplotlib.pyplot as plt
 import numpy as np
 from matplotlib.patches import Rectangle
 
+FIGURE_SKILL = Path(r"C:\Users\yunar\.codex\skills\nature-figure")
+sys.path.insert(0, str(FIGURE_SKILL / "scripts"))
 from audit_panel_alignment import require_matplotlib_panel_alignment
 
 from figure_utils import PALETTE, add_panel_label, apply_style
@@ -35,7 +37,8 @@ datasets = [
     ("GSE209781", "Single-cell", 6, "3 vs 3 donors"),
     ("GSE195460", "Single-cell", 3, "3 libraries"),
     ("Sun 2018 pQTL", "Genetics", 5, "5 proteins"),
-    ("TCMSP/HERB/ETCM", "Formula", 3, "3 databases"),
+    ("CKDGen outcomes", "Genetics", 3, "3 GWAS"),
+    ("TCMSP/HERB/ETCM", "Formula", 3, "3 DBs"),
 ]
 modalities = ["Bulk", "Spatial", "Single-cell", "Genetics", "Formula"]
 modality_tick_labels = ["Bulk", "Spatial", "sc/sn", "Genetics", "Formula"]
@@ -87,7 +90,7 @@ ax.set_title("Resources and analysis units", loc="left", fontweight="bold", pad=
 add_panel_label(ax, "a", x=0, y=1.01, x_offset_pt=-12, y_offset_pt=5)
 
 capabilities = [
-    "Progression",
+    "Disease /\nprogression",
     "Immune\nstate",
     "Spatial\nlocal",
     "Direction",
@@ -96,15 +99,16 @@ capabilities = [
 ]
 status = {
     "GSE142025": [2, 2, 0, 0, 0, 0],
-    "GSE30528": [2, 2, 0, 0, 0, 0],
-    "GSE96804": [2, 2, 0, 0, 0, 0],
+    "GSE30528": [1, 2, 0, 0, 0, 0],
+    "GSE96804": [1, 2, 0, 0, 0, 0],
     "GSE30529": [1, 2, 0, 0, 0, 0],
     "GSE261545": [1, 1, 2, 1, 0, 0],
-    "GSE307817": [1, 1, 2, 1, 0, 0],
-    "GSE131882": [2, 2, 1, 2, 0, 0],
-    "GSE209781": [2, 2, 1, 2, 0, 0],
-    "GSE195460": [1, 1, 1, 1, 0, 0],
+    "GSE307817": [1, 1, 1, 1, 0, 0],
+    "GSE131882": [1, 2, 0, 2, 0, 0],
+    "GSE209781": [1, 2, 0, 2, 0, 0],
+    "GSE195460": [1, 1, 0, 1, 0, 0],
     "Sun 2018 pQTL": [1, 0, 0, 0, 1, 0],
+    "CKDGen outcomes": [1, 0, 0, 0, 2, 0],
     "TCMSP/HERB/ETCM": [0, 0, 0, 0, 0, 2],
 }
 matrix = np.asarray([status[name] for name in dataset_names], dtype=float)

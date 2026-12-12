@@ -124,7 +124,7 @@ def main() -> None:
     )
 
     internal_direction = pd.read_csv(
-        V2 / "GSE131882_Harmony_Leiden_with_podocyte_rescue_direction_indices.csv"
+        V2 / "GSE131882_Harmony_Leiden_marker_only_direction_indices.csv"
     )
     control = internal_direction.loc[
         internal_direction["group"] == "Control",
@@ -157,11 +157,11 @@ def main() -> None:
     control = external_direction.loc[
         external_direction["group"] == "Control",
         "VEGFA_KDR_direction_index",
-    ].to_numpy(float)
+    ].dropna().to_numpy(float)
     disease = external_direction.loc[
         external_direction["group"] == "DKD",
         "VEGFA_KDR_direction_index",
-    ].to_numpy(float)
+    ].dropna().to_numpy(float)
     external_difference = float(np.mean(disease) - np.mean(control))
     external_exact_p = exact_permutation_difference(control, disease)
     rows.append(
@@ -171,10 +171,10 @@ def main() -> None:
             "GSE209781 donor-level direction index",
             external_difference,
             (
-                "Bootstrap 95% CI 0.0099 to 1.0000; exact donor-label "
+                "Descriptive donor values only; exact donor-label "
                 f"permutation p={external_exact_p:.3g}"
             ),
-            "3 control and 3 DKD donors",
+            "2 evaluable control and 3 DKD donors",
             "directionally consistent but not significant under the exact test",
             "External hypothesis support only; no confirmatory effect-size claim.",
             "results/GSE209781_direction_group_summary.csv",

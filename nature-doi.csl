@@ -166,7 +166,7 @@
     </layout>
   </citation>
   <bibliography et-al-min="6" et-al-use-first="1" entry-spacing="0">
-    <layout suffix=".">
+    <layout>
       <text variable="citation-number" suffix="."/>
       <group delimiter=" ">
         <text macro="author" suffix="."/>
@@ -181,7 +181,7 @@
         <text macro="volume"/>
         <text variable="page"/>
         <text macro="issuance"/>
-        <text macro="access"/>
+        <text macro="access" prefix=". "/>
       </group>
     </layout>
   </bibliography>

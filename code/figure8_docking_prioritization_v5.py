@@ -1,7 +1,6 @@
 from __future__ import annotations
 
 import json
-import os
 from pathlib import Path
 
 import matplotlib
@@ -26,12 +25,10 @@ from figure_utils import (
 )
 
 
-ROOT = Path(os.environ.get("DKD_STUDY_ROOT", Path(__file__).resolve().parents[1]))
-if not (ROOT / "results").exists():
-    ROOT = Path(r"C:\Users\yunar\Desktop\1206\work\dkd_study_run")
+ROOT = Path(r"C:\Users\yunar\Desktop\1206\work\dkd_study_run")
 DOCKING = ROOT / "results" / "docking"
-OUTPUT = ROOT / "figures" / "Figure8_docking_prioritization_v5"
-SOURCE = ROOT / "figures" / "Figure8_source_data"
+OUTPUT = Path(__file__).resolve().parent / "Figure8_docking_prioritization_v5_3"
+SOURCE = Path(__file__).resolve().parent / "Figure8_v5_3_source_data"
 apply_style()
 plt.rcParams["font.family"] = "sans-serif"
 plt.rcParams["font.sans-serif"] = ["Arial", "DejaVu Sans", "Liberation Sans"]
@@ -177,22 +174,22 @@ add_panel_label(ax_seed, "b")
 
 # c. ATP-site contact map for the six prespecified candidates.
 compound_names = [
+    "Paeoniflorigenone",
+    "Baicalin",
     "luteolin",
     "quercetin",
+    "kaempferol",
     "baicalein",
-    "ellagic acid",
-    "Bifendate",
-    "Myricanone",
 ]
 compound_display = [
+    "Paeoniflorigenone",
+    "Baicalin",
     "Luteolin",
     "Quercetin",
+    "Kaempferol",
     "Baicalein",
-    "Ellagic acid",
-    "Bifendate",
-    "Myricanone",
 ]
-compound_compact = ["LUT", "QUE", "BAI", "ELL", "BIF", "MYR"]
+compound_compact = ["PAE", "BCL", "LUT", "QUE", "KAE", "BAI"]
 residue_specs = [
     ("A", 883, "GLU"),
     ("A", 846, "VAL"),
@@ -208,7 +205,7 @@ residue_specs = [
 matrix = np.full((len(compound_names), len(residue_specs)), np.nan)
 polar_matrix = np.zeros_like(matrix, dtype=bool)
 for row_index, compound in enumerate(compound_names):
-    pose_id = f"focused_candidate:{compound}"
+    pose_id = f"formula_screen_top20:{compound}"
     subset = contacts[contacts["pose_id"] == pose_id]
     for column_index, (chain, residue_number, residue) in enumerate(residue_specs):
         match = subset[
@@ -230,6 +227,10 @@ image = ax_contact.imshow(
     norm=Normalize(vmin=2.2, vmax=4.0),
     aspect="auto",
 )
+cax = ax_contact.inset_axes([0.60, -0.20, 0.36, 0.055])
+colorbar = fig.colorbar(image, cax=cax, orientation="horizontal")
+colorbar.set_label("Minimum distance (Å)", fontsize=5.5)
+colorbar.ax.tick_params(labelsize=5.2, length=2, pad=1)
 for row_index in range(matrix.shape[1]):
     for column_index in range(matrix.shape[0]):
         value = matrix[column_index, row_index]
@@ -283,7 +284,10 @@ ax_contact.text(
 add_panel_label(ax_contact, "c")
 
 # d. Formula virtual-screen top 20 with prespecified candidates highlighted.
-top20 = top20.sort_values("affinity_kcal_mol", ascending=False).head(15).reset_index(drop=True)
+top20 = top20.sort_values(
+    "affinity_kcal_mol",
+    ascending=True,
+).head(15).reset_index(drop=True)
 highlight = {
     "Paeoniflorigenone",
     "Baicalin",
@@ -299,7 +303,10 @@ compact_names = {
     "6-Hydroxynaringenin": "6-Hydroxynaringenin",
 }
 top20["label"] = top20["molecule_name"].map(
-    lambda value: compact_names.get(value, value)
+    lambda value: compact_names.get(
+        value,
+        value[:1].upper() + value[1:] if value else value,
+    )
 )
 y_screen = np.arange(len(top20))
 for yi, row in top20.iterrows():
@@ -317,7 +324,7 @@ for yi, row in top20.iterrows():
 ax_screen.set_yticks(y_screen)
 ax_screen.set_yticklabels(top20["label"], fontsize=5.6)
 ax_screen.set_xlabel("Vina affinity (kcal/mol)")
-ax_screen.set_xlim(-10.2, -7.8)
+ax_screen.set_xlim(-10.2, -8.7)
 ax_screen.grid(axis="x", color="#E7E7E7", lw=0.5)
 ax_screen.set_title("Formula component virtual screen", loc="left", fontweight="bold", pad=11)
 add_panel_label(ax_screen, "d")

@@ -227,6 +227,10 @@ image = ax_contact.imshow(
     norm=Normalize(vmin=2.2, vmax=4.0),
     aspect="auto",
 )
+cax = ax_contact.inset_axes([0.60, -0.20, 0.36, 0.055])
+colorbar = fig.colorbar(image, cax=cax, orientation="horizontal")
+colorbar.set_label("Minimum distance (Å)", fontsize=5.5)
+colorbar.ax.tick_params(labelsize=5.2, length=2, pad=1)
 for row_index in range(matrix.shape[1]):
     for column_index in range(matrix.shape[0]):
         value = matrix[column_index, row_index]
@@ -299,7 +303,10 @@ compact_names = {
     "6-Hydroxynaringenin": "6-Hydroxynaringenin",
 }
 top20["label"] = top20["molecule_name"].map(
-    lambda value: compact_names.get(value, value)
+    lambda value: compact_names.get(
+        value,
+        value[:1].upper() + value[1:] if value else value,
+    )
 )
 y_screen = np.arange(len(top20))
 for yi, row in top20.iterrows():

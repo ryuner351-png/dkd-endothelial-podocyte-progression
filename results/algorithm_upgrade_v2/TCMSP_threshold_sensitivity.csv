@@ -1,0 +1,4 @@
+﻿threshold,OB_min,DL_min,unique_ingredients,candidate_axis_edges,candidate_axis_ingredients,candidate_axis_symbols
+strict,40.0,0.2,63,10,3,KDR;TGFB1;VEGFA
+prespecified,30.0,0.18,91,33,8,KDR;TGFB1;VEGFA
+relaxed,20.0,0.1,91,33,8,KDR;TGFB1;VEGFA

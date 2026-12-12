@@ -146,8 +146,15 @@ def main() -> None:
             and row.ivw_i2 < 0.5
             and row.bh_q < 0.05
         )
+        abo_dependent = bool(
+            row.exposure == "SEMA6A"
+            and row.outcome == "eGFR_diabetes"
+            and (subset["SNP"] == "rs8176743").any()
+        )
         if row.n_instruments == 1:
             classification = "single_instrument_exploratory"
+        elif robust and abo_dependent:
+            classification = "directionally_consistent_abo_dependent_exploratory"
         elif robust:
             classification = "directionally_robust_exploratory"
         else:
@@ -174,6 +181,39 @@ def main() -> None:
         index=False,
         encoding="utf-8-sig",
     )
+    sema_abo = instruments[
+        (instruments["exposure"] == "SEMA6A")
+        & (instruments["outcome"] == "eGFR_diabetes")
+        & (instruments["SNP"] != "rs8176743")
+    ]
+    sema_beta, sema_se, sema_p = ivw(
+        sema_abo["wald_ratio"].to_numpy(float),
+        sema_abo["wald_ratio_se"].to_numpy(float),
+    )
+    q_inputs = results["ivw_p"].to_numpy(float).copy()
+    sema_mask = (
+        results["exposure"].eq("SEMA6A")
+        & results["outcome"].eq("eGFR_diabetes")
+    ).to_numpy()
+    q_inputs[sema_mask] = sema_p
+    sema_q = float(
+        stats.false_discovery_control(q_inputs, method="bh")[
+            int(np.flatnonzero(sema_mask)[0])
+        ]
+    )
+    abo_sensitivity = {
+        "exposure": "SEMA6A",
+        "outcome": "eGFR_diabetes",
+        "omitted_snp": "rs8176743",
+        "reason": "ABO-locus trans-pQTL; horizontal-pleiotropy sensitivity",
+        "remaining_instruments": int(len(sema_abo)),
+        "beta": sema_beta,
+        "se": sema_se,
+        "p": sema_p,
+        "bh_q": sema_q,
+        "ci_low": sema_beta - 1.96 * sema_se,
+        "ci_high": sema_beta + 1.96 * sema_se,
+    }
     summary = {
         "definitions": {
             "cis": "Within 1 Mb of the GRCh37 gene window.",
@@ -186,8 +226,14 @@ def main() -> None:
                 "All prespecified descriptive criteria pass; this remains "
                 "exploratory and is not confirmatory causal evidence."
             ),
+            "directionally_consistent_abo_dependent_exploratory": (
+                "Direction and leave-one-out behavior are concordant, but at "
+                "least one trans instrument lies in the ABO locus and the "
+                "signal is sensitive to horizontal pleiotropy."
+            ),
         },
         "audit": audit.to_dict(orient="records"),
+        "abo_sensitivity": abo_sensitivity,
         "interpretation_boundary": (
             "Trans-pQTL instruments can reflect vertical pleiotropy or linkage "
             "rather than a target-specific effect. Formal colocalization and "

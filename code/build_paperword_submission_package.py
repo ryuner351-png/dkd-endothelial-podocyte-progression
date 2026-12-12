@@ -75,7 +75,11 @@ def build_supplement() -> Path:
 
     direction_files = [
         (
-            "GSE131882",
+            "GSE131882 (marker-only primary)",
+            UPGRADE / "GSE131882_Harmony_Leiden_marker_only_direction_indices.csv",
+        ),
+        (
+            "GSE131882 (podocyte-rescue sensitivity)",
             UPGRADE / "GSE131882_Harmony_Leiden_with_podocyte_rescue_direction_indices.csv",
         ),
         ("GSE209781", RESULTS / "GSE209781_direction_indices.csv"),
@@ -108,6 +112,11 @@ def build_supplement() -> Path:
                     ),
                     "SEMA6A-PLXNA2 direction": getattr(
                         row, "SEMA6A_PLXNA2_direction_index", float("nan")
+                    ),
+                    "GSE209781 VEGFA-KDR evaluable": (
+                        "No - zero podocytes" if dataset == "GSE209781"
+                        and getattr(row, "sample", "") == "NM03"
+                        else "Yes"
                     ),
                 }
             )
@@ -194,7 +203,7 @@ def build_supplement() -> Path:
             "%% Table Note MW, molecular weight; TPSA, topological polar surface area; HBD, hydrogen-bond donors; RotB, rotatable bonds. TPSA and rotatable-bond counts provide a provisional assay-tractability check.",
         ]
     )
-    path = OUTPUTS / "DKD_supplementary_tables_v5_3.md"
+    path = OUTPUTS / "DKD_supplementary_tables_v5_4.md"
     path.write_text(document + "\n", encoding="utf-8")
     return path
 
@@ -214,7 +223,7 @@ def build_cover_letter() -> Path:
             "The Authors",
         ]
     )
-    path = OUTPUTS / "DKD_cover_letter_v5_3.md"
+    path = OUTPUTS / "DKD_cover_letter_v5_4.md"
     path.write_text(document + "\n", encoding="utf-8")
     return path
 

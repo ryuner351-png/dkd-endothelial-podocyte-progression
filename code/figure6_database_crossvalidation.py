@@ -12,7 +12,7 @@ from pathlib import Path
 from figure_utils import PALETTE, add_panel_label, apply_style
 
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(r"C:\Users\yunar\Desktop\1206\work\dkd_study_run")
 RESULTS = ROOT / "results" / "algorithm_upgrade_v2"
 OUTPUT = Path(__file__).resolve().parent / "ExtendedData_Figure1_formula_crossvalidation"
 apply_style()
@@ -117,7 +117,7 @@ ax_b.set_xticklabels(
     fontsize=5.4,
 )
 ax_b.set_yticks(range(len(database_columns)))
-ax_b.set_yticklabels([])
+ax_b.set_yticklabels(["TCMSP 2.3", "HERB 2.0", "ETCM 2.0"])
 ax_b.tick_params(axis="x", length=0, pad=5)
 ax_b.tick_params(axis="y", length=0)
 for spine in ax_b.spines.values():
@@ -186,6 +186,14 @@ ax_d.set_yscale("symlog", linthresh=1)
 ax_d.set_ylabel("Database edges")
 ax_d.set_title("Consensus target edges", loc="left", fontweight="bold", pad=12)
 ax_d.tick_params(axis="both", labelsize=7.5)
+ax_d.legend(
+    loc="upper left",
+    bbox_to_anchor=(0.0, 0.92),
+    ncol=3,
+    frameon=False,
+    fontsize=5.5,
+    handlelength=1.0,
+)
 add_panel_label(ax_d, "d")
 
 OUTPUT.parent.mkdir(parents=True, exist_ok=True)

@@ -374,15 +374,17 @@ def main() -> None:
                 "citation": "Wuttke et al. 2019, Nature Genetics",
                 "doi": "10.1038/s41588-019-0407-x",
                 "sample_size": (
-                    "Clinically diagnosed CKD in 452,264 independent individuals"
+                    "Public trans-ancestry CKD meta-analysis: n = 625,219 "
+                    "(64,164 cases); European subset: n = 480,698 "
+                    "(41,395 cases)"
                 ),
             },
             "eGFR": {
                 "citation": "Wuttke et al. 2019, Nature Genetics",
                 "doi": "10.1038/s41588-019-0407-x",
                 "sample_size": (
-                    "Trans-ancestry eGFR meta-analysis and replication, "
-                    "n = 1,046,070"
+                    "Public trans-ancestry eGFR meta-analysis: n = 765,348; "
+                    "European discovery subset: n = 567,460"
                 ),
             },
             "eGFR_diabetes": {
@@ -397,7 +399,9 @@ def main() -> None:
         "results": results.to_dict(orient="records"),
         "interpretation_boundary": (
             "These analyses are exploratory. Physical-distance pruning without an "
-            "LD reference panel is approximate, and the pQTL source is not UKB-PPP 2023."
+            "LD reference panel is approximate, the pQTL source is not UKB-PPP 2023, "
+            "and the European pQTL discovery population is not ancestry-matched to "
+            "the multi-ancestry outcome meta-analyses."
         ),
     }
     (OUT / "D9_exploratory_MR_summary.json").write_text(

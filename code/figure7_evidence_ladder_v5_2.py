@@ -26,8 +26,8 @@ from figure_utils import (
 
 ROOT = Path(r"C:\Users\yunar\Desktop\1206\work\dkd_study_run")
 V2 = ROOT / "results" / "algorithm_upgrade_v2"
-OUTPUT = Path(__file__).resolve().parent / "Figure7_evidence_ladder_v5_2"
-SOURCE = Path(__file__).resolve().parent / "Figure7_v5_2_source_data"
+OUTPUT = Path(__file__).resolve().parent / "Figure7_evidence_ladder_v5_3"
+SOURCE = Path(__file__).resolve().parent / "Figure7_v5_3_source_data"
 apply_style()
 plt.rcParams["font.family"] = "sans-serif"
 plt.rcParams["font.sans-serif"] = ["Arial", "DejaVu Sans", "Liberation Sans"]
@@ -54,7 +54,7 @@ ax_ladder, ax_mr, ax_comm, ax_couple = axes.ravel()
 # a. Evidence ladder: distinct layers and the strongest statement each layer supports.
 ladder_rows = [
     ("Genetic", "KDR → eGFR", "Fragile", "#F1D7D5"),
-    ("Genetic", "SEMA6A → diabetic eGFR", "Direction-stable", "#DCE8F3"),
+    ("Genetic", "SEMA6A → diabetic eGFR", "ABO-dependent", "#F5EDD8"),
     ("Bulk", "VEGFA–KDR lower in DKD", "Heterogeneous", "#DCE8F3"),
     ("Single-cell", "Podocyte → endothelial", "Imprecise", "#F5EDD8"),
     ("Perturbation", "Expression-restoration proxy", "Unresolved", "#F5EDD8"),
@@ -109,7 +109,7 @@ mr_rows = [
         ].iloc[0],
     ),
     (
-        "SEMA6A–dm eGFR\ncis rs3733724",
+        "SEMA6A–diabetic eGFR\ncis rs3733724",
         instruments[
             (instruments["exposure"] == "SEMA6A")
             & (instruments["outcome"] == "eGFR_diabetes")
@@ -117,7 +117,7 @@ mr_rows = [
         ].iloc[0],
     ),
     (
-        "SEMA6A–dm eGFR\ntrans rs8176743",
+        "SEMA6A–diabetic eGFR\ntrans rs8176743",
         instruments[
             (instruments["exposure"] == "SEMA6A")
             & (instruments["outcome"] == "eGFR_diabetes")
