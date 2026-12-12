@@ -728,6 +728,24 @@ def main() -> None:
         index=False,
         encoding="utf-8-sig",
     )
+    immune_sensitivity = []
+    for fraction, frame in immune_effects.groupby("fraction"):
+        sensitivity_frame = frame[frame["dataset"] != "GSE30529"]
+        if len(sensitivity_frame) < 2:
+            continue
+        pooled = random_effects(sensitivity_frame.to_dict(orient="records"))
+        immune_sensitivity.append(
+            {
+                "fraction": fraction,
+                "cohorts": ";".join(sensitivity_frame["dataset"]),
+                **pooled,
+            }
+        )
+    pd.DataFrame(immune_sensitivity).to_csv(
+        OUT / "bulk_immune_disease_excluding_GSE30529.csv",
+        index=False,
+        encoding="utf-8-sig",
+    )
 
     coefficient_stability = {
         feature: {

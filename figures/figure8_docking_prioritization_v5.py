@@ -220,7 +220,9 @@ for row_index, compound in enumerate(compound_names):
             polar_matrix[row_index, column_index] = (
                 int(match.iloc[0]["n_polar_pairs_le_3_5A"]) > 0
             )
-masked = np.ma.masked_invalid(matrix)
+above_threshold = np.isfinite(matrix) & (matrix > 4.0)
+display_matrix = np.where(np.isfinite(matrix) & (matrix <= 4.0), matrix, np.nan)
+masked = np.ma.masked_invalid(display_matrix)
 image = ax_contact.imshow(
     masked.T,
     cmap="Blues_r",
@@ -235,7 +237,7 @@ colorbar.ax.tick_params(labelsize=5.2, length=2, pad=1)
 for row_index in range(matrix.shape[1]):
     for column_index in range(matrix.shape[0]):
         value = matrix[column_index, row_index]
-        if not np.isfinite(value):
+        if above_threshold[column_index, row_index]:
             ax_contact.text(
                 column_index,
                 row_index,
@@ -243,6 +245,16 @@ for row_index in range(matrix.shape[1]):
                 ha="center",
                 va="center",
                 fontsize=4.5,
+                color=PALETTE["neutral"],
+            )
+        elif not np.isfinite(value):
+            ax_contact.text(
+                column_index,
+                row_index,
+                "–",
+                ha="center",
+                va="center",
+                fontsize=5,
                 color=PALETTE["neutral"],
             )
         elif polar_matrix[column_index, row_index]:

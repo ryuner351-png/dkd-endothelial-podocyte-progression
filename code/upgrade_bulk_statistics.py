@@ -68,6 +68,13 @@ def hedges_g(disease: np.ndarray, control: np.ndarray) -> float:
     return correction * (disease.mean() - control.mean()) / np.sqrt(pooled_variance)
 
 
+def hedges_g_variance(effect: float, n_disease: int, n_control: int) -> float:
+    return (
+        (n_disease + n_control) / (n_disease * n_control)
+        + effect**2 / (2 * (n_disease + n_control))
+    )
+
+
 def bootstrap_ci(
     statistic,
     data,
@@ -253,8 +260,13 @@ def main() -> None:
         for _, row in external_pair.iterrows():
             effects.append(float(row["hedges_g"]))
             ses.append(
-                (float(row["bootstrap_ci_high"]) - float(row["bootstrap_ci_low"]))
-                / 3.92
+                math.sqrt(
+                    hedges_g_variance(
+                        float(row["hedges_g"]),
+                        int(row["n_disease"]),
+                        int(row["n_control"]),
+                    )
+                )
             )
             labels.append(row["dataset"])
         own = gse142025[gse142025["pair"] == pair]
@@ -262,8 +274,13 @@ def main() -> None:
             row = own.iloc[0]
             effects.append(float(row["hedges_g"]))
             ses.append(
-                (float(row["hedges_g_bca_high"]) - float(row["hedges_g_bca_low"]))
-                / 3.92
+                math.sqrt(
+                    hedges_g_variance(
+                        float(row["hedges_g"]),
+                        int(row["n_advanced"]),
+                        int(row["n_control"]),
+                    )
+                )
             )
             labels.append("GSE142025")
         if len(effects) < 2:
@@ -288,10 +305,19 @@ def main() -> None:
         if len(glm) != 2:
             continue
         effects = glm["hedges_g"].to_numpy(float)
-        ses = (
-            glm["bootstrap_ci_high"].to_numpy(float)
-            - glm["bootstrap_ci_low"].to_numpy(float)
-        ) / 3.92
+        ses = np.sqrt(
+            np.asarray(
+                [
+                    hedges_g_variance(
+                        float(row["hedges_g"]),
+                        int(row["n_disease"]),
+                        int(row["n_control"]),
+                    )
+                    for _, row in glm.iterrows()
+                ],
+                dtype=float,
+            )
+        )
         estimate = dersimonian_laird(effects, ses)
         sensitivity_rows.append(
             {
@@ -313,6 +339,7 @@ def main() -> None:
             "BCa confidence intervals use 5,000 resamples and fall back to percentile intervals only when BCa is numerically undefined.",
             "Ordered logistic models use the three ordered stages with podocyte and endothelial program covariates.",
             "Random-effects meta-analysis uses the DerSimonian-Laird estimator; heterogeneity is summarized by I2 and tau2.",
+            "Primary and sensitivity meta-analyses use the analytic large-sample Hedges g variance; individual-cohort confidence intervals remain bootstrap-based for display.",
         ],
     }
     (OUT / "bulk_statistics_summary.json").write_text(

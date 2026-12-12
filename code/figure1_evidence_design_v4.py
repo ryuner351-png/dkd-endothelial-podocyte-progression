@@ -33,7 +33,7 @@ datasets = [
     ("GSE30529", "Bulk", 22, "22 tubular"),
     ("GSE261545", "Spatial", 82, "82 glomeruli"),
     ("GSE307817", "Spatial", 12, "12 slices"),
-    ("GSE131882", "Single-cell", 6, "3 vs 3 donors"),
+    ("GSE131882", "Single-nucleus", 6, "3 vs 3 donors"),
     ("GSE209781", "Single-cell", 6, "3 vs 3 donors"),
     ("GSE195460", "Single-nucleus", 3, "3 libraries"),
     ("Sun 2018 pQTL", "Genetics", 5, "5 proteins"),

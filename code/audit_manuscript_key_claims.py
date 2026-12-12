@@ -73,8 +73,8 @@ def main() -> None:
 
     bulk = pd.read_csv(UPGRADE / "bulk_random_effects_meta.csv").set_index("pair")
     bulk_expected = {
-        "VEGFA_KDR": (-2.013703, -3.147889, -0.879516),
-        "EDN1_EDNRA": (1.144338, 0.825967, 1.462708),
+        "VEGFA_KDR": (-1.978775, -3.001371, -0.956179),
+        "EDN1_EDNRA": (1.208309, 0.785504, 1.631115),
     }
     for pair, (effect, low, high) in bulk_expected.items():
         row = bulk.loc[pair]
@@ -86,6 +86,32 @@ def main() -> None:
                     row["ci_low"],
                     row["ci_high"],
                 ],
+                "expected": [effect, low, high],
+                "status": "PASS"
+                if all(
+                    close(a, e)
+                    for a, e in zip(
+                        [row["pooled_effect"], row["ci_low"], row["ci_high"]],
+                        [effect, low, high],
+                    )
+                )
+                else "FAIL",
+            }
+        )
+
+    bulk_sensitivity = pd.read_csv(
+        UPGRADE / "bulk_glomerular_sensitivity_meta.csv"
+    ).set_index("pair")
+    sensitivity_expected = {
+        "VEGFA_KDR": (-1.625559, -2.685042, -0.566077),
+        "EDN1_EDNRA": (1.187145, 0.698732, 1.675558),
+    }
+    for pair, (effect, low, high) in sensitivity_expected.items():
+        row = bulk_sensitivity.loc[pair]
+        checks.append(
+            {
+                "claim": f"{pair} analytic-variance two-cohort sensitivity",
+                "actual": [row["pooled_effect"], row["ci_low"], row["ci_high"]],
                 "expected": [effect, low, high],
                 "status": "PASS"
                 if all(

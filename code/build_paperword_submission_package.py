@@ -203,7 +203,7 @@ def build_supplement() -> Path:
             "%% Table Note MW, molecular weight; TPSA, topological polar surface area; HBD, hydrogen-bond donors; RotB, rotatable bonds. TPSA and rotatable-bond counts provide a provisional assay-tractability check.",
         ]
     )
-    path = OUTPUTS / "DKD_supplementary_tables_v5_5.md"
+    path = OUTPUTS / "DKD_supplementary_tables_v5_6.md"
     path.write_text(document + "\n", encoding="utf-8")
     return path
 
@@ -223,7 +223,7 @@ def build_cover_letter() -> Path:
             "The Authors",
         ]
     )
-    path = OUTPUTS / "DKD_cover_letter_v5_5.md"
+    path = OUTPUTS / "DKD_cover_letter_v5_6.md"
     path.write_text(document + "\n", encoding="utf-8")
     return path
 

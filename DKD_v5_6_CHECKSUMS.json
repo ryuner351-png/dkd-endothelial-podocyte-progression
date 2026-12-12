@@ -1,0 +1,57 @@
+[
+  {
+    "file": "DKD_manuscript_paper_word_format_v5_6.md",
+    "sha256": "2dbe5dc351903148ef7ef072d55feef61ca549c2dc76f95d0f91b3e091f36bdf",
+    "bytes": 81387
+  },
+  {
+    "file": "DKD_manuscript_paper_word_format_v5_6.docx",
+    "sha256": "e988ba8bd11c3d8137b9be51c26a25faedf849f6c7272bf4516c241d9c32ab99",
+    "bytes": 1978412
+  },
+  {
+    "file": "DKD_manuscript_paper_word_format_v5_6.pdf",
+    "sha256": "47d162b7007e7d4be76333f9d65307024dedcddc39318f13d70ae0ca2416f157",
+    "bytes": 1826819
+  },
+  {
+    "file": "DKD_supplementary_tables_v5_6.docx",
+    "sha256": "fc0c330d9becf5f99ac6b854a57db3c2e02c608322ac4e9a9eb20c990ffad125",
+    "bytes": 13763
+  },
+  {
+    "file": "DKD_supplementary_tables_v5_6.pdf",
+    "sha256": "5ecef25cf2a63223ef9a0925051b9af3f831871443c242faba377ec69450d802",
+    "bytes": 208126
+  },
+  {
+    "file": "DKD_cover_letter_v5_6.docx",
+    "sha256": "2dfeeb95310ef09d3fbfe59ea61b1d0fe6f113cc942fe9a5724d1b8b1f4bbc8b",
+    "bytes": 10687
+  },
+  {
+    "file": "DKD_cover_letter_v5_6.pdf",
+    "sha256": "deaba74cc9e5513c2cc3a7cc452d4b4874bf264ba7a5d05b639611d93ca17c6b",
+    "bytes": 78671
+  },
+  {
+    "file": "DKD_v5_6_references.filtered.bib",
+    "sha256": "98e8e429d9d7ce20ab8473662d2b8d3115883351463abb288c583cbd3a4192a5",
+    "bytes": 39319
+  },
+  {
+    "file": "DKD_v5_6_reference_verification.json",
+    "sha256": "e91d7e0fdc513eb707ca172ae8e880d99f49c3bf1712e85a7657d857e978f010",
+    "bytes": 36409
+  },
+  {
+    "file": "DKD_v5_6_release_bundle.zip",
+    "sha256": "4dd2f0bea95551e2816fac9bc74c5edcd9082ea1c2e74cbd71639de2e2dd5e00",
+    "bytes": 10508939
+  },
+  {
+    "file": "DKD_v5_6_editable_svgs.zip",
+    "sha256": "fee5e853fd5ca039d1b4883de257f47ae1e97be6f980d3a846102dffad958a0e",
+    "bytes": 674039
+  }
+]

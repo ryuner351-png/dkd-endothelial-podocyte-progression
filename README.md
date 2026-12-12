@@ -6,7 +6,7 @@ This repository contains the reproducible analysis materials for:
 
 Repository URL: https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression
 
-Archived manuscript release: https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression/releases/tag/v1.0.8
+Archived manuscript release: https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression/releases/tag/v1.0.9
 
 ## Study scope
 
@@ -46,10 +46,11 @@ The repository includes manuscript-ready SVG/PDF figures once. High-resolution T
 
 - VEGFA-KDR abundance decreases along the GSE142025 progression trajectory and reproduces in independent glomerular cohorts.
 - GSE30529 provides compartment-complementary tubulointerstitial support and is not pooled with glomerular cohorts.
-- B/plasma-cell signal increases across four cohorts (pooled Hedges g = 1.14, 95% CI 0.76 to 1.52, I2 = 0).
-- Myeloid signal increases more modestly (g = 0.58, 0.22 to 0.94), while T/NK changes are inconsistent.
-- The combined progression-associated score reaches external AUCs of 0.94, 0.79 and 0.86, but VEGFA-KDR remains its stable coefficient. It is not a time-to-event prognostic model.
-- MR results are exploratory: 1–3 instruments were available. The fixed-effect KDR–eGFR estimate was heterogeneous and not robust under DerSimonian–Laird random effects (P = 0.349, q = 0.585). SEMA6A–diabetic eGFR remained the direction-stable exploratory lead (q = 0.049).
+- B/plasma-cell signal increases across four cohorts (pooled Hedges g = 1.15, 95% CI 0.77 to 1.52, I2 = 0).
+- Myeloid signal increases more modestly (g = 0.56, 0.20 to 0.92), while T/NK changes are inconsistent.
+- The combined progression-associated score reaches external AUCs of 0.94, 0.78 and 0.86, but VEGFA-KDR remains its stable coefficient. It is not a time-to-event prognostic model.
+- MR results are exploratory: 1–3 instruments were available. The fixed-effect KDR–eGFR estimate was heterogeneous and not robust under DerSimonian–Laird random effects (P = 0.349, q = 0.585). SEMA6A–diabetic eGFR retained FDR significance only when the ABO trans instrument was included (q = 0.049; cis-only q = 0.168).
+- GSE131882 is treated as a frozen-cortex single-nucleus reference; marker-only labels are used consistently for deconvolution, direction and perturbation.
 - Communication-level perturbation did not resolve a disease difference (VEGFA–KDR exact P = 0.80).
 - KDR co-crystal redocking recovered the 2OH4 GIG pose at 0.86 Å RMSD; luteolin, quercetin and baicalein were prioritized for wet-lab testing.
 - No docking score is treated as binding affinity, receptor modulation or efficacy.

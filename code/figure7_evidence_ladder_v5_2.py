@@ -192,7 +192,7 @@ for x_position, group in enumerate(group_order):
 ax_comm.set_xticks([0, 1])
 ax_comm.set_xticklabels(["Control\n(n = 3)", "Disease\n(n = 3)"])
 ax_comm.set_ylabel("VEGFA–KDR communication score")
-ax_comm.set_ylim(bottom=0)
+ax_comm.set_ylim(0, 2.7)
 ax_comm.set_xlim(-0.45, 1.45)
 ax_comm.set_title(
     "Expression-restoration perturbation is exploratory",
@@ -202,7 +202,7 @@ ax_comm.set_title(
 )
 ax_comm.text(
     0.97,
-    0.96,
+    0.98,
     f"Exact permutation P = {vegfa_kdr_test['exact_permutation_p']:.3f}",
     transform=ax_comm.transAxes,
     ha="right",
