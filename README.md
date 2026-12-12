@@ -6,7 +6,7 @@ This repository contains the reproducible analysis materials for:
 
 Repository URL: https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression
 
-Archived manuscript release: https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression/releases/tag/v1.0.11
+Archived manuscript release: https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression/releases/tag/v1.0.12
 
 ## Study scope
 
@@ -53,6 +53,7 @@ The repository includes manuscript-ready SVG/PDF figures once. High-resolution T
 - GSE131882 is treated as a frozen-cortex single-nucleus reference; marker-only labels are used consistently for deconvolution, direction and perturbation.
 - Communication-level perturbation did not resolve a disease difference (VEGFA–KDR exact P = 0.80).
 - Leave-target-out endothelial coupling was also unresolved (Pearson r = 0.42, P = 0.395; Spearman rho = 0.43, P = 0.417).
+- The GSE307817 boundary analysis uses complete exact enumeration of all 495 slice-label assignments, not Monte Carlo resampling.
 - KDR co-crystal redocking recovered the 2OH4 GIG pose at 0.86 Å RMSD; luteolin, quercetin and baicalein were prioritized for wet-lab testing.
 - No docking score is treated as binding affinity, receptor modulation or efficacy.
 

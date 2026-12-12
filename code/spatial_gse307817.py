@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import gzip
+import itertools
 import json
 from pathlib import Path
 
@@ -220,12 +221,40 @@ for metric in metric_columns:
         bootstrap.append(float(draw_disease.mean() - draw_reference.mean()))
     ci_low, ci_high = np.quantile(bootstrap, [0.025, 0.975])
     combined = np.concatenate([reference, disease])
-    hits = 0
-    for _ in range(5000):
-        RNG.shuffle(combined)
-        permuted_difference = combined[: len(disease)].mean() - combined[len(disease) :].mean()
-        if abs(permuted_difference) >= abs(observed) - 1e-12:
-            hits += 1
+    n_exact_combinations = 0
+    n_upper_tail = 0
+    n_lower_tail = 0
+    for disease_indices in itertools.combinations(
+        range(len(combined)),
+        len(disease),
+    ):
+        disease_set = set(disease_indices)
+        permuted_disease = np.asarray(
+            [
+                value
+                for index, value in enumerate(combined)
+                if index in disease_set
+            ]
+        )
+        permuted_reference = np.asarray(
+            [
+                value
+                for index, value in enumerate(combined)
+                if index not in disease_set
+            ]
+        )
+        permuted_difference = (
+            permuted_disease.mean() - permuted_reference.mean()
+        )
+        n_exact_combinations += 1
+        if permuted_difference >= observed - 1e-12:
+            n_upper_tail += 1
+        if permuted_difference <= observed + 1e-12:
+            n_lower_tail += 1
+    exact_two_sided_p = min(
+        1.0,
+        2.0 * min(n_upper_tail, n_lower_tail) / n_exact_combinations,
+    )
     summary_rows.append(
         {
             "metric": metric,
@@ -236,7 +265,14 @@ for metric in metric_columns:
             "difference_dkd_minus_reference": observed,
             "bootstrap_ci_low": float(ci_low),
             "bootstrap_ci_high": float(ci_high),
-            "p_perm_slice": (hits + 1) / (5000 + 1),
+            "n_exact_combinations": n_exact_combinations,
+            "n_upper_tail_assignments": n_upper_tail,
+            "n_lower_tail_assignments": n_lower_tail,
+            "p_perm_slice": exact_two_sided_p,
+            "test_method": (
+                "exact two-sided complete slice-label enumeration "
+                "(2 x smaller tail / all assignments)"
+            ),
         }
     )
 
@@ -255,6 +291,11 @@ output_summary = {
     "sample_metrics_file": str(RESULTS / "GSE307817_sample_metrics.csv"),
     "spot_file": str(RESULTS / "GSE307817_glomerular_like_spots.csv"),
     "group_summary_file": str(RESULTS / "GSE307817_group_summary.csv"),
+    "slice_permutation_method": (
+        "Exact two-sided enumeration of every unique DKD/reference slice-label "
+        "assignment: C(12,4)=495 for complete metrics, with fewer assignments "
+        "when a metric is missing in a slice."
+    ),
     "inference_note": (
         "Glomerular-like spots are selected by the top 1.2% podocyte-marker score "
         "within each slice because pathologist spot annotations are not included "

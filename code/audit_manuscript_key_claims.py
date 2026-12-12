@@ -386,8 +386,11 @@ def main() -> None:
                 ffpe_row["difference_dkd_minus_reference"],
                 ffpe_row["bootstrap_ci_low"],
                 ffpe_row["bootstrap_ci_high"],
+                ffpe_row["n_exact_combinations"],
+                ffpe_row["p_perm_slice"],
+                ffpe_row["fdr_slice"],
             ],
-            "expected": [0.446770, 0.307499, 0.570899],
+            "expected": [0.446770, 0.307499, 0.570899, 495, 0.004040, 0.027273],
             "status": "PASS"
             if all(
                 close(a, e)
@@ -396,8 +399,11 @@ def main() -> None:
                         ffpe_row["difference_dkd_minus_reference"],
                         ffpe_row["bootstrap_ci_low"],
                         ffpe_row["bootstrap_ci_high"],
+                        ffpe_row["n_exact_combinations"],
+                        ffpe_row["p_perm_slice"],
+                        ffpe_row["fdr_slice"],
                     ],
-                    [0.446770, 0.307499, 0.570899],
+                    [0.446770, 0.307499, 0.570899, 495, 0.004040, 0.027273],
                 )
             )
             else "FAIL",

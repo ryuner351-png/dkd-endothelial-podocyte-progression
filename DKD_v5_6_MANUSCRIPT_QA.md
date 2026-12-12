@@ -25,9 +25,11 @@
 - Figure 8d has strongest compounds at the top.
 - SEMA6A is described as ABO-dependent for FDR significance, not direction.
 - MR units are natural-log eGFR for eGFR outcomes and natural-log odds ratios for CKD.
-- GSE307817 is described as a slice-level Monte Carlo analysis with minimum attainable P = 1/5,001.
+- GSE307817 uses complete exact enumeration: 495 label assignments for complete metrics and 330 when one slice is missing. The VEGFA-KDR direction preference is P = 0.00404 and FDR = 0.027.
 - The GSE142025 all-non-control sensitivity and single-cohort effect are reported.
 - Figure 7d uses the four-gene leave-target-out module without VEGFA or KDR.
+- Figure 7d plots the pair-specific module scores, not the generic five-gene module scores.
+- FGFR3 is described as null after correction, with two CKD instruments and one instrument for each eGFR outcome.
 
 ## Manual checks
 

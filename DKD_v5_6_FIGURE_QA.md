@@ -3,11 +3,11 @@
 ## Updated figures
 
 - Figure 1: separates scRNA-seq from snRNA-seq and marks CKDGen outcome GWAS as partial MR support.
-- Figure 3: regenerated from the marker-only NNLS/risk rerun; training performance is now explicitly labelled `LOO AUC`.
-- Figure 4: internal `Colours` label corrected to `Colors`; caption states that three representative axes are shown and all five are in Source Data.
+- Figure 3: regenerated from the marker-only NNLS/risk rerun; training performance is now explicitly labeled `LOO AUC`.
+- Figure 4: internal color-label wording corrected; caption states that three representative axes are shown and all five are in Source Data.
 - Figure 5: adds Fibroblast, largest-remainder 100% percentages, standardised tubule names, group-consistent circle/square colors and an outside-top legend.
 - Figure 6: eGFR panels use explicit `log(eGFR)` units.
-- Figure 7: text collisions are removed, target-pair colours are teal/violet, and the leave-target-out coupling module excludes VEGFA and KDR.
+- Figure 7: text collisions are removed, target-pair colors are teal/violet, and panel d plots the actual per-donor pair-specific four-gene leave-target-out module excluding VEGFA and KDR.
 - Figure 8: restores strongest-to-weakest ordering and a 2.0-4.0 Å threshold-aware contact map with an explicit `>4.0` handling path.
 
 ## File integrity

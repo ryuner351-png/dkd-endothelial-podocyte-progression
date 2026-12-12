@@ -1,7 +1,7 @@
 {
   "checker": "ars-acronym-check/1.0",
   "input": "outputs\\DKD_manuscript_paper_word_format_v5_6.md",
-  "input_sha256": "4c65aa134c473769c657fc15a1b7e63cc2ed56ed006306f1c18aeb8a671ae438",
+  "input_sha256": "07d422b7e57d49fc9e105bca895013ae4d3444b7079ceb5df4800ad5eda17d0c",
   "status": "partial",
   "allowlist": {
     "default": 29,
@@ -408,7 +408,7 @@
       "rule": "undefined",
       "acronym": "FGFR3",
       "expansion": null,
-      "occurrences": 9
+      "occurrences": 10
     },
     {
       "scope": "body",
@@ -440,7 +440,7 @@
       "rule": "defined_again",
       "acronym": "eGFR",
       "expansion": "estimated glomerular filtration rate",
-      "occurrences": 36
+      "occurrences": 39
     },
     {
       "scope": "body",
@@ -980,14 +980,6 @@
     },
     {
       "scope": "body",
-      "line": 363,
-      "rule": "defined_again",
-      "acronym": "GEO",
-      "expansion": "Gene Expression Omnibus",
-      "occurrences": 6
-    },
-    {
-      "scope": "body",
       "line": 383,
       "rule": "undefined",
       "acronym": "OpenAI",
@@ -1001,14 +993,6 @@
       "acronym": "VEGF",
       "expansion": null,
       "occurrences": 1
-    },
-    {
-      "scope": "body",
-      "line": 411,
-      "rule": "defined_again",
-      "acronym": "KEGG",
-      "expansion": "Kyoto Encyclopedia of Genes and Genomes",
-      "occurrences": 2
     },
     {
       "scope": "body",
@@ -1089,14 +1073,6 @@
       "acronym": "pKDR",
       "expansion": null,
       "occurrences": 1
-    },
-    {
-      "scope": "body",
-      "line": 449,
-      "rule": "defined_again",
-      "acronym": "SPR",
-      "expansion": "surface plasmon resonance",
-      "occurrences": 2
     }
   ]
 }

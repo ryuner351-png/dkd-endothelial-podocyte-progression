@@ -5,7 +5,7 @@
 - Prior archived release: `v1.0.10`.
 - New source: `DKD_manuscript_paper_word_format_v5_6.md`.
 - New deliverables: matching v5.6 DOCX, PDF, supplementary tables, cover letter, figures and reference-verification reports.
-- GitHub release target: `v1.0.11`; `v1.0.10` remains unchanged.
+- GitHub release target: `v1.0.12`; earlier releases remain unchanged.
 
 ## Core re-review corrections
 
@@ -35,9 +35,9 @@
 
 ### Technology labels
 
-- GSE209781 is now labelled Single-cell.
-- GSE195460 is now labelled Single-nucleus.
-- GSE131882 is labelled Single-nucleus consistently with its frozen-cortex snRNA-seq source, Table 1 and Figure 1.
+- GSE209781 is now labeled Single-cell.
+- GSE195460 is now labeled Single-nucleus.
+- GSE131882 is labeled Single-nucleus consistently with its frozen-cortex snRNA-seq source, Table 1 and Figure 1.
 
 ### Table and figure closure
 
@@ -69,12 +69,12 @@
 - MR outcome units were corrected to natural-log eGFR and the natural-log odds ratio for CKD. Figure 6 and Table 3 use the same units.
 - The VEGFA-KDR endothelial coupling module was changed to `PECAM1`, `EMCN`, `FLT1` and `EGFL7`, removing both ligand `VEGFA` and receptor `KDR`. Figure 7d now reports Pearson r = 0.42 (P = 0.395) and Spearman rho = 0.43 (P = 0.417).
 - The priority rule uses the same genetic gate in Methods and Table 5: at least two instruments, at least one cis instrument, concordant effects, stable leave-one-out direction, I2 < 0.5, BH q < 0.05 and no ABO-dependent trans instrument.
-- GSE307817 is explicitly analysed at the slice level with 5,000 random slice-label permutations. The 27-metric BH family is stated as five pairs x five metrics plus two programs.
+- GSE307817 is analysed at the slice level with complete exact label enumeration. The 27-metric BH family is stated as five pairs x five metrics plus two programs.
 - Added the GSE142025 advanced-versus-control single-cohort effect and an all-non-control three-cohort sensitivity. The latter gives VEGFA-KDR `-1.77` (95% CI `-2.52` to `-1.01`) and EDN1-EDNRA `+1.02` (`0.58` to `1.45`).
 - Added the L2 logistic model (`C = 0.5`, `liblinear`), GSE142025 log2 expression handling, single-cell QC thresholds, 15-nearest-neighbour graph, primary Leiden resolution 1.0 and the prespecified 25% leave-one-glomerulus stability boundary.
 - Added the three failed 3D-embedding molecule IDs (`MOL001351`, `MOL007014`, `MOL007012`) and documented the distinct stereochemical InChIKeys of campesterol and campest-5-en-3beta-ol.
 - Corrected baicalein to `B-ring-unhydroxylated flavone` and made the 2OH4-to-UniProt P35968 numbering offset explicitly `+2`.
-- Figure 7a text collisions were removed; Figure 7b uses teal/violet target-pair colours; Figure 7c is titled as an unresolved donor-level communication score; Figure 3c labels training performance as `LOO AUC`.
+- Figure 7a text collisions were removed; Figure 7b uses teal/violet target-pair colors; Figure 7c is titled as an unresolved donor-level communication score; Figure 3c labels training performance as `LOO AUC`.
 - Tables 4-6 were widened after Word generation. Table 5 and Table 6 were inspected at full-page resolution to prevent identifier and decimal splitting.
 ## References
 
@@ -92,3 +92,12 @@
 - Zenodo DOI, if the authors choose to create one.
 
 No author identity, ethics approval, wet-lab result or Zenodo identifier was fabricated.
+
+## Final exact-enumeration and figure-data corrections
+
+- GSE307817 now uses exact two-sided enumeration of every unique 4-of-12 slice-label assignment, rather than 5,000 Monte Carlo permutations. Complete metrics use all 495 assignments; metrics missing in one slice use 330 assignments.
+- The exact two-sided P value is twice the smaller tail divided by all assignments, capped at 1. This gives P = 0.00404 for the VEGFA-KDR direction preference and FDR = 0.027 across the 27-metric family. The endothelial-program result is also P = 0.00404 and FDR = 0.027.
+- Figure 7d now plots the actual pair-specific VEGFA-KDR module score after removing both ligand VEGFA and receptor KDR. The underlying module is `PECAM1`, `EMCN`, `FLT1` and `EGFL7`; plotted points, fitted line, Pearson r = 0.42 (P = 0.395) and Spearman rho = 0.43 (P = 0.417) now come from one data object.
+- FGFR3 is described as null after correction: two matched instruments for CKD and one each for eGFR and diabetic eGFR.
+- Subfigure anchors were corrected to Fig. 3b for deconvolution, Fig. 3a for model transport and Fig. 7c,d for communication.
+- Spelling is standardized to American English. GEO and KEGG are not re-expanded after first definition.

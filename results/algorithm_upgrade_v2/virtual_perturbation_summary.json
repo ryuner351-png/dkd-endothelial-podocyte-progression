@@ -283,7 +283,8 @@
     "bootstrap_iterations": 10000,
     "permutation_iterations": 10000,
     "communication_test": "Two-sided exact donor-label permutation test of the difference in mean communication score.",
-    "module_coupling_test": "Two-sided permutation test of Pearson and Spearman correlations. The parametric regression p value is retained only as a sensitivity result."
+    "module_coupling_test": "Two-sided permutation test of Pearson and Spearman correlations. Each pair uses the receptor-specific module after removing both ligand and receptor genes. The parametric regression p value is retained only as a sensitivity result."
   },
-  "interpretation_boundary": "Communication-level perturbation changes ligand or receptor expression and recomputes a mass-action score. It is not a gene-regulatory-network KO, a causal experiment, or a validated signalling measurement. Module coupling uses donor-level scores and is exploratory. With six donors, permutation p values are descriptive rather than confirmatory."
+  "interpretation_boundary": "Communication-level perturbation changes ligand or receptor expression and recomputes a mass-action score. It is not a gene-regulatory-network KO, a causal experiment, or a validated signalling measurement. Module coupling uses donor-level scores and is exploratory. With six donors, permutation p values are descriptive rather than confirmatory.",
+  "pair_specific_module_scores_file": "C:\\Users\\yunar\\Desktop\\1206\\work\\dkd_study_run\\results\\algorithm_upgrade_v2\\virtual_perturbation_pair_specific_module_scores.csv"
 }

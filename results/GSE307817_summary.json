@@ -1,0 +1,11 @@
+{
+  "samples": 12,
+  "reference_slices": 8,
+  "dkd_slices": 4,
+  "glomerular_like_spots": 278,
+  "sample_metrics_file": "C:\\Users\\yunar\\Desktop\\1206\\work\\dkd_study_run\\results\\GSE307817_sample_metrics.csv",
+  "spot_file": "C:\\Users\\yunar\\Desktop\\1206\\work\\dkd_study_run\\results\\GSE307817_glomerular_like_spots.csv",
+  "group_summary_file": "C:\\Users\\yunar\\Desktop\\1206\\work\\dkd_study_run\\results\\GSE307817_group_summary.csv",
+  "inference_note": "Glomerular-like spots are selected by the top 1.2% podocyte-marker score within each slice because pathologist spot annotations are not included in the raw GEO archive. All DKD FFPE samples are biopsies whereas the reference FFPE samples are nephrectomies, so disease-group contrasts are confounded with tissue procurement and are exploratory only. Spots and slices are not treated as independent patients.",
+  "slice_permutation_method": "Exact two-sided enumeration of every unique DKD/reference slice-label assignment: 2 x smaller-tail / all assignments. Complete metrics use C(12,4)=495 assignments; metrics missing in one slice use C(11,4)=330."
+}

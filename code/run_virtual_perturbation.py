@@ -345,6 +345,7 @@ def main() -> None:
     score_rows = []
     rescue_rows = []
     module_effect_rows = []
+    pair_module_rows = []
     communication_test_rows = []
     for pair in PAIRS:
         sample_rows = []
@@ -450,6 +451,23 @@ def main() -> None:
                 "module_score": module_values.mean(axis=1).to_numpy(),
             }
         )
+        for row in module_cell_frame.itertuples(index=False):
+            pair_module_rows.append(
+                {
+                    "pair": pair["pair"],
+                    "receiver_module": pair["receiver_module"],
+                    "sample": row.sample,
+                    "group": row.group,
+                    "cell_type": pair["receiver"],
+                    "module_genes": ";".join(module_genes),
+                    "module_score": float(
+                        receiver_module.loc[
+                            receiver_module["sample"] == row.sample,
+                            "module_score",
+                        ].iloc[0]
+                    ),
+                }
+            )
         module_definition_rows.append(
             {
                 "pair": pair["pair"],
@@ -514,6 +532,11 @@ def main() -> None:
         index=False,
         encoding="utf-8-sig",
     )
+    pd.DataFrame(pair_module_rows).to_csv(
+        OUT / "virtual_perturbation_pair_specific_module_scores.csv",
+        index=False,
+        encoding="utf-8-sig",
+    )
 
     summary = {
         "samples": SAMPLES,
@@ -523,6 +546,9 @@ def main() -> None:
         "communication_group_tests": communication_tests.to_dict(orient="records"),
         "module_coupling": module_effects.to_dict(orient="records"),
         "module_definitions": module_definition_rows,
+        "pair_specific_module_scores_file": str(
+            OUT / "virtual_perturbation_pair_specific_module_scores.csv"
+        ),
         "inference": {
             "bootstrap_iterations": BOOTSTRAP_ITERATIONS,
             "permutation_iterations": PERMUTATION_ITERATIONS,
@@ -532,8 +558,9 @@ def main() -> None:
             ),
             "module_coupling_test": (
                 "Two-sided permutation test of Pearson and Spearman correlations. "
-                "The parametric regression p value is retained only as a sensitivity "
-                "result."
+                "Each pair uses the receptor-specific module after removing both "
+                "ligand and receptor genes. The parametric regression p value is "
+                "retained only as a sensitivity result."
             ),
         },
         "interpretation_boundary": (

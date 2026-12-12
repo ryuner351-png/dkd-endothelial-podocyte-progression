@@ -41,7 +41,9 @@ communication = pd.read_csv(
     V2 / "virtual_perturbation_communication_scores.csv"
 )
 coupling = pd.read_csv(V2 / "virtual_perturbation_module_coupling.csv")
-modules = pd.read_csv(V2 / "virtual_perturbation_module_scores.csv")
+pair_modules = pd.read_csv(
+    V2 / "virtual_perturbation_pair_specific_module_scores.csv"
+)
 communication_tests = pd.read_csv(
     V2 / "virtual_perturbation_communication_group_tests.csv"
 )
@@ -212,9 +214,10 @@ ax_comm.text(
 add_panel_label(ax_comm, "c")
 
 # d. Module coupling at donor level.
-endothelial_module = modules[
-    (modules["module"] == "Endothelial_identity")
-    & (modules["cell_type"] == "Endothelial")
+endothelial_module = pair_modules[
+    (pair_modules["pair"] == "VEGFA>KDR")
+    & (pair_modules["receiver_module"] == "Endothelial_identity")
+    & (pair_modules["cell_type"] == "Endothelial")
 ][["sample", "module_score"]]
 merged = vegfa_kdr.merge(endothelial_module, on="sample", how="inner")
 vegfa_kdr_coupling = coupling[coupling["pair"] == "VEGFA>KDR"].iloc[0]

@@ -45,7 +45,7 @@ The difference remains `+0.0024` because it is calculated from the unrounded val
 
 ## 6. Figure 8c and Table 4
 
-We re-read the raw residue-distance table. All 60 cells in the ten-residue Figure 8c matrix are below `4.0 Å`; no `>4.0` cell is hidden in the current plot. The plotting code now masks finite values above `4.0` and labels them `>4.0`, and missing residue matches are labelled `–`.
+We re-read the raw residue-distance table. All 60 cells in the ten-residue Figure 8c matrix are below `4.0 Å`; no `>4.0` cell is hidden in the current plot. The plotting code now masks finite values above `4.0` and labels them `>4.0`, and missing residue matches are labeled `–`.
 
 All six recurrent contacts listed in Table 4 were verified below `4.0 Å` for every candidate. The complete residue-distance matrix remains in Source Data. The figure caption now states that the displayed scale covers all 60 current cells.
 
@@ -79,7 +79,7 @@ Methods and Table 5 now share one genetic gate: at least two instruments, at lea
 
 ### 4. GSE307817 analysis unit and test
 
-The analysis unit is the slice. The nominal P value comes from 5,000 random slice-label permutations, whose minimum attainable value is 1/5,001 = 0.0002. BH correction uses 27 prespecified metrics: five pairs x five metrics plus two programs.
+The analysis unit is the slice. Complete exact enumeration evaluates all 495 unique 4-of-12 label assignments; metrics missing in one slice evaluate all 330 assignments. Two-sided P values use twice the smaller tail divided by all assignments. BH correction uses 27 prespecified metrics: five pairs x five metrics plus two programs.
 
 ### 5. GSE142025 grouping
 
@@ -95,4 +95,16 @@ Baicalein is described as a `B-ring-unhydroxylated flavone`. The strict PDB 2OH4
 
 ### 8. Figure and table corrections
 
-Figure 7a no longer contains overlapping text. Figure 7b uses target-specific teal/violet colours, and Figure 7c is titled as a baseline donor-level communication result rather than a restoration result. Figure 3c uses `LOO AUC`. Tables 4-6 were widened in Word and inspected in the rendered PDF.
+Figure 7a no longer contains overlapping text. Figure 7b uses target-specific teal/violet colors, and Figure 7c is titled as a baseline donor-level communication result rather than a restoration result. Figure 3c uses `LOO AUC`. Tables 4-6 were widened in Word and inspected in the rendered PDF.
+
+### 9. Complete enumeration for GSE307817
+
+The slice-level test is no longer Monte Carlo. We enumerated every unique assignment of four DKD labels among 12 slices (495 assignments), or among 11 evaluable slices (330 assignments) when a metric was missing. The two-sided exact P value is twice the smaller tail divided by all assignments. VEGFA-KDR direction preference is P = 0.00404 and FDR = 0.027.
+
+### 10. Figure 7d data consistency
+
+Figure 7d now plots the VEGFA-KDR-specific four-gene module `PECAM1`, `EMCN`, `FLT1` and `EGFL7`, with VEGFA and KDR removed. The displayed donor points and fitted line use the same values as the reported Pearson r = 0.42 (P = 0.395) and Spearman rho = 0.43 (P = 0.417).
+
+### 11. FGFR3, figure anchors and language
+
+FGFR3 is now described as null after correction rather than as a positive genetic signal. Deconvolution, model-transport and communication sentences point to Fig. 3b, Fig. 3a and Fig. 7c,d, respectively. American spelling is used consistently, and GEO and KEGG are not expanded again after first definition. The manuscript now links directly to the public GitHub repository and the final release.

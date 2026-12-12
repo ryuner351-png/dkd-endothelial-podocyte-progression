@@ -88,6 +88,12 @@
 - `pearson_r`, `pearson_permutation_p`: donor-level communication-to-module correlation.
 - `spearman_rho`, `spearman_permutation_p`: rank correlation sensitivity.
 
+`results/virtual_perturbation_pair_specific_module_scores.csv`
+
+- `pair`, `receiver_module`: the ligand-receptor pair and its leave-target-out receiver module.
+- `module_genes`: module genes after removing both ligand and receptor.
+- `module_score`: the donor-level standardized mean used in the corresponding coupling plot.
+
 `results/virtual_perturbation_rescue_summary.csv`
 
 - `communication_restoration_proxy`: score after resetting disease inputs to control means.
