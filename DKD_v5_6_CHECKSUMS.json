@@ -1,7 +1,7 @@
 {
-  "release": "v1.0.12",
+  "release": "v1.0.13",
   "algorithm": "SHA-256",
-  "generated_at_utc": "2026-12-12T03:34:54Z",
+  "generated_at_utc": "2026-12-12T03:47:46Z",
   "files": [
     {
       "path": "code/__pycache__/audit_d9_mr_robustness.cpython-312.pyc",
@@ -10,8 +10,8 @@
     },
     {
       "path": "code/__pycache__/audit_manuscript_key_claims.cpython-312.pyc",
-      "bytes": 22237,
-      "sha256": "09562d090868573ca3154d7ab9fbd2dd805abd509befe464ab9fb1ac8a6d7412"
+      "bytes": 22490,
+      "sha256": "5603fc0b29826e4bb1d3d9f880813d51e4d430aca2e428ff733df8339ac77e4a"
     },
     {
       "path": "code/__pycache__/audit_panel_alignment.cpython-312.pyc",
@@ -85,8 +85,8 @@
     },
     {
       "path": "code/__pycache__/figure7_evidence_ladder_v5_2.cpython-312.pyc",
-      "bytes": 12854,
-      "sha256": "dacdfd6c497fad78eb4daf20b04d0365da44696fac62834167342d65916b4928"
+      "bytes": 12970,
+      "sha256": "ba7d82cea3f120ede0c40dcf371789b1be9acaf855b6cb3744e8c2efdcd398a9"
     },
     {
       "path": "code/__pycache__/figure8_docking_prioritization_v5.cpython-312.pyc",
@@ -135,8 +135,8 @@
     },
     {
       "path": "code/__pycache__/run_virtual_perturbation.cpython-312.pyc",
-      "bytes": 24746,
-      "sha256": "d529a082fba5c5e6fb3bf989a1be537f26e07c2296f300cfcf35d1ab1577ceb7"
+      "bytes": 25714,
+      "sha256": "e1b4e307a30da8e72361c5753824df953120430362d31ecd45e19db52f8bf9bf"
     },
     {
       "path": "code/__pycache__/spatial_direction_ci.cpython-312.pyc",
@@ -145,8 +145,8 @@
     },
     {
       "path": "code/__pycache__/spatial_gse307817.cpython-312.pyc",
-      "bytes": 14860,
-      "sha256": "721d7a6bca3c28261d41214b12dcde3f481f478bd1199481e35540a6bbf98ff0"
+      "bytes": 15947,
+      "sha256": "f1de674a6d736bf75a2652954e6d5079379ccfc31b5e356fa84c514d23a31ebd"
     },
     {
       "path": "code/__pycache__/upgrade_bulk_statistics.cpython-312.pyc",
@@ -765,18 +765,18 @@
     },
     {
       "path": "manuscript/DKD_manuscript_paper_word_format_v5_6.docx",
-      "bytes": 1985647,
-      "sha256": "97c6e8c32586e081ee634677a689a5cdbf1f7ac30686d4e290d7587e22995758"
+      "bytes": 1986604,
+      "sha256": "46badd3a1fc0cab50669ba553d48317b8b1737ca53c4b57fd54925e360491cff"
     },
     {
       "path": "manuscript/DKD_manuscript_paper_word_format_v5_6.md",
-      "bytes": 89397,
-      "sha256": "07d422b7e57d49fc9e105bca895013ae4d3444b7079ceb5df4800ad5eda17d0c"
+      "bytes": 90881,
+      "sha256": "0a3297c313fe8e8c9c53830d780d9f0b20cfe1cf1eafe5e9e8692d33c5ed1f9b"
     },
     {
       "path": "manuscript/DKD_manuscript_paper_word_format_v5_6.pdf",
-      "bytes": 1850654,
-      "sha256": "2e5c879e21d42f30e9fce6c20f26c082f5dd663373dd0ba65c8833dc2b1bf2be"
+      "bytes": 1856384,
+      "sha256": "8cef1ffa95991165b7dd22b636d4a0d75bfd020227149f74128b35e35b40f76f"
     },
     {
       "path": "manuscript/DKD_supplementary_tables_v5_6.docx",
@@ -825,8 +825,8 @@
     },
     {
       "path": "qa/DKD_manuscript_v5_6.acronym-check.json",
-      "bytes": 20613,
-      "sha256": "316c0a7b3cbb80865293f5092e2eaec6a9b2f884f67a1d17f955c0bdf52845ab"
+      "bytes": 19761,
+      "sha256": "482260a88c3d2806aa223628c95447a91495c3c0e6041265db15d5f6742126a6"
     },
     {
       "path": "qa/DKD_v1_0_10_RELEASE_NOTES.md",
@@ -844,6 +844,11 @@
       "sha256": "f077510ff035da138639d86554c9fad840f74667eb437d8298778ba512eb88d5"
     },
     {
+      "path": "qa/DKD_v1_0_13_RELEASE_NOTES.md",
+      "bytes": 892,
+      "sha256": "a214b39b04b5b58a98321d5289ed5c93c4d2420d277a2cc91486ff482785bad2"
+    },
+    {
       "path": "qa/DKD_v1_0_9_RELEASE_NOTES.md",
       "bytes": 1227,
       "sha256": "9dca069557549b26aa3c7f86f07cf2c028d4243ec7bdc2eba111bd08a2f8511a"
@@ -851,27 +856,27 @@
     {
       "path": "qa/DKD_v5_6_DELIVERABLES.md",
       "bytes": 2482,
-      "sha256": "3afde8762224693d37d7e63b48fd5e9181deb47943e9668311d9ac8c37dffc08"
+      "sha256": "c5883ec3480c82d91e12c9fd8e42d7961c796d8ec2f1582e8397cceac1afc225"
     },
     {
       "path": "qa/DKD_v5_6_FIGURE_QA.md",
-      "bytes": 1494,
-      "sha256": "648c82ca602a211c9ea471fdd10224c7aa8a6100888eefcad859210a50796c65"
+      "bytes": 1567,
+      "sha256": "36dadf91f9c9a3320c1d9fefd3205a245111a7aa47ada6610ebd3c19e0e46d81"
     },
     {
       "path": "qa/DKD_v5_6_MANUSCRIPT_QA.md",
-      "bytes": 2456,
-      "sha256": "ea28b6559a3bc3e59ba246925f6eaa703136e4de53d9e7d3a58dd2c7c9cafa06"
+      "bytes": 2672,
+      "sha256": "18b070c15f8818bd47a853d2eb740bd54a5302e2a74869a0726c46a256fd1b73"
     },
     {
       "path": "qa/DKD_v5_6_pdf_contact_sheet.png",
-      "bytes": 1721451,
-      "sha256": "4d8d345e1f9e4a180eb92ca00155dbaf52b543521428562bf11c553e2131b7e4"
+      "bytes": 1741534,
+      "sha256": "38b67a03e7fec91c0509020fae1d47570f78eb88b3296e7d248da78a7ba78f93"
     },
     {
       "path": "qa/DKD_v5_6_POINT_BY_POINT_RESPONSE.md",
-      "bytes": 7721,
-      "sha256": "8e799103545f3bf81ef41201c020305437315d1f32de2a70aa53f5cd31585f8b"
+      "bytes": 8326,
+      "sha256": "9019a6a70bb70196c3237d2550f2aab9abc3d5c1d0a31e15cdbea42c1328f16e"
     },
     {
       "path": "qa/DKD_v5_6_reference_verification.csv",
@@ -890,13 +895,13 @@
     },
     {
       "path": "qa/DKD_v5_6_REVISION_NOTES.md",
-      "bytes": 7951,
-      "sha256": "d2b6af4eb85fa2e8b676871e99ce42a463379eb1d93b9e3a0b96fe18e2395e2a"
+      "bytes": 8329,
+      "sha256": "d8408f0ec4c8cb63a1d5d305bad3dbcebd2907608a972234d5879825f447013b"
     },
     {
       "path": "README.md",
       "bytes": 6710,
-      "sha256": "c93c4314724777bd197782e8b085e7677e7f1bd1b5ceb19d2a99870997799dc4"
+      "sha256": "c69ec00e6b2f0940fa6f0da149457dd430cbcf7e31478deaecc6e44c2fa166f5"
     },
     {
       "path": "references/DKD_v5_6_reference_verification.csv",
@@ -931,7 +936,7 @@
     {
       "path": "REPRODUCIBILITY.md",
       "bytes": 2006,
-      "sha256": "1a19bea47e5e9abf95c30fb9b82c7a788a87d59257c14a6c52107de9abe14815"
+      "sha256": "fd34409126850b8017b161c9aab19133cb583f93968a0236acd9c588a57d21e6"
     },
     {
       "path": "requirements.txt",
@@ -1826,7 +1831,7 @@
     {
       "path": "VERSION",
       "bytes": 7,
-      "sha256": "61cd2e70b17ad33553792f15d1b5e3fcb7b8a60b4ceb3da3fbdb7453b00efdfa"
+      "sha256": "5824fda1c95e4d81285e2033e99b2f2e239814fac7bef865cb49a451f568efe7"
     }
   ]
 }

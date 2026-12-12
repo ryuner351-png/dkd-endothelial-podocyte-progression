@@ -24,8 +24,8 @@
 - [SHA-256 checksum manifest](/C:/Users/yunar/Documents/Codex/2026-12-07/c-users-yunar-desktop-1204/outputs/DKD_v5_6_CHECKSUMS.json)
 - [Release bundle ZIP](/C:/Users/yunar/Documents/Codex/2026-12-07/c-users-yunar-desktop-1204/outputs/DKD_v5_6_release_bundle.zip)
 - [Editable SVG/PDF figure ZIP](/C:/Users/yunar/Documents/Codex/2026-12-07/c-users-yunar-desktop-1204/outputs/DKD_v5_6_editable_svgs.zip)
-- [v1.0.12 release notes](/C:/Users/yunar/Documents/Codex/2026-12-07/c-users-yunar-desktop-1204/outputs/DKD_v1_0_12_RELEASE_NOTES.md)
+- [v1.0.13 release notes](/C:/Users/yunar/Documents/Codex/2026-12-07/c-users-yunar-desktop-1204/outputs/DKD_v1_0_13_RELEASE_NOTES.md)
 
 ## Release target
 
-https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression/releases/tag/v1.0.12
+https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression/releases/tag/v1.0.13

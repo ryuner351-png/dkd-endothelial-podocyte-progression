@@ -29,7 +29,9 @@
 - The GSE142025 all-non-control sensitivity and single-cohort effect are reported.
 - Figure 7d uses the four-gene leave-target-out module without VEGFA or KDR.
 - Figure 7d plots the pair-specific module scores, not the generic five-gene module scores.
-- FGFR3 is described as null after correction, with two CKD instruments and one instrument for each eGFR outcome.
+- FGFR3 is now described as statistically unsupported and inconclusive because of sparse instruments, not as proof of no effect.
+- Figure 7a and Figure 7b are cited in body text before Figure 7c,d.
+- HGNC and LOO are defined at first body use; software versions, docking seeds and the GSE307817 percentile threshold are explicit.
 
 ## Manual checks
 

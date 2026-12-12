@@ -108,3 +108,7 @@ Figure 7d now plots the VEGFA-KDR-specific four-gene module `PECAM1`, `EMCN`, `F
 ### 11. FGFR3, figure anchors and language
 
 FGFR3 is now described as null after correction rather than as a positive genetic signal. Deconvolution, model-transport and communication sentences point to Fig. 3b, Fig. 3a and Fig. 7c,d, respectively. American spelling is used consistently, and GEO and KEGG are not expanded again after first definition. The manuscript now links directly to the public GitHub repository and the final release.
+
+### 12. Final citation and Methods pass
+
+Figure 7a is now cited in the MR results where the evidence ladder is introduced, and Figure 7b is cited at the instrument-level audit. These precede the later Fig. 7c,d communication citation. FGFR3 is now stated as statistically unsupported but inconclusive because the matched instrument set is sparse; this is explicitly not evidence of no effect. HGNC and LOO are expanded at first body use, and Methods now reports exact software versions, integration and clustering package versions, docking seeds and the GSE307817 per-slice 98.8th-percentile definition.

@@ -5,7 +5,7 @@
 - Prior archived release: `v1.0.10`.
 - New source: `DKD_manuscript_paper_word_format_v5_6.md`.
 - New deliverables: matching v5.6 DOCX, PDF, supplementary tables, cover letter, figures and reference-verification reports.
-- GitHub release target: `v1.0.12`; earlier releases remain unchanged.
+- GitHub release target: `v1.0.13`; earlier releases remain unchanged.
 
 ## Core re-review corrections
 
@@ -101,3 +101,10 @@ No author identity, ethics approval, wet-lab result or Zenodo identifier was fab
 - FGFR3 is described as null after correction: two matched instruments for CKD and one each for eGFR and diabetic eGFR.
 - Subfigure anchors were corrected to Fig. 3b for deconvolution, Fig. 3a for model transport and Fig. 7c,d for communication.
 - Spelling is standardized to American English. GEO and KEGG are not re-expanded after first definition.
+
+## Citation-anchor and Methods closure
+
+- Restored body-text anchors for Fig. 7a and Fig. 7b before Fig. 7c,d.
+- Rewrote FGFR3 as statistically unsupported but inconclusive because of sparse instruments, not as evidence of no effect.
+- Expanded HGNC and LOO at first body use.
+- Added exact Python/package versions, docking seeds and the GSE307817 98.8th-percentile threshold.

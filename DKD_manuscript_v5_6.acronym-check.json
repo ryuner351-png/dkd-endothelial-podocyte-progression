@@ -1,7 +1,7 @@
 {
   "checker": "ars-acronym-check/1.0",
   "input": "outputs\\DKD_manuscript_paper_word_format_v5_6.md",
-  "input_sha256": "07d422b7e57d49fc9e105bca895013ae4d3444b7079ceb5df4800ad5eda17d0c",
+  "input_sha256": "0a3297c313fe8e8c9c53830d780d9f0b20cfe1cf1eafe5e9e8692d33c5ed1f9b",
   "status": "partial",
   "allowlist": {
     "default": 29,
@@ -225,7 +225,19 @@
     {
       "scope": "body",
       "line": 84,
+      "acronym": "DFG",
+      "reason": "unconfirmed_definition"
+    },
+    {
+      "scope": "body",
+      "line": 84,
       "acronym": "RMSD",
+      "reason": "unconfirmed_definition"
+    },
+    {
+      "scope": "body",
+      "line": 161,
+      "acronym": "LOO",
       "reason": "unconfirmed_definition"
     },
     {
@@ -260,12 +272,6 @@
     },
     {
       "scope": "body",
-      "line": 411,
-      "acronym": "VEGFR",
-      "reason": "unconfirmed_definition"
-    },
-    {
-      "scope": "body",
       "line": 443,
       "acronym": "sgRNA",
       "reason": "unconfirmed_definition"
@@ -296,7 +302,7 @@
       "rule": "undefined",
       "acronym": "KDR",
       "expansion": null,
-      "occurrences": 97
+      "occurrences": 98
     },
     {
       "scope": "body",
@@ -440,15 +446,7 @@
       "rule": "defined_again",
       "acronym": "eGFR",
       "expansion": "estimated glomerular filtration rate",
-      "occurrences": 39
-    },
-    {
-      "scope": "body",
-      "line": 48,
-      "rule": "undefined",
-      "acronym": "HGNC",
-      "expansion": null,
-      "occurrences": 2
+      "occurrences": 41
     },
     {
       "scope": "body",
@@ -742,17 +740,9 @@
       "scope": "body",
       "line": 84,
       "rule": "undefined",
-      "acronym": "DFG",
-      "expansion": null,
-      "occurrences": 3
-    },
-    {
-      "scope": "body",
-      "line": 84,
-      "rule": "undefined",
       "acronym": "GIG",
       "expansion": null,
-      "occurrences": 8
+      "occurrences": 9
     },
     {
       "scope": "body",
@@ -841,14 +831,6 @@
       "acronym": "scRNA",
       "expansion": null,
       "occurrences": 1
-    },
-    {
-      "scope": "body",
-      "line": 169,
-      "rule": "undefined",
-      "acronym": "LOO",
-      "expansion": null,
-      "occurrences": 2
     },
     {
       "scope": "body",
@@ -964,33 +946,9 @@
     },
     {
       "scope": "body",
-      "line": 353,
-      "rule": "undefined",
-      "acronym": "CRISPR",
-      "expansion": null,
-      "occurrences": 2
-    },
-    {
-      "scope": "body",
-      "line": 363,
-      "rule": "undefined",
-      "acronym": "TCM",
-      "expansion": null,
-      "occurrences": 1
-    },
-    {
-      "scope": "body",
       "line": 383,
       "rule": "undefined",
       "acronym": "OpenAI",
-      "expansion": null,
-      "occurrences": 1
-    },
-    {
-      "scope": "body",
-      "line": 411,
-      "rule": "undefined",
-      "acronym": "VEGF",
       "expansion": null,
       "occurrences": 1
     },
