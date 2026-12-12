@@ -11,6 +11,7 @@
 - Displayed DOI strings in the main PDF: 50.
 - Exact `NaN` tokens: 0.
 - Unicode replacement characters: 0.
+- Stale `v1.0.13` strings in the main manuscript: 0.
 
 ## Re-review-specific checks
 
@@ -30,8 +31,10 @@
 - Figure 7d uses the four-gene leave-target-out module without VEGFA or KDR.
 - Figure 7d plots the pair-specific module scores, not the generic five-gene module scores.
 - FGFR3 is now described as statistically unsupported and inconclusive because of sparse instruments, not as proof of no effect.
-- Figure 7a and Figure 7b are cited in body text before Figure 7c,d.
+- The first Figure 7 citation is the unified `Fig. 7a–d` after Fig. 6d; no premature standalone `Fig. 7a` or `Fig. 7b` citation remains.
 - HGNC and LOO are defined at first body use; software versions, docking seeds and the GSE307817 percentile threshold are explicit.
+- Data availability and Code availability display the complete `v1.0.14` URLs. The PDF contains working hyperlink annotations for the repository once and the release twice.
+- The first-citation order in the rendered PDF is Fig. 5, Fig. 6a-c, Fig. 6d and then Fig. 7a-d.
 
 ## Manual checks
 

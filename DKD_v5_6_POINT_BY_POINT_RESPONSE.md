@@ -107,8 +107,12 @@ Figure 7d now plots the VEGFA-KDR-specific four-gene module `PECAM1`, `EMCN`, `F
 
 ### 11. FGFR3, figure anchors and language
 
-FGFR3 is now described as null after correction rather than as a positive genetic signal. Deconvolution, model-transport and communication sentences point to Fig. 3b, Fig. 3a and Fig. 7c,d, respectively. American spelling is used consistently, and GEO and KEGG are not expanded again after first definition. The manuscript now links directly to the public GitHub repository and the final release.
+FGFR3 is now described as statistically unsupported but inconclusive because only one to two instruments were matched; this is not evidence of no effect. Deconvolution and model-transport sentences point to Fig. 3b and Fig. 3a, respectively. American spelling is used consistently, and GEO and KEGG are not expanded again after first definition.
 
 ### 12. Final citation and Methods pass
 
-Figure 7a is now cited in the MR results where the evidence ladder is introduced, and Figure 7b is cited at the instrument-level audit. These precede the later Fig. 7c,d communication citation. FGFR3 is now stated as statistically unsupported but inconclusive because the matched instrument set is sparse; this is explicitly not evidence of no effect. HGNC and LOO are expanded at first body use, and Methods now reports exact software versions, integration and clustering package versions, docking seeds and the GSE307817 per-slice 98.8th-percentile definition.
+The premature standalone citations of Fig. 7a and Fig. 7b were removed. Figure 7 is now first cited as `Fig. 7a–d` in the communication-perturbation section after Fig. 6d, so the first-citation order is Fig. 5, Fig. 6a-c, Fig. 6d and then Fig. 7a-d. FGFR3 is stated as statistically unsupported but inconclusive because the matched instrument set is sparse; this is explicitly not evidence of no effect. HGNC and LOO are expanded at first body use, and Methods now reports exact software versions, integration and clustering package versions, docking seeds and the GSE307817 per-slice 98.8th-percentile definition.
+
+### 13. Technical-review links and figure ordering
+
+Data availability and Code availability now show the complete `v1.0.14` release URL rather than a hidden Markdown target. The same addresses are embedded as clickable PDF hyperlinks. The standalone Fig. 7a and Fig. 7b citations before Fig. 6d were removed, and Figure 7 is first cited as `Fig. 7a–d` in the next results section. This closes the two remaining technical-review items without changing any scientific estimate.

@@ -2,10 +2,10 @@
 
 ## Version boundary
 
-- Prior archived release: `v1.0.10`.
+- Prior archived release: `v1.0.13`.
 - New source: `DKD_manuscript_paper_word_format_v5_6.md`.
 - New deliverables: matching v5.6 DOCX, PDF, supplementary tables, cover letter, figures and reference-verification reports.
-- GitHub release target: `v1.0.13`; earlier releases remain unchanged.
+- GitHub release target: `v1.0.14`; earlier releases remain unchanged.
 
 ## Core re-review corrections
 
@@ -98,13 +98,19 @@ No author identity, ethics approval, wet-lab result or Zenodo identifier was fab
 - GSE307817 now uses exact two-sided enumeration of every unique 4-of-12 slice-label assignment, rather than 5,000 Monte Carlo permutations. Complete metrics use all 495 assignments; metrics missing in one slice use 330 assignments.
 - The exact two-sided P value is twice the smaller tail divided by all assignments, capped at 1. This gives P = 0.00404 for the VEGFA-KDR direction preference and FDR = 0.027 across the 27-metric family. The endothelial-program result is also P = 0.00404 and FDR = 0.027.
 - Figure 7d now plots the actual pair-specific VEGFA-KDR module score after removing both ligand VEGFA and receptor KDR. The underlying module is `PECAM1`, `EMCN`, `FLT1` and `EGFL7`; plotted points, fitted line, Pearson r = 0.42 (P = 0.395) and Spearman rho = 0.43 (P = 0.417) now come from one data object.
-- FGFR3 is described as null after correction: two matched instruments for CKD and one each for eGFR and diabetic eGFR.
+- FGFR3 is described as statistically unsupported but inconclusive because only one to two instruments were matched; this is not evidence of no effect.
 - Subfigure anchors were corrected to Fig. 3b for deconvolution, Fig. 3a for model transport and Fig. 7c,d for communication.
 - Spelling is standardized to American English. GEO and KEGG are not re-expanded after first definition.
 
 ## Citation-anchor and Methods closure
 
-- Restored body-text anchors for Fig. 7a and Fig. 7b before Fig. 7c,d.
+- Removed premature standalone citations of Fig. 7a and Fig. 7b. The first Figure 7 citation is now the unified `Fig. 7a–d` in the communication-perturbation section after Fig. 6d.
 - Rewrote FGFR3 as statistically unsupported but inconclusive because of sparse instruments, not as evidence of no effect.
 - Expanded HGNC and LOO at first body use.
 - Added exact Python/package versions, docking seeds and the GSE307817 98.8th-percentile threshold.
+
+## Technical-review closure for v1.0.14
+
+- Data availability and Code availability now display the complete `v1.0.14` release URLs, and the same URLs are embedded as clickable PDF hyperlinks.
+- The first Figure 7 body citation is now `Fig. 7a–d`. No standalone `(Fig. 7a)` or `(Fig. 7b)` appears before Fig. 6d, and the first-citation order is Fig. 5, Fig. 6a–c, Fig. 6d, Fig. 7a–d.
+- The visible URL text and PDF annotations were both checked after Word export; line wrapping in the PDF does not remove the displayed address.
