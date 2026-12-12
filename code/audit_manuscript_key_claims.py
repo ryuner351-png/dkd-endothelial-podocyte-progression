@@ -125,6 +125,27 @@ def main() -> None:
             }
         )
 
+    bulk_all_noncontrol = pd.read_csv(
+        UPGRADE / "bulk_random_effects_meta_all_noncontrol_sensitivity.csv"
+    ).set_index("pair")
+    all_noncontrol_expected = {
+        "VEGFA_KDR": (-1.765025, -2.524079, -1.005971, 0.596401),
+        "EDN1_EDNRA": (1.015138, 0.581000, 1.449277, 0.079394),
+    }
+    for pair, (effect, low, high, i2) in all_noncontrol_expected.items():
+        row = bulk_all_noncontrol.loc[pair]
+        actual = [row["pooled_effect"], row["ci_low"], row["ci_high"], row["i2"]]
+        checks.append(
+            {
+                "claim": f"{pair} all-non-control three-cohort sensitivity",
+                "actual": actual,
+                "expected": [effect, low, high, i2],
+                "status": "PASS"
+                if all(close(a, e) for a, e in zip(actual, [effect, low, high, i2]))
+                else "FAIL",
+            }
+        )
+
     immune = pd.read_csv(
         UPGRADE / "bulk_immune_disease_random_effects.csv"
     ).set_index("fraction")
@@ -430,13 +451,35 @@ def main() -> None:
                 "pearson_r": coupling_row["pearson_r"],
                 "p": coupling_row["pearson_permutation_p"],
             },
-            "expected": {"pearson_r": 0.595745, "p": 0.213679},
+            "expected": {"pearson_r": 0.416439, "p": 0.395260},
             "status": "PASS"
-            if close(coupling_row["pearson_r"], 0.595745)
-            and close(coupling_row["pearson_permutation_p"], 0.213679)
+            if close(coupling_row["pearson_r"], 0.416439)
+            and close(coupling_row["pearson_permutation_p"], 0.395260)
             else "FAIL",
         }
     )
+
+    coupling_definitions = pd.read_csv(
+        UPGRADE / "virtual_perturbation_module_definitions.csv"
+    )
+    coupling_definition = coupling_definitions[
+        coupling_definitions["pair"] == "VEGFA>KDR"
+    ].iloc[0]
+    expected_module_genes = ["PECAM1", "EMCN", "FLT1", "EGFL7"]
+    observed_module_genes = coupling_definition["module_genes"].split(";")
+    checks.append(
+        {
+            "claim": "VEGFA-KDR endothelial coupling module is leave-target-out",
+            "actual": observed_module_genes,
+            "expected": expected_module_genes,
+            "status": "PASS"
+            if observed_module_genes == expected_module_genes
+            and coupling_definition["removed_ligand"] == "VEGFA"
+            and coupling_definition["removed_receptor"] == "KDR"
+            else "FAIL",
+        }
+    )
+
 
     redocking = json.loads(
         (RESULTS / "docking" / "validation" / "KDR_redocking_validation.json").read_text(
@@ -587,6 +630,19 @@ def main() -> None:
             },
         ]
     )
+
+    ffpe_summary_path = RESULTS / "GSE307817_group_summary.csv"
+    if ffpe_summary_path.exists():
+        ffpe_all = pd.read_csv(ffpe_summary_path)
+        ffpe_metric_count = int(ffpe_all["metric"].nunique())
+        checks.append(
+            {
+                "claim": "GSE307817 BH family contains 27 prespecified metrics",
+                "actual": ffpe_metric_count,
+                "expected": 27,
+                "status": "PASS" if ffpe_metric_count == 27 else "FAIL",
+            }
+        )
 
     formula = pd.read_csv(
         UPGRADE / "TCM_three_database_target_consensus.csv"

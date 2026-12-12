@@ -184,10 +184,17 @@ def main() -> None:
         )
         control = score[stage == 0]
         advanced = score[stage == 2]
+        noncontrol = score[stage > 0]
         effect = hedges_g(advanced, control)
         effect_ci_low, effect_ci_high, ci_method = bootstrap_ci(
             hedges_g,
             (advanced, control),
+            paired=False,
+        )
+        all_noncontrol_effect = hedges_g(noncontrol, control)
+        all_noncontrol_ci_low, all_noncontrol_ci_high, all_noncontrol_ci_method = bootstrap_ci(
+            hedges_g,
+            (noncontrol, control),
             paired=False,
         )
 
@@ -222,10 +229,15 @@ def main() -> None:
                 "pair": pair_name,
                 "n_control": len(control),
                 "n_advanced": len(advanced),
+                "n_all_noncontrol": len(noncontrol),
                 "hedges_g": effect,
                 "hedges_g_bca_low": effect_ci_low,
                 "hedges_g_bca_high": effect_ci_high,
                 "hedges_g_ci_method": ci_method,
+                "hedges_g_all_noncontrol": all_noncontrol_effect,
+                "hedges_g_all_noncontrol_bca_low": all_noncontrol_ci_low,
+                "hedges_g_all_noncontrol_bca_high": all_noncontrol_ci_high,
+                "hedges_g_all_noncontrol_ci_method": all_noncontrol_ci_method,
                 "stage_pearson_r": stage_r,
                 "stage_pearson_bca_low": corr_ci_low,
                 "stage_pearson_bca_high": corr_ci_high,
@@ -295,6 +307,57 @@ def main() -> None:
         )
     meta = pd.DataFrame(meta_rows)
     meta.to_csv(OUT / "bulk_random_effects_meta.csv", index=False, encoding="utf-8-sig")
+
+    all_noncontrol_rows = []
+    for pair in sorted(set(external["pair_key"]).union(gse142025["pair"])):
+        effects = []
+        ses = []
+        labels = []
+        external_pair = external[
+            (external["pair_key"] == pair)
+            & (external["dataset"] != "GSE30529")
+        ]
+        for _, row in external_pair.iterrows():
+            effects.append(float(row["hedges_g"]))
+            ses.append(
+                math.sqrt(
+                    hedges_g_variance(
+                        float(row["hedges_g"]),
+                        int(row["n_disease"]),
+                        int(row["n_control"]),
+                    )
+                )
+            )
+            labels.append(row["dataset"])
+        own = gse142025[gse142025["pair"] == pair]
+        if not own.empty:
+            row = own.iloc[0]
+            effects.append(float(row["hedges_g_all_noncontrol"]))
+            ses.append(
+                math.sqrt(
+                    hedges_g_variance(
+                        float(row["hedges_g_all_noncontrol"]),
+                        int(row["n_all_noncontrol"]),
+                        int(row["n_control"]),
+                    )
+                )
+            )
+            labels.append("GSE142025_all_noncontrol")
+        if len(effects) < 2:
+            continue
+        estimate = dersimonian_laird(np.asarray(effects), np.asarray(ses))
+        all_noncontrol_rows.append(
+            {
+                "pair": pair,
+                "cohorts": ";".join(labels),
+                **estimate,
+            }
+        )
+    pd.DataFrame(all_noncontrol_rows).to_csv(
+        OUT / "bulk_random_effects_meta_all_noncontrol_sensitivity.csv",
+        index=False,
+        encoding="utf-8-sig",
+    )
 
     sensitivity_rows = []
     for pair in sorted(set(external["pair_key"])):

@@ -71,6 +71,17 @@ cell_types = [
     "Mesangial",
     "Podocyte",
 ]
+cell_type_labels = [
+    "Proximal tubule",
+    "Loop of Henle",
+    "Distal tubule",
+    "Collecting duct",
+    "Fibroblast",
+    "Immune",
+    "Endothelial",
+    "Mesangial",
+    "Podocyte",
+]
 cell_colors = [
     "#D9E4F0",
     "#C9DEDC",
@@ -156,7 +167,7 @@ ax_a.set_ylim(len(cell_types) - 0.5, -0.5)
 ax_a.set_xticks(range(len(sample_order)))
 ax_a.set_xticklabels(["C1", "C2", "C3", "D1", "D2", "D3"])
 ax_a.set_yticks(range(len(cell_types)))
-ax_a.set_yticklabels([value.replace("Proximal", "Proximal ") for value in cell_types])
+ax_a.set_yticklabels(cell_type_labels)
 ax_a.tick_params(length=0)
 for spine in ax_a.spines.values():
     spine.set_visible(False)

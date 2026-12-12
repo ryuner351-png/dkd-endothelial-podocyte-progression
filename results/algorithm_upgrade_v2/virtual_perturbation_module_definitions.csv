@@ -1,0 +1,6 @@
+﻿pair,receiver_module,cell_type,module_genes,removed_ligand,removed_receptor
+VEGFA>KDR,Endothelial_identity,Endothelial,PECAM1;EMCN;FLT1;EGFL7,VEGFA,KDR
+VEGFA>FLT1,Endothelial_identity,Endothelial,PECAM1;EMCN;KDR;EGFL7,VEGFA,FLT1
+EDN1>EDNRA_PE,Endothelial_identity,Endothelial,PECAM1;EMCN;KDR;FLT1;EGFL7,EDN1,EDNRA
+EDN1>EDNRA_EP,Podocyte_injury,Podocyte,NPHS1;NPHS2;PLA2R1;HIF1A;SERPINE1,EDN1,EDNRA
+TGFB1>TGFBR1,Podocyte_injury,Podocyte,NPHS1;NPHS2;PLA2R1;HIF1A;SERPINE1,TGFB1,TGFBR1

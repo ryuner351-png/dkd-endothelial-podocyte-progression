@@ -201,19 +201,15 @@ combined = (
     .set_index("dataset")
     .reindex(cohort_order)
 )
-for index, dataset in enumerate(cohort_order):
-    ax_c.text(
-        index,
-        1.02,
-        f"AUC {combined.loc[dataset, 'auc']:.2f}",
-        transform=ax_c.get_xaxis_transform(),
-        ha="center",
-        va="bottom",
-        fontsize=5.8,
-        color=PALETTE["neutral_dark"],
-    )
 ax_c.set_xticks(np.arange(len(cohort_order)))
-ax_c.set_xticklabels(["GSE142025\n(training)", "GSE30528", "GSE30529", "GSE96804"])
+ax_c.set_xticklabels(
+    [
+        f"GSE142025\n(training)\nLOO AUC {combined.loc['GSE142025', 'auc']:.2f}",
+        f"GSE30528\nAUC {combined.loc['GSE30528', 'auc']:.2f}",
+        f"GSE30529\nAUC {combined.loc['GSE30529', 'auc']:.2f}",
+        f"GSE96804\nAUC {combined.loc['GSE96804', 'auc']:.2f}",
+    ]
+)
 ax_c.minorticks_off()
 ax_c.tick_params(axis="x", which="both", length=0, pad=12)
 ax_c.set_ylabel("Within-cohort standardized\nlinear predictor")

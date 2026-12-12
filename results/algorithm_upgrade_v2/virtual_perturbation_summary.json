@@ -169,32 +169,35 @@
     {
       "pair": "VEGFA>KDR",
       "receiver_module": "Endothelial_identity",
-      "slope": 0.3810101912220637,
-      "parametric_p_value": 0.21210090796441103,
-      "pearson_r": 0.5957451529917296,
-      "pearson_permutation_p": 0.2136786321367863,
+      "module_genes": "PECAM1;EMCN;FLT1;EGFL7",
+      "slope": 0.2651602446489483,
+      "parametric_p_value": 0.41145152497851517,
+      "pearson_r": 0.4164387586014707,
+      "pearson_permutation_p": 0.3952604739526047,
       "spearman_rho": 0.4285714285714286,
       "spearman_permutation_p": 0.4166583341665833,
-      "predicted_KO_module_change": -0.5325784790762975,
-      "predicted_rescue_module_change": -0.028682528667736396,
+      "predicted_KO_module_change": -0.3706426837394739,
+      "predicted_rescue_module_change": -0.019961319917174526,
       "n": 6
     },
     {
       "pair": "VEGFA>FLT1",
       "receiver_module": "Endothelial_identity",
-      "slope": 0.03606959772973094,
-      "parametric_p_value": 0.03734565717271555,
-      "pearson_r": 0.8377641217604841,
-      "pearson_permutation_p": 0.0344965503449655,
-      "spearman_rho": 1.0,
-      "spearman_permutation_p": 0.0029997000299970002,
-      "predicted_KO_module_change": -0.7620898459545579,
-      "predicted_rescue_module_change": -0.1887442728827009,
+      "module_genes": "PECAM1;EMCN;KDR;EGFL7",
+      "slope": 0.029269863241931992,
+      "parametric_p_value": 0.10908711923822041,
+      "pearson_r": 0.7166075452512242,
+      "pearson_permutation_p": 0.08549145085491451,
+      "spearman_rho": 0.8285714285714287,
+      "spearman_permutation_p": 0.05699430056994301,
+      "predicted_KO_module_change": -0.6184229094068502,
+      "predicted_rescue_module_change": -0.15316275763233356,
       "n": 6
     },
     {
       "pair": "EDN1>EDNRA_PE",
       "receiver_module": "Endothelial_identity",
+      "module_genes": "PECAM1;EMCN;KDR;FLT1;EGFL7",
       "slope": 1216.938846033426,
       "parametric_p_value": 0.40736557197593715,
       "pearson_r": 0.41973973667602116,
@@ -208,6 +211,7 @@
     {
       "pair": "EDN1>EDNRA_EP",
       "receiver_module": "Podocyte_injury",
+      "module_genes": "NPHS1;NPHS2;PLA2R1;HIF1A;SERPINE1",
       "slope": -5.585344327038596,
       "parametric_p_value": 0.9232409373569056,
       "pearson_r": -0.05121749354534605,
@@ -221,6 +225,7 @@
     {
       "pair": "TGFB1>TGFBR1",
       "receiver_module": "Podocyte_injury",
+      "module_genes": "NPHS1;NPHS2;PLA2R1;HIF1A;SERPINE1",
       "slope": -11.883312477600407,
       "parametric_p_value": 0.5055467645223986,
       "pearson_r": -0.3430982556413845,
@@ -230,6 +235,48 @@
       "predicted_KO_module_change": 0.3831717933358899,
       "predicted_rescue_module_change": 0.10254103629429401,
       "n": 6
+    }
+  ],
+  "module_definitions": [
+    {
+      "pair": "VEGFA>KDR",
+      "receiver_module": "Endothelial_identity",
+      "cell_type": "Endothelial",
+      "module_genes": "PECAM1;EMCN;FLT1;EGFL7",
+      "removed_ligand": "VEGFA",
+      "removed_receptor": "KDR"
+    },
+    {
+      "pair": "VEGFA>FLT1",
+      "receiver_module": "Endothelial_identity",
+      "cell_type": "Endothelial",
+      "module_genes": "PECAM1;EMCN;KDR;EGFL7",
+      "removed_ligand": "VEGFA",
+      "removed_receptor": "FLT1"
+    },
+    {
+      "pair": "EDN1>EDNRA_PE",
+      "receiver_module": "Endothelial_identity",
+      "cell_type": "Endothelial",
+      "module_genes": "PECAM1;EMCN;KDR;FLT1;EGFL7",
+      "removed_ligand": "EDN1",
+      "removed_receptor": "EDNRA"
+    },
+    {
+      "pair": "EDN1>EDNRA_EP",
+      "receiver_module": "Podocyte_injury",
+      "cell_type": "Podocyte",
+      "module_genes": "NPHS1;NPHS2;PLA2R1;HIF1A;SERPINE1",
+      "removed_ligand": "EDN1",
+      "removed_receptor": "EDNRA"
+    },
+    {
+      "pair": "TGFB1>TGFBR1",
+      "receiver_module": "Podocyte_injury",
+      "cell_type": "Podocyte",
+      "module_genes": "NPHS1;NPHS2;PLA2R1;HIF1A;SERPINE1",
+      "removed_ligand": "TGFB1",
+      "removed_receptor": "TGFBR1"
     }
   ],
   "inference": {

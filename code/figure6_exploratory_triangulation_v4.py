@@ -13,12 +13,14 @@ import pandas as pd
 from matplotlib.patches import Rectangle
 from matplotlib.ticker import FormatStrFormatter
 
+FIGURE_SKILL = Path(r"C:\Users\yunar\.codex\skills\nature-figure")
+sys.path.insert(0, str(FIGURE_SKILL / "scripts"))
 from audit_panel_alignment import require_matplotlib_panel_alignment
 
 from figure_utils import PALETTE, add_panel_label, apply_style, forest_plot
 
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(r"C:\Users\yunar\Desktop\1206\work\dkd_study_run")
 RESULTS = ROOT / "results" / "algorithm_upgrade_v2"
 OUTPUT = Path(__file__).resolve().parent / "Figure6_exploratory_triangulation"
 apply_style()
@@ -46,9 +48,9 @@ ax_ckd, ax_egfr, ax_dm, ax_evidence = axes.ravel()
 
 exposure_order = ["VEGFA", "KDR", "SEMA6A", "FGF1", "FGFR3"]
 outcome_specs = [
-    (ax_ckd, "CKD", "a", "CKD (log OR)"),
-    (ax_egfr, "eGFR", "b", "eGFR (SD units)"),
-    (ax_dm, "eGFR_diabetes", "c", "Diabetic eGFR (SD units)"),
+    (ax_ckd, "CKD", "a", "CKD (log OR; random-effects IVW)"),
+    (ax_egfr, "eGFR", "b", "eGFR (log(eGFR); random-effects IVW)"),
+    (ax_dm, "eGFR_diabetes", "c", "Diabetic eGFR (log(eGFR); random-effects IVW)"),
 ]
 for axis, outcome, panel, xlabel in outcome_specs:
     rows = mr[mr["outcome"] == outcome].set_index("exposure").reindex(exposure_order)
@@ -70,7 +72,12 @@ for axis, outcome, panel, xlabel in outcome_specs:
     else:
         axis.set_xticks([-0.03, -0.02, -0.01, 0.0, 0.01])
     axis.set_title(
-        f"Exploratory MR: {outcome.replace('_diabetes', ' in diabetes')}",
+        "Exploratory MR: "
+        + (
+            "diabetic eGFR"
+            if outcome == "eGFR_diabetes"
+            else outcome
+        ),
         loc="left",
         fontweight="bold",
         pad=11,

@@ -63,7 +63,7 @@ python code/figure3_immune_risk_v4.py
 python code/figure3_spatial_direction.py
 python code/figure4_singlecell_direction.py
 python code/figure6_exploratory_triangulation_v4.py
-python code/figure7_evidence_ladder_v5.py
+python code/figure7_evidence_ladder_v5_2.py
 python code/figure8_docking_prioritization_v5.py
 python code/figure5_formula_mapping.py
 python code/figure6_database_crossvalidation.py
@@ -71,4 +71,4 @@ python code/figure6_database_crossvalidation.py
 
 ## Version
 
-The files in this repository correspond to manuscript release v1.0.5. Commit hash, tag and release metadata provide the exact computational snapshot.
+The files in this repository correspond to manuscript release v1.0.11. Commit hash, tag and release metadata provide the exact computational snapshot.

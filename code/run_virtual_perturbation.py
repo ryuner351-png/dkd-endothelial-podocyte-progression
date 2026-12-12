@@ -340,6 +340,7 @@ def main() -> None:
         index=False,
         encoding="utf-8-sig",
     )
+    module_definition_rows = []
 
     score_rows = []
     rescue_rows = []
@@ -428,10 +429,37 @@ def main() -> None:
             }
         )
 
-        receiver_module = modules[
-            (modules["module"] == pair["receiver_module"])
-            & (modules["cell_type"] == pair["receiver"])
-        ][["sample", "module_score"]]
+        module_genes = [
+            gene
+            for gene in MODULES[pair["receiver_module"]]
+            if gene not in {pair["ligand"], pair["receptor"]}
+            and gene in pseudobulk.columns
+        ]
+        module_cell_frame = pseudobulk[
+            pseudobulk["cell_type"] == pair["receiver"]
+        ].copy()
+        module_reference = pseudobulk[
+            pseudobulk["cell_type"] == pair["receiver"]
+        ][module_genes]
+        module_values = (
+            module_cell_frame[module_genes] - module_reference.mean()
+        ) / module_reference.std(ddof=0).replace(0, 1)
+        receiver_module = pd.DataFrame(
+            {
+                "sample": module_cell_frame["sample"].to_numpy(),
+                "module_score": module_values.mean(axis=1).to_numpy(),
+            }
+        )
+        module_definition_rows.append(
+            {
+                "pair": pair["pair"],
+                "receiver_module": pair["receiver_module"],
+                "cell_type": pair["receiver"],
+                "module_genes": ";".join(module_genes),
+                "removed_ligand": pair["ligand"],
+                "removed_receptor": pair["receptor"],
+            }
+        )
         merged = pair_scores.merge(receiver_module, on="sample", how="inner")
         if (
             len(merged) >= 4
@@ -446,6 +474,7 @@ def main() -> None:
                 {
                     "pair": pair["pair"],
                     "receiver_module": pair["receiver_module"],
+                    "module_genes": ";".join(module_genes),
                     "slope": slope.slope,
                     "parametric_p_value": slope.pvalue,
                     **correlation,
@@ -480,6 +509,11 @@ def main() -> None:
         index=False,
         encoding="utf-8-sig",
     )
+    pd.DataFrame(module_definition_rows).to_csv(
+        OUT / "virtual_perturbation_module_definitions.csv",
+        index=False,
+        encoding="utf-8-sig",
+    )
 
     summary = {
         "samples": SAMPLES,
@@ -488,6 +522,7 @@ def main() -> None:
         "pair_results": rescue.to_dict(orient="records"),
         "communication_group_tests": communication_tests.to_dict(orient="records"),
         "module_coupling": module_effects.to_dict(orient="records"),
+        "module_definitions": module_definition_rows,
         "inference": {
             "bootstrap_iterations": BOOTSTRAP_ITERATIONS,
             "permutation_iterations": PERMUTATION_ITERATIONS,

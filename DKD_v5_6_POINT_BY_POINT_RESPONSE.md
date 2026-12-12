@@ -1,6 +1,6 @@
-# Point-by-point response to Reviewer #3
+# Point-by-point response to the latest re-review
 
-We thank the reviewer for the independent variance audit, image inspection and data-source review. We corrected the statistical implementation rather than changing only the text.
+We thank the reviewer for the independent statistical, figure-level and chemical audit. All actionable points were corrected in the implementation and propagated to the manuscript, figures and tables.
 
 ## 1. Standard-error consistency in vascular meta-analysis
 
@@ -62,3 +62,37 @@ All six recurrent contacts listed in Table 4 were verified below `4.0 Å` for ev
 ## Remaining boundaries
 
 Author names, affiliations, CRediT, funding, journal-specific ethics wording and any Zenodo DOI remain author-owned fields. No wet-lab result was fabricated.
+
+## Final reconciliation for the latest re-review
+
+### 1. MR outcome units
+
+The Methods, Figure 6 and Table 3 now use natural-log eGFR units rather than SD units. CKD remains on the natural-log odds-ratio scale.
+
+### 2. Endothelial-module circularity
+
+The VEGFA-KDR coupling module now contains `PECAM1`, `EMCN`, `FLT1` and `EGFL7`, with both VEGFA and KDR removed. The revised donor-level estimates are Pearson r = 0.42 (permutation P = 0.395) and Spearman rho = 0.43 (P = 0.417). Figure 7d, Methods, Results and the key-claim audit agree.
+
+### 3. Priority-rule consistency
+
+Methods and Table 5 now share one genetic gate: at least two instruments, at least one cis instrument, concordant effects, stable leave-one-out direction, I2 < 0.5, BH q < 0.05 and no ABO-dependent trans instrument. SEMA6A is recorded as partial/downgraded and KDR fails genetic stability.
+
+### 4. GSE307817 analysis unit and test
+
+The analysis unit is the slice. The nominal P value comes from 5,000 random slice-label permutations, whose minimum attainable value is 1/5,001 = 0.0002. BH correction uses 27 prespecified metrics: five pairs x five metrics plus two programs.
+
+### 5. GSE142025 grouping
+
+The advanced-only vascular analysis is retained for staging because the cohort explicitly separates early and advanced disease. The single-cohort Hedges g is now reported, and the all-non-control sensitivity is included. The three-cohort all-non-control synthesis remains directionally consistent.
+
+### 6. Reproducibility details
+
+The manuscript now specifies the L2 logistic model (`C = 0.5`, `liblinear`), the use of archived log2 expression values, single-cell QC thresholds, normalization, the 15-nearest-neighbour graph, primary Leiden resolution 1.0, the 25% leave-one-glomerulus stability boundary and the complete GitHub release URL.
+
+### 7. Chemical and structural corrections
+
+Baicalein is described as a `B-ring-unhydroxylated flavone`. The strict PDB 2OH4-to-UniProt P35968 `+2` numbering offset is stated. The failed embedding molecules are listed, and the distinct campesterol/campest-5-en-3beta-ol InChIKeys are reported.
+
+### 8. Figure and table corrections
+
+Figure 7a no longer contains overlapping text. Figure 7b uses target-specific teal/violet colours, and Figure 7c is titled as a baseline donor-level communication result rather than a restoration result. Figure 3c uses `LOO AUC`. Tables 4-6 were widened in Word and inspected in the rendered PDF.

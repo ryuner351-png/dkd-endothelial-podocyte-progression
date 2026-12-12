@@ -129,6 +129,38 @@
       "status": "PASS"
     },
     {
+      "claim": "VEGFA_KDR all-non-control three-cohort sensitivity",
+      "actual": [
+        -1.765024915872407,
+        -2.5240792454355603,
+        -1.0059705863092538,
+        0.5964009805764394
+      ],
+      "expected": [
+        -1.765025,
+        -2.524079,
+        -1.005971,
+        0.596401
+      ],
+      "status": "PASS"
+    },
+    {
+      "claim": "EDN1_EDNRA all-non-control three-cohort sensitivity",
+      "actual": [
+        1.0151384788398354,
+        0.5810000013220642,
+        1.4492769563576067,
+        0.07939366255766778
+      ],
+      "expected": [
+        1.015138,
+        0.581,
+        1.449277,
+        0.079394
+      ],
+      "status": "PASS"
+    },
+    {
       "claim": "fraction_B_Plasma pooled effect and CI",
       "actual": [
         1.1454248869781274,
@@ -360,13 +392,29 @@
     {
       "claim": "VEGFA-KDR module coupling permutation result",
       "actual": {
-        "pearson_r": 0.5957451529917296,
-        "p": 0.2136786321367863
+        "pearson_r": 0.4164387586014707,
+        "p": 0.3952604739526047
       },
       "expected": {
-        "pearson_r": 0.595745,
-        "p": 0.213679
+        "pearson_r": 0.416439,
+        "p": 0.39526
       },
+      "status": "PASS"
+    },
+    {
+      "claim": "VEGFA-KDR endothelial coupling module is leave-target-out",
+      "actual": [
+        "PECAM1",
+        "EMCN",
+        "FLT1",
+        "EGFL7"
+      ],
+      "expected": [
+        "PECAM1",
+        "EMCN",
+        "FLT1",
+        "EGFL7"
+      ],
       "status": "PASS"
     },
     {
@@ -472,6 +520,12 @@
       "status": "PASS"
     },
     {
+      "claim": "GSE307817 BH family contains 27 prespecified metrics",
+      "actual": 27,
+      "expected": 27,
+      "status": "PASS"
+    },
+    {
       "claim": "VEGFA formula database count",
       "actual": 3,
       "expected": 3,
@@ -490,6 +544,6 @@
       "status": "PASS"
     }
   ],
-  "n_checks": 51,
+  "n_checks": 55,
   "n_fail": 0
 }

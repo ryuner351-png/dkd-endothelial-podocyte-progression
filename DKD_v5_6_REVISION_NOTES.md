@@ -2,10 +2,10 @@
 
 ## Version boundary
 
-- Retained source: `DKD_manuscript_paper_word_format_v5_5.*` and GitHub release `v1.0.8`.
+- Prior archived release: `v1.0.10`.
 - New source: `DKD_manuscript_paper_word_format_v5_6.md`.
 - New deliverables: matching v5.6 DOCX, PDF, supplementary tables, cover letter, figures and reference-verification reports.
-- GitHub release target: `v1.0.10`; `v1.0.9` remains unchanged.
+- GitHub release target: `v1.0.11`; `v1.0.10` remains unchanged.
 
 ## Core re-review corrections
 
@@ -62,7 +62,20 @@
 - Analytic-variance two-glomerular-cohort EDN1-EDNRA: `1.1871` (95% CI `0.6987` to `1.6756`; I2 `0`).
 - Combined external AUCs: `0.94`, `0.78`, `0.86`.
 - VEGFA-KDR communication difference: `-0.2061` (95% CI `-1.4979` to `1.2680`; exact P `0.800`).
-- VEGFA-KDR endothelial-module Pearson correlation: `0.596` (permutation P `0.214`); Spearman rho `0.429` (P `0.417`).
+- VEGFA-KDR endothelial-module Pearson correlation after leave-target-out recalculation: `0.416` (permutation P `0.395`); Spearman rho `0.429` (P `0.417`).
+
+## Final Reviewer #4 corrections
+
+- MR outcome units were corrected to natural-log eGFR and the natural-log odds ratio for CKD. Figure 6 and Table 3 use the same units.
+- The VEGFA-KDR endothelial coupling module was changed to `PECAM1`, `EMCN`, `FLT1` and `EGFL7`, removing both ligand `VEGFA` and receptor `KDR`. Figure 7d now reports Pearson r = 0.42 (P = 0.395) and Spearman rho = 0.43 (P = 0.417).
+- The priority rule uses the same genetic gate in Methods and Table 5: at least two instruments, at least one cis instrument, concordant effects, stable leave-one-out direction, I2 < 0.5, BH q < 0.05 and no ABO-dependent trans instrument.
+- GSE307817 is explicitly analysed at the slice level with 5,000 random slice-label permutations. The 27-metric BH family is stated as five pairs x five metrics plus two programs.
+- Added the GSE142025 advanced-versus-control single-cohort effect and an all-non-control three-cohort sensitivity. The latter gives VEGFA-KDR `-1.77` (95% CI `-2.52` to `-1.01`) and EDN1-EDNRA `+1.02` (`0.58` to `1.45`).
+- Added the L2 logistic model (`C = 0.5`, `liblinear`), GSE142025 log2 expression handling, single-cell QC thresholds, 15-nearest-neighbour graph, primary Leiden resolution 1.0 and the prespecified 25% leave-one-glomerulus stability boundary.
+- Added the three failed 3D-embedding molecule IDs (`MOL001351`, `MOL007014`, `MOL007012`) and documented the distinct stereochemical InChIKeys of campesterol and campest-5-en-3beta-ol.
+- Corrected baicalein to `B-ring-unhydroxylated flavone` and made the 2OH4-to-UniProt P35968 numbering offset explicitly `+2`.
+- Figure 7a text collisions were removed; Figure 7b uses teal/violet target-pair colours; Figure 7c is titled as an unresolved donor-level communication score; Figure 3c labels training performance as `LOO AUC`.
+- Tables 4-6 were widened after Word generation. Table 5 and Table 6 were inspected at full-page resolution to prevent identifier and decimal splitting.
 ## References
 
 - Final reference set: 50 entries.

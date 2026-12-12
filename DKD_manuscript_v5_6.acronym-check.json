@@ -1,0 +1,1102 @@
+{
+  "checker": "ars-acronym-check/1.0",
+  "input": "outputs\\DKD_manuscript_paper_word_format_v5_6.md",
+  "input_sha256": "4c65aa134c473769c657fc15a1b7e63cc2ed56ed006306f1c18aeb8a671ae438",
+  "status": "partial",
+  "allowlist": {
+    "default": 29,
+    "user": []
+  },
+  "coverage": {
+    "body": "checked",
+    "abstract_en": "not_in_input",
+    "abstract_zh": "not_in_input"
+  },
+  "scope_lines": {
+    "body": [
+      [
+        1,
+        21
+      ],
+      [
+        23,
+        33
+      ],
+      [
+        35,
+        35
+      ],
+      [
+        37,
+        45
+      ],
+      [
+        47,
+        53
+      ],
+      [
+        55,
+        61
+      ],
+      [
+        63,
+        67
+      ],
+      [
+        69,
+        71
+      ],
+      [
+        73,
+        77
+      ],
+      [
+        79,
+        81
+      ],
+      [
+        83,
+        89
+      ],
+      [
+        91,
+        99
+      ],
+      [
+        101,
+        105
+      ],
+      [
+        107,
+        130
+      ],
+      [
+        132,
+        132
+      ],
+      [
+        134,
+        142
+      ],
+      [
+        144,
+        156
+      ],
+      [
+        158,
+        190
+      ],
+      [
+        192,
+        204
+      ],
+      [
+        206,
+        220
+      ],
+      [
+        222,
+        236
+      ],
+      [
+        238,
+        246
+      ],
+      [
+        248,
+        256
+      ],
+      [
+        258,
+        262
+      ],
+      [
+        264,
+        330
+      ],
+      [
+        332,
+        354
+      ],
+      [
+        356,
+        358
+      ],
+      [
+        360,
+        360
+      ],
+      [
+        362,
+        364
+      ],
+      [
+        366,
+        368
+      ],
+      [
+        370,
+        372
+      ],
+      [
+        374,
+        376
+      ],
+      [
+        378,
+        380
+      ],
+      [
+        382,
+        384
+      ],
+      [
+        386,
+        388
+      ],
+      [
+        390,
+        392
+      ],
+      [
+        394,
+        398
+      ],
+      [
+        400,
+        400
+      ],
+      [
+        402,
+        406
+      ],
+      [
+        408,
+        412
+      ],
+      [
+        414,
+        436
+      ],
+      [
+        438,
+        453
+      ]
+    ]
+  },
+  "unread_sections": [],
+  "coverage_limits": [
+    {
+      "scope": "body",
+      "line": 26,
+      "acronym": "VEGFR2",
+      "reason": "unconfirmed_definition"
+    },
+    {
+      "scope": "body",
+      "line": 40,
+      "acronym": "GWAS",
+      "reason": "unconfirmed_definition"
+    },
+    {
+      "scope": "body",
+      "line": 42,
+      "acronym": "DL",
+      "reason": "unconfirmed_definition"
+    },
+    {
+      "scope": "body",
+      "line": 50,
+      "acronym": "BCa",
+      "reason": "unconfirmed_definition"
+    },
+    {
+      "scope": "body",
+      "line": 56,
+      "acronym": "NNLS",
+      "reason": "unconfirmed_definition"
+    },
+    {
+      "scope": "body",
+      "line": 74,
+      "acronym": "IVW",
+      "reason": "unconfirmed_definition"
+    },
+    {
+      "scope": "body",
+      "line": 84,
+      "acronym": "RMSD",
+      "reason": "unconfirmed_definition"
+    },
+    {
+      "scope": "body",
+      "line": 197,
+      "acronym": "FFPE",
+      "reason": "unconfirmed_definition"
+    },
+    {
+      "scope": "body",
+      "line": 211,
+      "acronym": "NM03",
+      "reason": "unconfirmed_definition"
+    },
+    {
+      "scope": "body",
+      "line": 353,
+      "acronym": "CETSA",
+      "reason": "unconfirmed_definition"
+    },
+    {
+      "scope": "body",
+      "line": 353,
+      "acronym": "RNAi",
+      "reason": "unconfirmed_definition"
+    },
+    {
+      "scope": "body",
+      "line": 375,
+      "acronym": "CRediT",
+      "reason": "unconfirmed_definition"
+    },
+    {
+      "scope": "body",
+      "line": 411,
+      "acronym": "VEGFR",
+      "reason": "unconfirmed_definition"
+    },
+    {
+      "scope": "body",
+      "line": 443,
+      "acronym": "sgRNA",
+      "reason": "unconfirmed_definition"
+    },
+    {
+      "scope": "body",
+      "line": 443,
+      "acronym": "siRNA",
+      "reason": "unconfirmed_definition"
+    },
+    {
+      "scope": "body",
+      "line": 447,
+      "acronym": "TEER",
+      "reason": "unconfirmed_definition"
+    },
+    {
+      "scope": "body",
+      "line": 449,
+      "acronym": "DMSO",
+      "reason": "unconfirmed_definition"
+    }
+  ],
+  "findings": [
+    {
+      "scope": "body",
+      "line": 6,
+      "rule": "undefined",
+      "acronym": "KDR",
+      "expansion": null,
+      "occurrences": 97
+    },
+    {
+      "scope": "body",
+      "line": 6,
+      "rule": "undefined",
+      "acronym": "VEGFA",
+      "expansion": null,
+      "occurrences": 68
+    },
+    {
+      "scope": "body",
+      "line": 14,
+      "rule": "undefined",
+      "acronym": "BHD",
+      "expansion": null,
+      "occurrences": 8
+    },
+    {
+      "scope": "body",
+      "line": 16,
+      "rule": "undefined",
+      "acronym": "ABO",
+      "expansion": null,
+      "occurrences": 15
+    },
+    {
+      "scope": "body",
+      "line": 16,
+      "rule": "undefined",
+      "acronym": "ATP",
+      "expansion": null,
+      "occurrences": 8
+    },
+    {
+      "scope": "body",
+      "line": 16,
+      "rule": "undefined",
+      "acronym": "EDN1",
+      "expansion": null,
+      "occurrences": 17
+    },
+    {
+      "scope": "body",
+      "line": 16,
+      "rule": "undefined",
+      "acronym": "EDNRA",
+      "expansion": null,
+      "occurrences": 18
+    },
+    {
+      "scope": "body",
+      "line": 16,
+      "rule": "undefined",
+      "acronym": "SEMA6A",
+      "expansion": null,
+      "occurrences": 27
+    },
+    {
+      "scope": "body",
+      "line": 24,
+      "rule": "defined_again",
+      "acronym": "DKD",
+      "expansion": "Diabetic kidney disease",
+      "occurrences": 40
+    },
+    {
+      "scope": "body",
+      "line": 26,
+      "rule": "undefined",
+      "acronym": "FLT1",
+      "expansion": null,
+      "occurrences": 16
+    },
+    {
+      "scope": "body",
+      "line": 38,
+      "rule": "undefined",
+      "acronym": "GPL571",
+      "expansion": null,
+      "occurrences": 2
+    },
+    {
+      "scope": "body",
+      "line": 40,
+      "rule": "undefined",
+      "acronym": "CKDGen",
+      "expansion": null,
+      "occurrences": 5
+    },
+    {
+      "scope": "body",
+      "line": 40,
+      "rule": "undefined",
+      "acronym": "ETCM",
+      "expansion": null,
+      "occurrences": 13
+    },
+    {
+      "scope": "body",
+      "line": 40,
+      "rule": "undefined",
+      "acronym": "FGF1",
+      "expansion": null,
+      "occurrences": 11
+    },
+    {
+      "scope": "body",
+      "line": 40,
+      "rule": "undefined",
+      "acronym": "FGFR3",
+      "expansion": null,
+      "occurrences": 9
+    },
+    {
+      "scope": "body",
+      "line": 40,
+      "rule": "undefined",
+      "acronym": "HERB",
+      "expansion": null,
+      "occurrences": 9
+    },
+    {
+      "scope": "body",
+      "line": 40,
+      "rule": "undefined",
+      "acronym": "ID",
+      "expansion": null,
+      "occurrences": 2
+    },
+    {
+      "scope": "body",
+      "line": 40,
+      "rule": "undefined",
+      "acronym": "TCMSP",
+      "expansion": null,
+      "occurrences": 22
+    },
+    {
+      "scope": "body",
+      "line": 40,
+      "rule": "defined_again",
+      "acronym": "eGFR",
+      "expansion": "estimated glomerular filtration rate",
+      "occurrences": 36
+    },
+    {
+      "scope": "body",
+      "line": 48,
+      "rule": "undefined",
+      "acronym": "HGNC",
+      "expansion": null,
+      "occurrences": 2
+    },
+    {
+      "scope": "body",
+      "line": 50,
+      "rule": "undefined",
+      "acronym": "EMCN",
+      "expansion": null,
+      "occurrences": 7
+    },
+    {
+      "scope": "body",
+      "line": 50,
+      "rule": "undefined",
+      "acronym": "PECAM1",
+      "expansion": null,
+      "occurrences": 8
+    },
+    {
+      "scope": "body",
+      "line": 50,
+      "rule": "undefined",
+      "acronym": "PODXL",
+      "expansion": null,
+      "occurrences": 4
+    },
+    {
+      "scope": "body",
+      "line": 50,
+      "rule": "undefined",
+      "acronym": "WT1",
+      "expansion": null,
+      "occurrences": 6
+    },
+    {
+      "scope": "body",
+      "line": 56,
+      "rule": "undefined",
+      "acronym": "ACTA2",
+      "expansion": null,
+      "occurrences": 2
+    },
+    {
+      "scope": "body",
+      "line": 56,
+      "rule": "undefined",
+      "acronym": "AQP2",
+      "expansion": null,
+      "occurrences": 2
+    },
+    {
+      "scope": "body",
+      "line": 56,
+      "rule": "undefined",
+      "acronym": "CD14",
+      "expansion": null,
+      "occurrences": 2
+    },
+    {
+      "scope": "body",
+      "line": 56,
+      "rule": "undefined",
+      "acronym": "CD3E",
+      "expansion": null,
+      "occurrences": 2
+    },
+    {
+      "scope": "body",
+      "line": 56,
+      "rule": "undefined",
+      "acronym": "COL1A1",
+      "expansion": null,
+      "occurrences": 2
+    },
+    {
+      "scope": "body",
+      "line": 56,
+      "rule": "undefined",
+      "acronym": "COL3A1",
+      "expansion": null,
+      "occurrences": 2
+    },
+    {
+      "scope": "body",
+      "line": 56,
+      "rule": "undefined",
+      "acronym": "CUBN",
+      "expansion": null,
+      "occurrences": 2
+    },
+    {
+      "scope": "body",
+      "line": 56,
+      "rule": "undefined",
+      "acronym": "DCN",
+      "expansion": null,
+      "occurrences": 2
+    },
+    {
+      "scope": "body",
+      "line": 56,
+      "rule": "undefined",
+      "acronym": "EGF",
+      "expansion": null,
+      "occurrences": 2
+    },
+    {
+      "scope": "body",
+      "line": 56,
+      "rule": "undefined",
+      "acronym": "EGFL7",
+      "expansion": null,
+      "occurrences": 5
+    },
+    {
+      "scope": "body",
+      "line": 56,
+      "rule": "undefined",
+      "acronym": "GNLY",
+      "expansion": null,
+      "occurrences": 2
+    },
+    {
+      "scope": "body",
+      "line": 56,
+      "rule": "undefined",
+      "acronym": "GPX3",
+      "expansion": null,
+      "occurrences": 2
+    },
+    {
+      "scope": "body",
+      "line": 56,
+      "rule": "undefined",
+      "acronym": "ITGA8",
+      "expansion": null,
+      "occurrences": 2
+    },
+    {
+      "scope": "body",
+      "line": 56,
+      "rule": "undefined",
+      "acronym": "JCHAIN",
+      "expansion": null,
+      "occurrences": 2
+    },
+    {
+      "scope": "body",
+      "line": 56,
+      "rule": "undefined",
+      "acronym": "KLRD1",
+      "expansion": null,
+      "occurrences": 2
+    },
+    {
+      "scope": "body",
+      "line": 56,
+      "rule": "undefined",
+      "acronym": "KRT7",
+      "expansion": null,
+      "occurrences": 2
+    },
+    {
+      "scope": "body",
+      "line": 56,
+      "rule": "undefined",
+      "acronym": "LRP2",
+      "expansion": null,
+      "occurrences": 2
+    },
+    {
+      "scope": "body",
+      "line": 56,
+      "rule": "undefined",
+      "acronym": "LUM",
+      "expansion": null,
+      "occurrences": 2
+    },
+    {
+      "scope": "body",
+      "line": 56,
+      "rule": "undefined",
+      "acronym": "LYZ",
+      "expansion": null,
+      "occurrences": 2
+    },
+    {
+      "scope": "body",
+      "line": 56,
+      "rule": "undefined",
+      "acronym": "MS4A1",
+      "expansion": null,
+      "occurrences": 2
+    },
+    {
+      "scope": "body",
+      "line": 56,
+      "rule": "undefined",
+      "acronym": "NK",
+      "expansion": null,
+      "occurrences": 7
+    },
+    {
+      "scope": "body",
+      "line": 56,
+      "rule": "undefined",
+      "acronym": "NKG7",
+      "expansion": null,
+      "occurrences": 2
+    },
+    {
+      "scope": "body",
+      "line": 56,
+      "rule": "undefined",
+      "acronym": "PDGFRB",
+      "expansion": null,
+      "occurrences": 2
+    },
+    {
+      "scope": "body",
+      "line": 56,
+      "rule": "undefined",
+      "acronym": "PLA2R1",
+      "expansion": null,
+      "occurrences": 3
+    },
+    {
+      "scope": "body",
+      "line": 56,
+      "rule": "undefined",
+      "acronym": "PTPRC",
+      "expansion": null,
+      "occurrences": 2
+    },
+    {
+      "scope": "body",
+      "line": 56,
+      "rule": "undefined",
+      "acronym": "SCNN1G",
+      "expansion": null,
+      "occurrences": 2
+    },
+    {
+      "scope": "body",
+      "line": 56,
+      "rule": "undefined",
+      "acronym": "TAGLN",
+      "expansion": null,
+      "occurrences": 2
+    },
+    {
+      "scope": "body",
+      "line": 56,
+      "rule": "undefined",
+      "acronym": "UMOD",
+      "expansion": null,
+      "occurrences": 2
+    },
+    {
+      "scope": "body",
+      "line": 70,
+      "rule": "undefined",
+      "acronym": "PLXNA2",
+      "expansion": null,
+      "occurrences": 7
+    },
+    {
+      "scope": "body",
+      "line": 74,
+      "rule": "undefined",
+      "acronym": "PPP",
+      "expansion": null,
+      "occurrences": 3
+    },
+    {
+      "scope": "body",
+      "line": 74,
+      "rule": "undefined",
+      "acronym": "UKB",
+      "expansion": null,
+      "occurrences": 3
+    },
+    {
+      "scope": "body",
+      "line": 76,
+      "rule": "undefined",
+      "acronym": "GRCh37",
+      "expansion": null,
+      "occurrences": 2
+    },
+    {
+      "scope": "body",
+      "line": 84,
+      "rule": "undefined",
+      "acronym": "DFG",
+      "expansion": null,
+      "occurrences": 3
+    },
+    {
+      "scope": "body",
+      "line": 84,
+      "rule": "undefined",
+      "acronym": "GIG",
+      "expansion": null,
+      "occurrences": 8
+    },
+    {
+      "scope": "body",
+      "line": 84,
+      "rule": "undefined",
+      "acronym": "PDBQT",
+      "expansion": null,
+      "occurrences": 1
+    },
+    {
+      "scope": "body",
+      "line": 84,
+      "rule": "undefined",
+      "acronym": "RDKit",
+      "expansion": null,
+      "occurrences": 3
+    },
+    {
+      "scope": "body",
+      "line": 86,
+      "rule": "undefined",
+      "acronym": "GLU883",
+      "expansion": null,
+      "occurrences": 4
+    },
+    {
+      "scope": "body",
+      "line": 86,
+      "rule": "undefined",
+      "acronym": "MM",
+      "expansion": null,
+      "occurrences": 1
+    },
+    {
+      "scope": "body",
+      "line": 86,
+      "rule": "undefined",
+      "acronym": "PBSA",
+      "expansion": null,
+      "occurrences": 1
+    },
+    {
+      "scope": "body",
+      "line": 102,
+      "rule": "undefined",
+      "acronym": "TGFB1",
+      "expansion": null,
+      "occurrences": 3
+    },
+    {
+      "scope": "body",
+      "line": 102,
+      "rule": "defined_again",
+      "acronym": "FDR",
+      "expansion": "false discovery rate",
+      "occurrences": 12
+    },
+    {
+      "scope": "body",
+      "line": 104,
+      "rule": "undefined",
+      "acronym": "DGIdb",
+      "expansion": null,
+      "occurrences": 1
+    },
+    {
+      "scope": "body",
+      "line": 104,
+      "rule": "undefined",
+      "acronym": "MSigDB",
+      "expansion": null,
+      "occurrences": 1
+    },
+    {
+      "scope": "body",
+      "line": 104,
+      "rule": "undefined",
+      "acronym": "STRING",
+      "expansion": null,
+      "occurrences": 1
+    },
+    {
+      "scope": "body",
+      "line": 104,
+      "rule": "undefined",
+      "acronym": "scRNA",
+      "expansion": null,
+      "occurrences": 1
+    },
+    {
+      "scope": "body",
+      "line": 169,
+      "rule": "undefined",
+      "acronym": "LOO",
+      "expansion": null,
+      "occurrences": 2
+    },
+    {
+      "scope": "body",
+      "line": 201,
+      "rule": "undefined",
+      "acronym": "NS",
+      "expansion": null,
+      "occurrences": 1
+    },
+    {
+      "scope": "body",
+      "line": 251,
+      "rule": "undefined",
+      "acronym": "GLU915",
+      "expansion": null,
+      "occurrences": 2
+    },
+    {
+      "scope": "body",
+      "line": 251,
+      "rule": "undefined",
+      "acronym": "PHE916",
+      "expansion": null,
+      "occurrences": 2
+    },
+    {
+      "scope": "body",
+      "line": 255,
+      "rule": "undefined",
+      "acronym": "BAI",
+      "expansion": null,
+      "occurrences": 1
+    },
+    {
+      "scope": "body",
+      "line": 255,
+      "rule": "undefined",
+      "acronym": "BCL",
+      "expansion": null,
+      "occurrences": 1
+    },
+    {
+      "scope": "body",
+      "line": 255,
+      "rule": "undefined",
+      "acronym": "KAE",
+      "expansion": null,
+      "occurrences": 1
+    },
+    {
+      "scope": "body",
+      "line": 255,
+      "rule": "undefined",
+      "acronym": "LUT",
+      "expansion": null,
+      "occurrences": 1
+    },
+    {
+      "scope": "body",
+      "line": 255,
+      "rule": "undefined",
+      "acronym": "PAE",
+      "expansion": null,
+      "occurrences": 1
+    },
+    {
+      "scope": "body",
+      "line": 255,
+      "rule": "undefined",
+      "acronym": "QUE",
+      "expansion": null,
+      "occurrences": 1
+    },
+    {
+      "scope": "body",
+      "line": 301,
+      "rule": "undefined",
+      "acronym": "ASN921",
+      "expansion": null,
+      "occurrences": 1
+    },
+    {
+      "scope": "body",
+      "line": 329,
+      "rule": "undefined",
+      "acronym": "HBD",
+      "expansion": null,
+      "occurrences": 1
+    },
+    {
+      "scope": "body",
+      "line": 329,
+      "rule": "undefined",
+      "acronym": "MOL",
+      "expansion": null,
+      "occurrences": 1
+    },
+    {
+      "scope": "body",
+      "line": 329,
+      "rule": "undefined",
+      "acronym": "MW",
+      "expansion": null,
+      "occurrences": 1
+    },
+    {
+      "scope": "body",
+      "line": 329,
+      "rule": "undefined",
+      "acronym": "RotB",
+      "expansion": null,
+      "occurrences": 1
+    },
+    {
+      "scope": "body",
+      "line": 353,
+      "rule": "undefined",
+      "acronym": "CRISPR",
+      "expansion": null,
+      "occurrences": 2
+    },
+    {
+      "scope": "body",
+      "line": 363,
+      "rule": "undefined",
+      "acronym": "TCM",
+      "expansion": null,
+      "occurrences": 1
+    },
+    {
+      "scope": "body",
+      "line": 363,
+      "rule": "defined_again",
+      "acronym": "GEO",
+      "expansion": "Gene Expression Omnibus",
+      "occurrences": 6
+    },
+    {
+      "scope": "body",
+      "line": 383,
+      "rule": "undefined",
+      "acronym": "OpenAI",
+      "expansion": null,
+      "occurrences": 1
+    },
+    {
+      "scope": "body",
+      "line": 411,
+      "rule": "undefined",
+      "acronym": "VEGF",
+      "expansion": null,
+      "occurrences": 1
+    },
+    {
+      "scope": "body",
+      "line": 411,
+      "rule": "defined_again",
+      "acronym": "KEGG",
+      "expansion": "Kyoto Encyclopedia of Genes and Genomes",
+      "occurrences": 2
+    },
+    {
+      "scope": "body",
+      "line": 441,
+      "rule": "undefined",
+      "acronym": "CDH5",
+      "expansion": null,
+      "occurrences": 1
+    },
+    {
+      "scope": "body",
+      "line": 441,
+      "rule": "undefined",
+      "acronym": "SYNPO",
+      "expansion": null,
+      "occurrences": 1
+    },
+    {
+      "scope": "body",
+      "line": 441,
+      "rule": "undefined",
+      "acronym": "VE",
+      "expansion": null,
+      "occurrences": 2
+    },
+    {
+      "scope": "body",
+      "line": 441,
+      "rule": "undefined",
+      "acronym": "VWF",
+      "expansion": null,
+      "occurrences": 1
+    },
+    {
+      "scope": "body",
+      "line": 447,
+      "rule": "undefined",
+      "acronym": "AKT",
+      "expansion": null,
+      "occurrences": 1
+    },
+    {
+      "scope": "body",
+      "line": 447,
+      "rule": "undefined",
+      "acronym": "CCL2",
+      "expansion": null,
+      "occurrences": 1
+    },
+    {
+      "scope": "body",
+      "line": 447,
+      "rule": "undefined",
+      "acronym": "ICAM1",
+      "expansion": null,
+      "occurrences": 1
+    },
+    {
+      "scope": "body",
+      "line": 447,
+      "rule": "undefined",
+      "acronym": "IL6",
+      "expansion": null,
+      "occurrences": 1
+    },
+    {
+      "scope": "body",
+      "line": 447,
+      "rule": "undefined",
+      "acronym": "VCAM1",
+      "expansion": null,
+      "occurrences": 1
+    },
+    {
+      "scope": "body",
+      "line": 447,
+      "rule": "undefined",
+      "acronym": "pKDR",
+      "expansion": null,
+      "occurrences": 1
+    },
+    {
+      "scope": "body",
+      "line": 449,
+      "rule": "defined_again",
+      "acronym": "SPR",
+      "expansion": "surface plasmon resonance",
+      "occurrences": 2
+    }
+  ]
+}

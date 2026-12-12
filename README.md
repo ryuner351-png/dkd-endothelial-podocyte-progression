@@ -6,7 +6,7 @@ This repository contains the reproducible analysis materials for:
 
 Repository URL: https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression
 
-Archived manuscript release: https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression/releases/tag/v1.0.10
+Archived manuscript release: https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression/releases/tag/v1.0.11
 
 ## Study scope
 
@@ -52,6 +52,7 @@ The repository includes manuscript-ready SVG/PDF figures once. High-resolution T
 - MR results are exploratory: 1–3 instruments were available. The fixed-effect KDR–eGFR estimate was heterogeneous and not robust under DerSimonian–Laird random effects (P = 0.349, q = 0.585). SEMA6A–diabetic eGFR retained FDR significance only when the ABO trans instrument was included (q = 0.049; cis-only q = 0.168).
 - GSE131882 is treated as a frozen-cortex single-nucleus reference; marker-only labels are used consistently for deconvolution, direction and perturbation.
 - Communication-level perturbation did not resolve a disease difference (VEGFA–KDR exact P = 0.80).
+- Leave-target-out endothelial coupling was also unresolved (Pearson r = 0.42, P = 0.395; Spearman rho = 0.43, P = 0.417).
 - KDR co-crystal redocking recovered the 2OH4 GIG pose at 0.86 Å RMSD; luteolin, quercetin and baicalein were prioritized for wet-lab testing.
 - No docking score is treated as binding affinity, receptor modulation or efficacy.
 
@@ -79,7 +80,7 @@ The analysis scripts expect the raw public datasets under `data/` using the path
 | Fig. 4 | `Figure4_spatial_validation_v4` | `results/GSE261545_*`, `results/GSE307817_sample_metrics.csv` |
 | Fig. 5 | `Figure5_singlecell_direction_v4` | `results/GSE131882_*`, `results/GSE209781_*`, `results/GSE195460_*` |
 | Fig. 6 | `Figure6_exploratory_triangulation` | `results/D9_exploratory_MR_results.csv`, `results/TCM_three_database_target_consensus.csv` |
-| Fig. 7 | `Figure7_evidence_ladder_v5_3` | `results/D9_MR_instrument_level.csv`, `results/virtual_perturbation_*`, `results/integrated_evidence_ladder/` |
+| Fig. 7 | `Figure7_evidence_ladder_v5_3` | `results/algorithm_upgrade_v2/D9_MR_instrument_level.csv`, `results/algorithm_upgrade_v2/virtual_perturbation_*`, `results/integrated_evidence_ladder/` |
 | Fig. 8 | `Figure8_docking_prioritization_v5_3` | `results/docking/validation/`, `results/docking/seed_replicates/`, `results/docking/formula_screen/` |
 
 ## Availability boundaries

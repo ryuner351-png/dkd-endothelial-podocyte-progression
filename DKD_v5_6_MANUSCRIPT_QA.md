@@ -3,9 +3,9 @@
 ## Automated checks
 
 - Word pre-flight and numeric-integrity checks: passed.
-- Key-claim audit: 51/51 checks passed after adding leave-target-out spatial and partial-correlation checks.
+- Key-claim audit: 55/55 checks passed after adding all-non-control meta-analysis, leave-target-out module and 27-metric GSE307817 checks.
 - Reference verification: 50/50 `VERIFIED`.
-- Main PDF: 43 pages and 10 embedded figures.
+- Main PDF: 47 pages and 10 embedded figures.
 - Supplementary PDF: 4 pages.
 - Cover letter PDF: 1 page.
 - Displayed DOI strings in the main PDF: 50.
@@ -24,11 +24,15 @@
 - Table 4 and Table 6 contain the needed compound and physicochemical fields.
 - Figure 8d has strongest compounds at the top.
 - SEMA6A is described as ABO-dependent for FDR significance, not direction.
+- MR units are natural-log eGFR for eGFR outcomes and natural-log odds ratios for CKD.
+- GSE307817 is described as a slice-level Monte Carlo analysis with minimum attainable P = 1/5,001.
+- The GSE142025 all-non-control sensitivity and single-cohort effect are reported.
+- Figure 7d uses the four-gene leave-target-out module without VEGFA or KDR.
 
 ## Manual checks
 
-- Main PDF pages containing Figures 1, 3, 5, 7 and 8 and Tables 4-6 were rendered and inspected.
-- Tables 5 and 6 were widened and set to 8.0/8.5 pt so identifiers and digits are not split across lines.
+- Main PDF pages containing Figures 1-8 and Tables 4-6 were rendered and inspected.
+- Tables 5 and 6 were widened after Word generation; the final PDF was re-rendered and checked to prevent identifiers and digits from splitting across lines.
 - Supplementary and cover-letter PDFs were generated from their DOCX sources.
 
 ## Author-owned fields

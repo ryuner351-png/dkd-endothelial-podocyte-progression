@@ -59,10 +59,10 @@ ladder_rows = [
     ("Genetic", "KDR → eGFR", "Fragile", "#F1D7D5"),
     ("Genetic", "SEMA6A → diabetic eGFR", "ABO-dependent", "#F5EDD8"),
     ("Bulk", "VEGFA–KDR lower in DKD", "Heterogeneous", "#DCE8F3"),
-    ("Single-cell/nucleus", "Podocyte → endothelial", "Imprecise", "#F5EDD8"),
+    ("Single-cell /\nnucleus", "Podocyte → endothelial", "Imprecise", "#F5EDD8"),
     ("Perturbation", "Expression-restoration proxy", "Unresolved", "#F5EDD8"),
     ("Docking", "KDR ATP-site occupancy", "Structural only", "#F1D7D5"),
-    ("Wet lab", "KDR axis and compounds", "Protocol only", "#EEEEEE"),
+    ("Experimental\nvalidation", "KDR axis and compounds", "Protocol only", "#EEEEEE"),
 ]
 y_positions = np.arange(len(ladder_rows))[::-1]
 for y, (layer, finding, status, color) in zip(y_positions, ladder_rows):
@@ -77,8 +77,8 @@ for y, (layer, finding, status, color) in zip(y_positions, ladder_rows):
             linewidth=0.8,
         )
     )
-    ax_ladder.text(0.035, y, layer, fontsize=6.3, fontweight="bold", va="center")
-    ax_ladder.text(0.25, y, finding, fontsize=5.9, va="center")
+    ax_ladder.text(0.035, y, layer, fontsize=6.1, fontweight="bold", va="center")
+    ax_ladder.text(0.23, y, finding, fontsize=5.7, va="center")
     ax_ladder.text(
         0.73,
         y,
@@ -133,7 +133,7 @@ estimates = np.asarray([row["wald_ratio"] for _, row in mr_rows], dtype=float)
 errors = np.asarray([1.96 * row["wald_ratio_se"] for _, row in mr_rows], dtype=float)
 y = np.arange(len(mr_rows))[::-1]
 colors = [
-    PALETTE["red"] if "KDR–eGFR" in label else PALETTE["blue"]
+    PALETTE["green"] if "KDR–eGFR" in label else PALETTE["violet"]
     for label in labels
 ]
 for estimate, error, yi, color in zip(estimates, errors, y, colors):
@@ -195,7 +195,7 @@ ax_comm.set_ylabel("VEGFA–KDR communication score")
 ax_comm.set_ylim(0, 2.7)
 ax_comm.set_xlim(-0.45, 1.45)
 ax_comm.set_title(
-    "Expression-restoration perturbation is exploratory",
+    "Donor-level communication score is unresolved",
     loc="left",
     fontweight="bold",
     pad=11,
@@ -248,7 +248,7 @@ ax_couple.plot(
     ls="--",
 )
 ax_couple.set_xlabel("Communication score")
-ax_couple.set_ylabel("Endothelial identity module")
+ax_couple.set_ylabel("Endothelial identity module\n(leave-target-out)")
 ax_couple.legend(loc="upper left", fontsize=5.8, handlelength=1.0)
 ax_couple.set_title(
     "Donor-level coupling is not resolved",
@@ -261,7 +261,9 @@ ax_couple.text(
     0.04,
     (
         f"Pearson r = {vegfa_kdr_coupling['pearson_r']:.2f}; "
-        f"permutation P = {vegfa_kdr_coupling['pearson_permutation_p']:.3f}"
+        f"P = {vegfa_kdr_coupling['pearson_permutation_p']:.3f}\n"
+        f"Spearman ρ = {vegfa_kdr_coupling['spearman_rho']:.2f}; "
+        f"P = {vegfa_kdr_coupling['spearman_permutation_p']:.3f}"
     ),
     transform=ax_couple.transAxes,
     ha="right",
