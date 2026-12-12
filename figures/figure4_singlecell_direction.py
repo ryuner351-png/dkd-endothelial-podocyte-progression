@@ -185,9 +185,9 @@ for index, sample in enumerate(sample_order):
     )
 ax_b.set_xticks([0, 1])
 ax_b.set_xticklabels(["Control", "DKD"])
-ax_b.set_ylim(0.960, 1.003)
+ax_b.set_ylim(0.955, 1.003)
 ax_b.set_ylabel("Direction index")
-ax_b.set_title("Donor-level VEGFA direction", loc="left", fontweight="bold", pad=27)
+ax_b.set_title("Donor-level VEGFA direction", loc="left", fontweight="bold", pad=10)
 ax_b.legend(
     handles=[
         Line2D([0], [0], marker="o", ls="", color=PALETTE["blue"], label="Control, KDR"),
@@ -196,10 +196,9 @@ ax_b.legend(
         Line2D([0], [0], marker="s", ls="", color=PALETTE["red"], label="DKD, FLT1"),
     ],
     loc="lower left",
-    bbox_to_anchor=(0.0, 1.02, 1.0, 0.1),
-    mode="expand",
-    ncol=4,
-    fontsize=4.1,
+    bbox_to_anchor=(0.0, 0.0),
+    ncol=2,
+    fontsize=4.4,
     frameon=False,
     handletextpad=0.3,
     columnspacing=0.8,

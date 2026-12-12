@@ -5,7 +5,7 @@
 - Retained source: `DKD_manuscript_paper_word_format_v5_5.*` and GitHub release `v1.0.8`.
 - New source: `DKD_manuscript_paper_word_format_v5_6.md`.
 - New deliverables: matching v5.6 DOCX, PDF, supplementary tables, cover letter, figures and reference-verification reports.
-- GitHub release target: `v1.0.9`; `v1.0.8` remains unchanged.
+- GitHub release target: `v1.0.10`; `v1.0.9` remains unchanged.
 
 ## Core re-review corrections
 
@@ -15,6 +15,14 @@
 - The deconvolution reference no longer reads `cell_type_with_rescue`; NNLS now uses `cell_type_marker_only`, with marker-score immune subtyping.
 - Figure 5a now includes Fibroblast as a ninth compartment. Displayed percentages are adjusted by largest remainder so each donor column sums to 100.0%.
 - The text no longer calls the reference low-immune. The observed relative immune fraction is stated as 3.9% to 11.2%, with no claim about absolute immune prevalence.
+
+### Cell-program and spatial audit
+
+- Added the complete podocyte and endothelial program marker lists to Methods.
+- Partial correlations and GSE261545/GSE307817 marker-program direction analyses use pair-specific leave-target-out programs.
+- Added the 32-gene spatial NNLS signature and identified the six bulk markers absent from it.
+- Clarified that the primary GSE261545 spatial support score is marker-program based, whereas the distance-aware NNLS analysis is a separate sensitivity.
+- The updated GSE261545 primary support is +0.217 (95% CI +0.049 to +0.437); GSE307817 direction preference is +0.447 (95% CI +0.308 to +0.571).
 
 ### SEMA6A interpretation
 

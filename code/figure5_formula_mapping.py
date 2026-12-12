@@ -13,7 +13,7 @@ from figure_utils import PALETTE, add_panel_label, apply_style
 from audit_panel_alignment import require_matplotlib_panel_alignment
 
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(r"C:\Users\yunar\Desktop\1206\work\dkd_study_run")
 RESULTS = ROOT / "results"
 OUTPUT = Path(__file__).resolve().parent / "ExtendedData_Figure2_formula_target_mapping"
 plt.rcParams["font.family"] = "sans-serif"
@@ -127,7 +127,7 @@ ladder_rows = [
     "Direct VEGFA/KDR target",
     "VEGFR pathway overlap",
     "DKD expression change",
-    "Single-cell direction",
+    "Single-cell/nucleus direction",
     "Agonist/antagonist direction",
 ]
 ladder_cols = ["Evidence", "Boundary"]

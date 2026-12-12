@@ -317,6 +317,71 @@ def main() -> None:
             else "FAIL",
         }
     )
+    partial = pd.read_csv(RESULTS / "GSE142025_partial_correlations.csv").set_index("pair")
+    checks.append(
+        {
+            "claim": "GSE142025 leave-target-out VEGFA-KDR partial correlation",
+            "actual": partial.loc["VEGFA>KDR", "adjusted_stage_corr"],
+            "expected": -0.703356,
+            "status": "PASS"
+            if close(partial.loc["VEGFA>KDR", "adjusted_stage_corr"], -0.703356)
+            else "FAIL",
+        }
+    )
+    spatial_direction = pd.read_csv(
+        RESULTS / "GSE261545_direction_support_ci.csv"
+    ).set_index("pair")
+    spatial_row = spatial_direction.loc["VEGFA>KDR"]
+    checks.append(
+        {
+            "claim": "GSE261545 leave-target-out VEGFA-KDR spatial support",
+            "actual": [
+                spatial_row["direction_preference"],
+                spatial_row["direction_preference_bootstrap_ci_low"],
+                spatial_row["direction_preference_bootstrap_ci_high"],
+            ],
+            "expected": [0.217252, 0.048733, 0.437200],
+            "status": "PASS"
+            if all(
+                close(a, e)
+                for a, e in zip(
+                    [
+                        spatial_row["direction_preference"],
+                        spatial_row["direction_preference_bootstrap_ci_low"],
+                        spatial_row["direction_preference_bootstrap_ci_high"],
+                    ],
+                    [0.217252, 0.048733, 0.437200],
+                )
+            )
+            else "FAIL",
+        }
+    )
+    ffpe = pd.read_csv(RESULTS / "GSE307817_group_summary.csv").set_index("metric")
+    ffpe_row = ffpe.loc["VEGFA_KDR_direction_preference"]
+    checks.append(
+        {
+            "claim": "GSE307817 leave-target-out VEGFA-KDR direction preference",
+            "actual": [
+                ffpe_row["difference_dkd_minus_reference"],
+                ffpe_row["bootstrap_ci_low"],
+                ffpe_row["bootstrap_ci_high"],
+            ],
+            "expected": [0.446770, 0.307499, 0.570899],
+            "status": "PASS"
+            if all(
+                close(a, e)
+                for a, e in zip(
+                    [
+                        ffpe_row["difference_dkd_minus_reference"],
+                        ffpe_row["bootstrap_ci_low"],
+                        ffpe_row["bootstrap_ci_high"],
+                    ],
+                    [0.446770, 0.307499, 0.570899],
+                )
+            )
+            else "FAIL",
+        }
+    )
     sema_diabetes = mr_instruments[
         (mr_instruments["exposure"] == "SEMA6A")
         & (mr_instruments["outcome"] == "eGFR_diabetes")

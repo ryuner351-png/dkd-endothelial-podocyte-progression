@@ -254,7 +254,7 @@ ax_d.axvline(0, color=PALETTE["neutral"], ls="--", lw=0.8)
 ax_d.set_xlim(-1.75, 0.98)
 ax_d.set_yticks(y)
 ax_d.set_yticklabels([row[1] for row in feature_order])
-ax_d.set_xlabel("Bootstrap coefficient (95% interval)")
+ax_d.set_xlabel("Bootstrap coefficient (95% CI)")
 ax_d.set_title("Composite-score feature stability", loc="left", fontweight="bold", pad=13)
 add_panel_label(ax_d, "d")
 

@@ -303,6 +303,40 @@
       "status": "PASS"
     },
     {
+      "claim": "GSE142025 leave-target-out VEGFA-KDR partial correlation",
+      "actual": -0.7033559537836724,
+      "expected": -0.703356,
+      "status": "PASS"
+    },
+    {
+      "claim": "GSE261545 leave-target-out VEGFA-KDR spatial support",
+      "actual": [
+        0.2172518326178488,
+        0.04873258470345444,
+        0.4371999265681108
+      ],
+      "expected": [
+        0.217252,
+        0.048733,
+        0.4372
+      ],
+      "status": "PASS"
+    },
+    {
+      "claim": "GSE307817 leave-target-out VEGFA-KDR direction preference",
+      "actual": [
+        0.446770291767897,
+        0.3074992632308193,
+        0.5708991760071275
+      ],
+      "expected": [
+        0.44677,
+        0.307499,
+        0.570899
+      ],
+      "status": "PASS"
+    },
+    {
       "claim": "SEMA6A diabetic eGFR instrument directions are concordant",
       "actual": [
         -0.010384850335980451,
@@ -456,6 +490,6 @@
       "status": "PASS"
     }
   ],
-  "n_checks": 48,
+  "n_checks": 51,
   "n_fail": 0
 }

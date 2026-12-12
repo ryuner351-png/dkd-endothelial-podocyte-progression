@@ -27,4 +27,4 @@
 
 ## Release target
 
-https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression/releases/tag/v1.0.9
+https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression/releases/tag/v1.0.10

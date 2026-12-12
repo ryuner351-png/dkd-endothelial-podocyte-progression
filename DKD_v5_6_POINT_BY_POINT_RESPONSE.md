@@ -32,7 +32,7 @@ GSE131882 is restored to Single-nucleus in Table 1 and Figure 1, and the Discuss
 
 The marker-only annotation is used consistently for NNLS, direction and perturbation. Table 2's four-cohort and three-cohort immune sensitivities were regenerated from that reference.
 
-The primary GSE261545 marker-program support analysis never used GSE131882 NNLS weights, which explains why its primary spatial estimates are unchanged. The separate distance-aware NNLS sensitivity does use the GSE131882 marker-only reference and was rerun; its new VEGFA-KDR index is `0.040` (spatial-permutation FDR `0.062`; Kruskal FDR `0.018`). Methods and Results now state this distinction.
+The primary GSE261545 marker-program support analysis never used GSE131882 NNLS weights; it was rerun with pair-specific leave-target-out programs. The separate distance-aware NNLS sensitivity uses the GSE131882 marker-only reference and was also rerun; its VEGFA-KDR index is `0.040` (spatial-permutation FDR `0.062`; Kruskal FDR `0.018`). Methods and Results now state this distinction.
 
 ## 5. GSE131882 donor decimals and Figure 5a
 

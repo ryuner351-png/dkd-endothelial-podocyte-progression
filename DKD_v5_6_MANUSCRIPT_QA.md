@@ -3,9 +3,9 @@
 ## Automated checks
 
 - Word pre-flight and numeric-integrity checks: passed.
-- Key-claim audit: 48/48 checks passed after updating the marker-only rerun and analytic-variance constants.
+- Key-claim audit: 51/51 checks passed after adding leave-target-out spatial and partial-correlation checks.
 - Reference verification: 50/50 `VERIFIED`.
-- Main PDF: 42 pages and 10 embedded figures.
+- Main PDF: 43 pages and 10 embedded figures.
 - Supplementary PDF: 4 pages.
 - Cover letter PDF: 1 page.
 - Displayed DOI strings in the main PDF: 50.

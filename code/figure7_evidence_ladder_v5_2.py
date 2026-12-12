@@ -59,7 +59,7 @@ ladder_rows = [
     ("Genetic", "KDR → eGFR", "Fragile", "#F1D7D5"),
     ("Genetic", "SEMA6A → diabetic eGFR", "ABO-dependent", "#F5EDD8"),
     ("Bulk", "VEGFA–KDR lower in DKD", "Heterogeneous", "#DCE8F3"),
-    ("Single-cell", "Podocyte → endothelial", "Imprecise", "#F5EDD8"),
+    ("Single-cell/nucleus", "Podocyte → endothelial", "Imprecise", "#F5EDD8"),
     ("Perturbation", "Expression-restoration proxy", "Unresolved", "#F5EDD8"),
     ("Docking", "KDR ATP-site occupancy", "Structural only", "#F1D7D5"),
     ("Wet lab", "KDR axis and compounds", "Protocol only", "#EEEEEE"),
