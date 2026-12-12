@@ -103,42 +103,42 @@
     {
       "claim": "fraction_B_Plasma pooled effect and CI",
       "actual": [
-        1.1441332462928544,
-        0.7649795257565666,
-        1.5232869668291422
+        1.1454248869781274,
+        0.7660545944899995,
+        1.5247951794662553
       ],
       "expected": [
-        1.144133,
-        0.76498,
-        1.523287
+        1.145425,
+        0.766055,
+        1.524795
       ],
       "status": "PASS"
     },
     {
       "claim": "fraction_Myeloid pooled effect and CI",
       "actual": [
-        0.5819907296413847,
-        0.22108785923444574,
-        0.9428936000483236
+        0.5580245222657846,
+        0.1977512888118677,
+        0.9182977557197014
       ],
       "expected": [
-        0.581991,
-        0.221088,
-        0.942894
+        0.558025,
+        0.197751,
+        0.918298
       ],
       "status": "PASS"
     },
     {
       "claim": "fraction_T_NK pooled effect and CI",
       "actual": [
-        0.1444431887783325,
-        -0.28790048161621506,
-        0.5767868591728801
+        0.12388255371598855,
+        -0.31285390038022226,
+        0.5606190078121993
       ],
       "expected": [
-        0.144443,
-        -0.2879,
-        0.576787
+        0.123883,
+        -0.312854,
+        0.560619
       ],
       "status": "PASS"
     },
@@ -150,28 +150,28 @@
     },
     {
       "claim": "GSE30529 combined-score AUC",
-      "actual": 0.7875000000000001,
-      "expected": 0.7875,
+      "actual": 0.7833333333333333,
+      "expected": 0.783333,
       "status": "PASS"
     },
     {
       "claim": "GSE96804 combined-score AUC",
-      "actual": 0.8646341463414634,
-      "expected": 0.864634,
+      "actual": 0.8634146341463415,
+      "expected": 0.863415,
       "status": "PASS"
     },
     {
       "claim": "VEGFA-KDR bootstrap coefficient",
       "actual": {
-        "bootstrap_median": -1.352437219107135,
-        "bootstrap_ci_low": -1.6773106319521722,
-        "bootstrap_ci_high": -0.8930380239053265,
+        "bootstrap_median": -1.356956153300977,
+        "bootstrap_ci_low": -1.6875682524899958,
+        "bootstrap_ci_high": -0.8904678414245603,
         "same_sign_fraction": 1.0
       },
       "expected": {
-        "median": -1.352437,
-        "ci_low": -1.677311,
-        "ci_high": -0.893038
+        "median": -1.356956,
+        "ci_low": -1.687568,
+        "ci_high": -0.890468
       },
       "status": "PASS"
     },
@@ -286,11 +286,11 @@
     {
       "claim": "VEGFA-KDR communication permutation result",
       "actual": {
-        "difference": -0.18049566412527085,
+        "difference": -0.20609488391305275,
         "p": 0.8
       },
       "expected": {
-        "difference": -0.180496,
+        "difference": -0.206095,
         "p": 0.8
       },
       "status": "PASS"
@@ -298,12 +298,12 @@
     {
       "claim": "VEGFA-KDR module coupling permutation result",
       "actual": {
-        "pearson_r": 0.6277957660946581,
-        "p": 0.1745825417458254
+        "pearson_r": 0.5957451529917296,
+        "p": 0.2136786321367863
       },
       "expected": {
-        "pearson_r": 0.627796,
-        "p": 0.174583
+        "pearson_r": 0.595745,
+        "p": 0.213679
       },
       "status": "PASS"
     },

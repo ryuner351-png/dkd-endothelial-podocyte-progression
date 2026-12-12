@@ -296,7 +296,7 @@ def main() -> None:
             reference.get(gene_ids[i], gene_ids[i]) for i in row_indices
         ]
         frame = pd.DataFrame(selected, columns=available_symbols)
-        frame["cell_type"] = sample_meta["cell_type_with_rescue"].to_numpy()
+        frame["cell_type"] = sample_meta["cell_type_marker_only"].to_numpy()
         means = frame.groupby("cell_type", observed=True).mean()
         means["sample"] = sample
         means["group"] = (

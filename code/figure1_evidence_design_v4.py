@@ -35,13 +35,13 @@ datasets = [
     ("GSE307817", "Spatial", 12, "12 slices"),
     ("GSE131882", "Single-cell", 6, "3 vs 3 donors"),
     ("GSE209781", "Single-cell", 6, "3 vs 3 donors"),
-    ("GSE195460", "Single-cell", 3, "3 libraries"),
+    ("GSE195460", "Single-nucleus", 3, "3 libraries"),
     ("Sun 2018 pQTL", "Genetics", 5, "5 proteins"),
     ("CKDGen outcomes", "Genetics", 3, "3 GWAS"),
     ("TCMSP/HERB/ETCM", "Formula", 3, "3 DBs"),
 ]
-modalities = ["Bulk", "Spatial", "Single-cell", "Genetics", "Formula"]
-modality_tick_labels = ["Bulk", "Spatial", "sc/sn", "Genetics", "Formula"]
+modalities = ["Bulk", "Spatial", "Single-cell", "Single-nucleus", "Genetics", "Formula"]
+modality_tick_labels = ["Bulk", "Spatial", "scRNA", "snRNA", "Genetics", "Formula"]
 dataset_names = [row[0] for row in datasets]
 y_map = {name: len(datasets) - index - 1 for index, name in enumerate(dataset_names)}
 x_map = {name: index for index, name in enumerate(modalities)}
@@ -49,6 +49,7 @@ modality_colors = {
     "Bulk": PALETTE["blue"],
     "Spatial": PALETTE["green"],
     "Single-cell": PALETTE["violet"],
+    "Single-nucleus": PALETTE["red"],
     "Genetics": PALETTE["gold"],
     "Formula": PALETTE["red"],
 }
@@ -79,7 +80,7 @@ for dataset, modality, count, label in datasets:
         fontsize=5.7,
         color=PALETTE["neutral_dark"],
     )
-ax.set_xlim(-0.5, 4.95)
+ax.set_xlim(-0.5, 5.95)
 ax.set_ylim(-0.6, len(datasets) - 0.35)
 ax.set_xticks(range(len(modalities)))
 ax.set_xticklabels(modality_tick_labels, rotation=24, ha="right", rotation_mode="anchor")
@@ -108,7 +109,7 @@ status = {
     "GSE209781": [1, 2, 0, 2, 0, 0],
     "GSE195460": [1, 1, 0, 1, 0, 0],
     "Sun 2018 pQTL": [1, 0, 0, 0, 1, 0],
-    "CKDGen outcomes": [1, 0, 0, 0, 2, 0],
+    "CKDGen outcomes": [1, 0, 0, 0, 1, 0],
     "TCMSP/HERB/ETCM": [0, 0, 0, 0, 0, 2],
 }
 matrix = np.asarray([status[name] for name in dataset_names], dtype=float)

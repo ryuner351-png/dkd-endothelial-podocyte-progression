@@ -224,12 +224,13 @@ masked = np.ma.masked_invalid(matrix)
 image = ax_contact.imshow(
     masked.T,
     cmap="Blues_r",
-    norm=Normalize(vmin=2.2, vmax=4.0),
+    norm=Normalize(vmin=2.0, vmax=4.0),
     aspect="auto",
 )
 cax = ax_contact.inset_axes([0.60, -0.20, 0.36, 0.055])
 colorbar = fig.colorbar(image, cax=cax, orientation="horizontal")
-colorbar.set_label("Minimum distance (Å)", fontsize=5.5)
+colorbar.set_ticks([2.0, 3.0, 4.0])
+colorbar.set_label("Minimum distance (Å; ≤4.0 shown)", fontsize=5.3)
 colorbar.ax.tick_params(labelsize=5.2, length=2, pad=1)
 for row_index in range(matrix.shape[1]):
     for column_index in range(matrix.shape[0]):
@@ -238,10 +239,10 @@ for row_index in range(matrix.shape[1]):
             ax_contact.text(
                 column_index,
                 row_index,
-                "–",
+                ">4.0",
                 ha="center",
                 va="center",
-                fontsize=6,
+                fontsize=4.5,
                 color=PALETTE["neutral"],
             )
         elif polar_matrix[column_index, row_index]:
@@ -308,16 +309,16 @@ top20["label"] = top20["molecule_name"].map(
         value[:1].upper() + value[1:] if value else value,
     )
 )
-y_screen = np.arange(len(top20))
-for yi, row in top20.iterrows():
-    color = PALETTE["red"] if row["molecule_name"] in highlight else PALETTE["blue_light"]
-    ax_screen.hlines(yi, -8.0, row["affinity_kcal_mol"], color=color, lw=1.2, alpha=0.9)
+y_screen = np.arange(len(top20))[::-1]
+for yi, row in zip(y_screen, top20.itertuples()):
+    color = PALETTE["red"] if row.molecule_name in highlight else PALETTE["blue_light"]
+    ax_screen.hlines(yi, -8.0, row.affinity_kcal_mol, color=color, lw=1.2, alpha=0.9)
     ax_screen.scatter(
-        row["affinity_kcal_mol"],
+        row.affinity_kcal_mol,
         yi,
-        s=18 if row["molecule_name"] in highlight else 12,
+        s=18 if row.molecule_name in highlight else 12,
         color=color,
-        edgecolor="white" if row["molecule_name"] in highlight else "none",
+        edgecolor="white" if row.molecule_name in highlight else "none",
         linewidth=0.4,
         zorder=3,
     )

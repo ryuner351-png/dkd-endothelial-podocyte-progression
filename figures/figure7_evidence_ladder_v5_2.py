@@ -42,6 +42,9 @@ communication = pd.read_csv(
 )
 coupling = pd.read_csv(V2 / "virtual_perturbation_module_coupling.csv")
 modules = pd.read_csv(V2 / "virtual_perturbation_module_scores.csv")
+communication_tests = pd.read_csv(
+    V2 / "virtual_perturbation_communication_group_tests.csv"
+)
 
 fig, axes = plt.subplots(
     2,
@@ -159,6 +162,9 @@ add_panel_label(ax_mr, "b")
 
 # c. Communication proxy with donor points and exact donor-label permutation.
 vegfa_kdr = communication[communication["pair"] == "VEGFA>KDR"].copy()
+vegfa_kdr_test = communication_tests[
+    communication_tests["pair"] == "VEGFA>KDR"
+].iloc[0]
 group_order = ["Control", "Disease"]
 for x_position, group in enumerate(group_order):
     values = vegfa_kdr.loc[
@@ -197,7 +203,7 @@ ax_comm.set_title(
 ax_comm.text(
     0.97,
     0.96,
-    "Exact permutation P = 0.800",
+    f"Exact permutation P = {vegfa_kdr_test['exact_permutation_p']:.3f}",
     transform=ax_comm.transAxes,
     ha="right",
     va="top",
@@ -211,6 +217,7 @@ endothelial_module = modules[
     & (modules["cell_type"] == "Endothelial")
 ][["sample", "module_score"]]
 merged = vegfa_kdr.merge(endothelial_module, on="sample", how="inner")
+vegfa_kdr_coupling = coupling[coupling["pair"] == "VEGFA>KDR"].iloc[0]
 for group, color in [("Control", PALETTE["blue"]), ("Disease", PALETTE["red"])]:
     subset = merged[merged["group"] == group]
     ax_couple.scatter(
@@ -252,7 +259,10 @@ ax_couple.set_title(
 ax_couple.text(
     0.97,
     0.04,
-    "Pearson r = 0.63; permutation P = 0.175",
+    (
+        f"Pearson r = {vegfa_kdr_coupling['pearson_r']:.2f}; "
+        f"permutation P = {vegfa_kdr_coupling['pearson_permutation_p']:.3f}"
+    ),
     transform=ax_couple.transAxes,
     ha="right",
     va="bottom",

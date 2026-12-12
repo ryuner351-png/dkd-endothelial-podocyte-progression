@@ -107,7 +107,8 @@ def build_single_cell_signature() -> tuple[pd.DataFrame, pd.DataFrame]:
     if matrix.shape[0] != len(metadata):
         raise RuntimeError("Single-cell metadata mismatch")
 
-    immune_mask = metadata["cell_type_with_rescue"].to_numpy() == "Immune"
+    primary_types = metadata["cell_type_marker_only"].astype(str).to_numpy()
+    immune_mask = primary_types == "Immune"
     immune_types = np.full(len(metadata), "", dtype=object)
     if immune_mask.any():
         immune_matrix = matrix[immune_mask]
@@ -121,7 +122,7 @@ def build_single_cell_signature() -> tuple[pd.DataFrame, pd.DataFrame]:
             )
         score_frame = pd.DataFrame(immune_scores)
         immune_types[immune_mask] = score_frame.idxmax(axis=1).to_numpy()
-    cell_types = metadata["cell_type_with_rescue"].astype(str).to_numpy()
+    cell_types = primary_types.copy()
     cell_types[immune_mask] = immune_types[immune_mask]
     metadata["deconvolution_cell_type"] = cell_types
     metadata.to_csv(OUT / "GSE131882_deconvolution_cell_metadata.csv", index=False, encoding="utf-8-sig")
@@ -748,7 +749,10 @@ def main() -> None:
     }
 
     summary = {
-        "deconvolution_reference": "GSE131882 Harmony/Leiden cell types with immune subtypes",
+        "deconvolution_reference": (
+            "GSE131882 Harmony/Leiden marker-only cell types with "
+            "marker-score immune subtypes"
+        ),
         "cell_types": signature.index.tolist(),
         "shared_marker_genes": marker_genes,
         "dataset_qc": dataset_qc,

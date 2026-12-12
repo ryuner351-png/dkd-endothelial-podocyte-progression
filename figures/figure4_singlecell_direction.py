@@ -7,6 +7,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 from matplotlib.patches import Rectangle
+from matplotlib.lines import Line2D
 from pathlib import Path
 
 from figure_utils import PALETTE, add_panel_label, apply_style, forest_plot
@@ -64,6 +65,7 @@ cell_types = [
     "LoopOfHenle",
     "DistalTubule",
     "CollectingDuct",
+    "Fibroblast",
     "Immune",
     "Endothelial",
     "Mesangial",
@@ -74,6 +76,7 @@ cell_colors = [
     "#C9DEDC",
     "#E8D2E6",
     "#F0E0C8",
+    "#D8C7E8",
     "#D6D6D6",
     "#42949E",
     "#9A4D8E",
@@ -83,6 +86,21 @@ proportion = (
     composition.pivot(index="sample", columns="cell_type", values="proportion")
     .reindex(index=sample_order, columns=cell_types)
     .fillna(0)
+)
+display_units = np.floor(proportion.to_numpy(float) * 1000).astype(int)
+for row_index in range(display_units.shape[0]):
+    remainder = proportion.iloc[row_index, :].to_numpy(float) * 1000 - display_units[row_index, :]
+    difference = 1000 - int(display_units[row_index, :].sum())
+    if difference > 0:
+        order = np.argsort(-remainder)
+        display_units[row_index, order[:difference]] += 1
+    elif difference < 0:
+        order = np.argsort(remainder)
+        display_units[row_index, order[: abs(difference)]] -= 1
+displayed_proportion = pd.DataFrame(
+    display_units / 1000,
+    index=proportion.index,
+    columns=proportion.columns,
 )
 
 pair_order = [
@@ -116,7 +134,7 @@ for row_index, cell_type in enumerate(cell_types):
                 1,
                 facecolor=plt.get_cmap("YlGnBu")(
                     matplotlib.colors.Normalize(0, 0.6)(
-                        proportion.loc[sample, cell_type]
+                        displayed_proportion.loc[sample, cell_type]
                     )
                 ),
                 edgecolor="none",
@@ -125,12 +143,12 @@ for row_index, cell_type in enumerate(cell_types):
         ax_a.text(
             col_index,
             row_index,
-            f"{proportion.loc[sample, cell_type] * 100:.1f}",
+            f"{displayed_proportion.loc[sample, cell_type] * 100:.1f}",
             ha="center",
             va="center",
             fontsize=5.4,
             color="white"
-            if proportion.loc[sample, cell_type] > 0.30
+            if displayed_proportion.loc[sample, cell_type] > 0.30
             else PALETTE["neutral_dark"],
         )
 ax_a.set_xlim(-0.5, len(sample_order) - 0.5)
@@ -161,7 +179,7 @@ for index, sample in enumerate(sample_order):
         x_positions[index],
         row["VEGFA_FLT1_direction_index"],
         "s",
-        color=PALETTE["green"],
+        color=color,
         ms=3.5,
         zorder=3,
     )
@@ -170,6 +188,20 @@ ax_b.set_xticklabels(["Control", "DKD"])
 ax_b.set_ylim(0.960, 1.003)
 ax_b.set_ylabel("Direction index")
 ax_b.set_title("Donor-level VEGFA direction", loc="left", fontweight="bold", pad=10)
+ax_b.legend(
+    handles=[
+        Line2D([0], [0], marker="o", ls="", color=PALETTE["blue"], label="Control, KDR"),
+        Line2D([0], [0], marker="o", ls="", color=PALETTE["red"], label="DKD, KDR"),
+        Line2D([0], [0], marker="s", ls="", color=PALETTE["blue"], label="Control, FLT1"),
+        Line2D([0], [0], marker="s", ls="", color=PALETTE["red"], label="DKD, FLT1"),
+    ],
+    loc="upper left",
+    ncol=2,
+    fontsize=4.8,
+    frameon=False,
+    handletextpad=0.3,
+    columnspacing=0.8,
+)
 add_panel_label(ax_b, "b")
 
 rows = group_summary.set_index("direction_metric").loc[pair_order]

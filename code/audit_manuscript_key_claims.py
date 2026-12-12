@@ -103,9 +103,9 @@ def main() -> None:
         UPGRADE / "bulk_immune_disease_random_effects.csv"
     ).set_index("fraction")
     immune_expected = {
-        "fraction_B_Plasma": (1.144133, 0.764980, 1.523287),
-        "fraction_Myeloid": (0.581991, 0.221088, 0.942894),
-        "fraction_T_NK": (0.144443, -0.287900, 0.576787),
+        "fraction_B_Plasma": (1.145425, 0.766055, 1.524795),
+        "fraction_Myeloid": (0.558025, 0.197751, 0.918298),
+        "fraction_T_NK": (0.123883, -0.312854, 0.560619),
     }
     for fraction, values in immune_expected.items():
         row = immune.loc[fraction]
@@ -129,8 +129,8 @@ def main() -> None:
     ].set_index("dataset")
     auc_expected = {
         "GSE30528": 0.944444,
-        "GSE30529": 0.787500,
-        "GSE96804": 0.864634,
+        "GSE30529": 0.783333,
+        "GSE96804": 0.863415,
     }
     for dataset, expected in auc_expected.items():
         actual = combined.loc[dataset, "auc"]
@@ -149,14 +149,14 @@ def main() -> None:
             "claim": "VEGFA-KDR bootstrap coefficient",
             "actual": coefficient,
             "expected": {
-                "median": -1.352437,
-                "ci_low": -1.677311,
-                "ci_high": -0.893038,
+                "median": -1.356956,
+                "ci_low": -1.687568,
+                "ci_high": -0.890468,
             },
             "status": "PASS"
-            if close(coefficient["bootstrap_median"], -1.352437)
-            and close(coefficient["bootstrap_ci_low"], -1.677311)
-            and close(coefficient["bootstrap_ci_high"], -0.893038)
+            if close(coefficient["bootstrap_median"], -1.356956)
+            and close(coefficient["bootstrap_ci_low"], -1.687568)
+            and close(coefficient["bootstrap_ci_high"], -0.890468)
             else "FAIL",
         }
     )
@@ -318,11 +318,11 @@ def main() -> None:
                 "difference": communication_row["difference_disease_minus_control"],
                 "p": communication_row["exact_permutation_p"],
             },
-            "expected": {"difference": -0.180496, "p": 0.8},
+            "expected": {"difference": -0.206095, "p": 0.8},
             "status": "PASS"
             if close(
                 communication_row["difference_disease_minus_control"],
-                -0.180496,
+                -0.206095,
                 tolerance=1e-5,
             )
             and close(communication_row["exact_permutation_p"], 0.8)
@@ -339,10 +339,10 @@ def main() -> None:
                 "pearson_r": coupling_row["pearson_r"],
                 "p": coupling_row["pearson_permutation_p"],
             },
-            "expected": {"pearson_r": 0.627796, "p": 0.174583},
+            "expected": {"pearson_r": 0.595745, "p": 0.213679},
             "status": "PASS"
-            if close(coupling_row["pearson_r"], 0.627796)
-            and close(coupling_row["pearson_permutation_p"], 0.174583)
+            if close(coupling_row["pearson_r"], 0.595745)
+            and close(coupling_row["pearson_permutation_p"], 0.213679)
             else "FAIL",
         }
     )

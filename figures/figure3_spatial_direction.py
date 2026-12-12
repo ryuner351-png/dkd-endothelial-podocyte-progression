@@ -110,7 +110,7 @@ ax_a.set_title(
 ax_a.text(
     0.0,
     -0.28,
-    "Colours scale each row separately; printed values are untransformed.",
+    "Colors scale each row separately; printed values are untransformed.",
     transform=ax_a.transAxes,
     ha="left",
     va="top",
