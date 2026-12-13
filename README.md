@@ -6,7 +6,7 @@ This repository contains the reproducible analysis materials for:
 
 Repository URL: https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression
 
-Archived manuscript release: https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression/releases/tag/v1.0.19
+Archived manuscript release: https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression/releases/tag/v1.0.20
 
 ## Study scope
 
@@ -101,7 +101,7 @@ The analysis scripts expect the raw public datasets under `data/` using the path
 - No wet-lab experiment has been executed; the protocol is a future validation plan.
 - KDR and SEMA6A are assigned to different evidence tracks; no single global target ranking is claimed.
 - Causal, directional, communication-perturbation and compound-efficacy conclusions remain null or unresolved.
-- In-text citations use BMC/Vancouver numeric square brackets and the BioMed Central CSL style.
+- In-text citations use BMC/Vancouver numeric square brackets with NLM journal abbreviations and the BioMed Central CSL style.
 
 ## Licensing
 

@@ -170,3 +170,7 @@ The editorial replacement list was checked against the analysis output before ap
 The Abstract now reports the primary external AUCs (`0.94`, `0.83`, `0.86`) and the label-free sensitivity range (`0.75-0.92`) without conflating them. GSE142025 is described as the bulk kidney discovery cohort. FGFR3 is stated to be non-significant both nominally and after correction. Additional file 3 now reports release `v1.0.19` and expands CETSA and SPR at first use.
 
 In-text citations were converted to BMC/Vancouver numeric square brackets with the BioMed Central CSL style. Additional file 2 remains organized as Supplementary Tables S1-S9 because S6 and S7 are present and the manuscript uses S8 and S9; renumbering to S1-S3 would break existing cross-references.
+
+## 24. Final reference formatting
+
+The reference library used in v1.0.20 applies NLM journal abbreviations to all 64 journal fields. In-text citations remain numeric BMC/Vancouver square brackets. This pass does not alter any estimate, model, table value or permitted conclusion.

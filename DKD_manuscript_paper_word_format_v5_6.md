@@ -1,5 +1,5 @@
 ---
-bibliography: DKD_v5_6_references.bib
+bibliography: DKD_v5_6_references_v1_0_20.bib
 csl: biomed-central.csl
 ---
 
@@ -396,11 +396,11 @@ We provide an evidence-graded framework that separates reproducible progression 
 
 ## Data availability
 
-All primary human datasets are public GEO resources: GSE142025, GSE30528, GSE96804, GSE30529, GSE261545, GSE307817, GSE131882, GSE209781 and GSE195460. These data were accessed on 10 December 2026. GSE209781 is identified by accession because its GEO record did not provide an unambiguous peer-reviewed source citation. Sun et al. 2018 pQTL summary statistics were accessed through OpenGWAS. CKD and eGFR outcome summaries were obtained from CKDGen. TCMSP 2.3, HERB 2.0 and ETCM 2.0 records were obtained from their public query interfaces. The KDR structure (PDB: 2OH4) was obtained from the Protein Data Bank. Derived tables, priority-rule data, figure source data, docking poses, readout-calibration outputs and checksums are available at [https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression/releases/tag/v1.0.19](https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression/releases/tag/v1.0.19). Raw GEO, OpenGWAS and proprietary formula-database exports are not redistributed.
+All primary human datasets are public GEO resources: GSE142025, GSE30528, GSE96804, GSE30529, GSE261545, GSE307817, GSE131882, GSE209781 and GSE195460. These data were accessed on 10 December 2026. GSE209781 is identified by accession because its GEO record did not provide an unambiguous peer-reviewed source citation. Sun et al. 2018 pQTL summary statistics were accessed through OpenGWAS. CKD and eGFR outcome summaries were obtained from CKDGen. TCMSP 2.3, HERB 2.0 and ETCM 2.0 records were obtained from their public query interfaces. The KDR structure (PDB: 2OH4) was obtained from the Protein Data Bank. Derived tables, priority-rule data, figure source data, docking poses, readout-calibration outputs and checksums are available at [https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression/releases/tag/v1.0.20](https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression/releases/tag/v1.0.20). Raw GEO, OpenGWAS and proprietary formula-database exports are not redistributed.
 
 ## Code availability
 
-Analysis code is available at [https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression](https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression). The code covers readout calibration and decision-curve analysis, MR auditing, perturbation, priority assignment, docking and figure generation. The same snapshot is archived at [https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression/releases/tag/v1.0.19](https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression/releases/tag/v1.0.19).
+Analysis code is available at [https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression](https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression). The code covers readout calibration and decision-curve analysis, MR auditing, perturbation, priority assignment, docking and figure generation. The same snapshot is archived at [https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression/releases/tag/v1.0.20](https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression/releases/tag/v1.0.20).
 
 ## Ethics approval and consent to participate
 

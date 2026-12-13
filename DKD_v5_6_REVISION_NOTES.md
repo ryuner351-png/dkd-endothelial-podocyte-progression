@@ -2,10 +2,18 @@
 
 ## Version boundary
 
-- Prior archived release: `v1.0.18`.
-- New source: `DKD_manuscript_paper_word_format_v5_6_v1_0_19.md`.
+- Prior archived release: `v1.0.19`.
+- New source: `DKD_manuscript_paper_word_format_v5_6_v1_0_20.md`.
 - New deliverables: matching v5.6 DOCX, PDF, supplementary tables, cover letter, figures and reference-verification reports.
-- GitHub release target: `v1.0.19`; earlier releases remain unchanged.
+- GitHub release target: `v1.0.20`; earlier releases remain unchanged.
+
+## v1.0.20 final reference formatting
+
+- Converted in-text citations to BMC/Vancouver numeric square brackets with the BioMed Central CSL style.
+- Replaced all 64 journal fields in the reference library with NLM title abbreviations.
+- Moved the final reference library to `DKD_v5_6_references_v1_0_20.bib`.
+- Updated Additional file 3 to release `v1.0.20`.
+- No statistical estimate or evidence grade changed in this pass.
 
 ## v1.0.19 editorial and numerical consistency pass
 
@@ -188,6 +196,6 @@ No author identity, ethics approval, wet-lab result or Zenodo identifier was fab
 
 ## Technical-review closure for v1.0.14
 
-- Data availability and Code availability now display the complete `v1.0.19` release URLs, and the same URLs are embedded as clickable PDF hyperlinks.
+- Data availability and Code availability now display the complete `v1.0.20` release URLs, and the same URLs are embedded as clickable PDF hyperlinks.
 - The first Figure 7 body citation is now `Fig. 7a–d`. No standalone `(Fig. 7a)` or `(Fig. 7b)` appears before Fig. 6d, and the first-citation order is Fig. 5, Fig. 6a–c, Fig. 6d, Fig. 7a–d.
 - The visible URL text and PDF annotations were both checked after Word export; line wrapping in the PDF does not remove the displayed address.

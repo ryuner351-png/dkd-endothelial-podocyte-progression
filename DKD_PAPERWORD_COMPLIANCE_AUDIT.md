@@ -18,7 +18,7 @@ The audit used the supplied `paper word.docx` checklist. Later JTM-specific inst
 | Header and footer | PASS | Empty; page numbers removed |
 | Abstract emphasis | PASS | Only Background/Methods/Results/Conclusions labels are bold |
 | Keywords emphasis | PASS | Only the `Keywords:` label is bold |
-| Citation style | PASS | BMC/Vancouver numeric square brackets, generated with the BioMed Central CSL style |
+| Citation style | PASS | BMC/Vancouver numeric square brackets with NLM journal abbreviations, generated with the BioMed Central CSL style |
 | Table style | PASS | Three-line tables, with a separate header rule |
 | Figure placement | PASS | Figures embedded with captions below |
 | Technical-route file | PASS | Drawio technical-route file retained in the repository |
