@@ -2,10 +2,22 @@
 
 ## Version boundary
 
-- Prior archived release: `v1.0.16`.
-- New source: `DKD_manuscript_paper_word_format_v5_6.md`.
+- Prior archived release: `v1.0.17`.
+- New source: `DKD_manuscript_paper_word_format_v5_6_v1_0_18.md`.
 - New deliverables: matching v5.6 DOCX, PDF, supplementary tables, cover letter, figures and reference-verification reports.
-- GitHub release target: `v1.0.17`; earlier releases remain unchanged.
+- GitHub release target: `v1.0.18`; earlier releases remain unchanged.
+
+## v1.0.18 mixed-evidence synthesis
+
+- Added a consolidated evidence ledger that states the positive evidence is sufficient for a JTM Methodology framework but insufficient for a causal-target, mechanism or drug-efficacy article.
+- Retained Table 7 as the manuscript-level composite matrix of positive, null, unresolved and excluded findings.
+- Replaced the prior immune-only superiority statement with paired bootstrap differences. In GSE30529, immune minus combined was `+0.08` (95% CI `-0.15` to `+0.33`; bootstrap P `0.503`), whereas vascular minus combined was `-0.21` (`-0.40` to `-0.07`), favoring combined.
+- Added stage- or disease-status-adjusted B/plasma rank partial correlations. The leave-B/plasma-out readout partial rho was `0.49`, `0.10`, `-0.26` and `0.51` in GSE142025, GSE30528, GSE30529 and GSE96804, respectively.
+- Described directional evidence as compatible but imprecise and explicitly unable to distinguish preservation, reversal and no effect.
+- Reframed docking as assay-probe prioritization in a type II inhibitor-bound, DFG-out KDR conformation. No activation or efficacy claim is permitted.
+- Added Supplementary Tables S8 and S9 for paired AUC differences and stage-adjusted B/plasma correlations.
+- Added a separate Discussion page after the standalone Table 7 page.
+- Verified 70/70 key-claim checks, 52/52 reference checks, 52 displayed DOI strings and a 50-page main PDF.
 
 ## v1.0.17 Paperword formatting and language audit
 
@@ -18,6 +30,11 @@
 - Corrected P-value precision and rounded principal readout metrics to the checklist convention.
 - Added two direct Discussion comparisons with prior network-pharmacology and single-cohort DKD transcriptomic studies.
 - Moved the long marker-gene lists and BHD composition into Additional file 2: Tables S6–S7.
+- Added Table 7 to separate positive, null, unresolved and excluded evidence.
+- Corrected the GSE30529 immune-versus-combined comparison after paired bootstrap testing.
+- Added stage-adjusted B/plasma partial correlations, which showed substantial attenuation.
+- Reworded directional claims as compatible but imprecise.
+- Reframed docking outputs as assay probes with unresolved receptor direction.
 
 ## v1.0.16 JTM formatting and editorial positioning
 
@@ -31,7 +48,7 @@
 
 ## v1.0.16 additional-file conversion
 
-- Replaced all Extended Data naming with Additional file 1: Supplementary Figs. S1–S3, Additional file 2: Supplementary Tables S1–S7 and Additional file 3: Supplementary Protocol S1.
+- Replaced all Extended Data naming with Additional file 1: Supplementary Figs. S1–S3, Additional file 2: Supplementary Tables S1–S9 and Additional file 3: Supplementary Protocol S1.
 - Rebuilt the supplementary table file so the database consensus table is S1 and the prior tables become S2–S5.
 - Created separate Word and PDF packages for the three additional files.
 
@@ -124,8 +141,8 @@
 - Tables 4-6 were widened after Word generation. Table 5 and Table 6 were inspected at full-page resolution to prevent identifier and decimal splitting.
 ## References
 
-- Final reference set: 50 entries.
-- Crossref/DataCite verification: 50/50 `VERIFIED`.
+- Final reference set: 52 entries.
+- Crossref/DataCite verification: 52/52 `VERIFIED`.
 - DOI case is polished to publisher style for the named recent references.
 - DOI paths will be displayed in the final PDF.
 
@@ -157,6 +174,6 @@ No author identity, ethics approval, wet-lab result or Zenodo identifier was fab
 
 ## Technical-review closure for v1.0.14
 
-- Data availability and Code availability now display the complete `v1.0.14` release URLs, and the same URLs are embedded as clickable PDF hyperlinks.
+- Data availability and Code availability now display the complete `v1.0.18` release URLs, and the same URLs are embedded as clickable PDF hyperlinks.
 - The first Figure 7 body citation is now `Fig. 7a–d`. No standalone `(Fig. 7a)` or `(Fig. 7b)` appears before Fig. 6d, and the first-citation order is Fig. 5, Fig. 6a–c, Fig. 6d, Fig. 7a–d.
 - The visible URL text and PDF annotations were both checked after Word export; line wrapping in the PDF does not remove the displayed address.

@@ -27,7 +27,7 @@ The audit used the supplied `paper word.docx` checklist. Later JTM-specific inst
 | Item | Result | Evidence |
 |---|---|---|
 | Abstract structure | PASS | Background, Methods, Results and Conclusions are separated |
-| Abstract length | PASS WITH JTM OVERRIDE | 319 words; JTM permits 350 words, overriding the checklist's 250-word limit |
+| Abstract length | PASS WITH JTM OVERRIDE | 337 words; JTM permits 350 words, overriding the checklist's 250-word limit |
 | Keywords | PASS WITH JTM OVERRIDE | 8 keywords; JTM permits 3–10, overriding the checklist's maximum of 5 |
 | Sentences longer than 30 words | PASS | 0 in the main narrative after audit |
 | P-value format | PASS | No `P =` value below 0.001 and no `P ≥ 0.001` with incorrect precision |

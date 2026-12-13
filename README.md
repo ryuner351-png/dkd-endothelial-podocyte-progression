@@ -6,7 +6,7 @@ This repository contains the reproducible analysis materials for:
 
 Repository URL: https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression
 
-Archived manuscript release: https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression/releases/tag/v1.0.17
+Archived manuscript release: https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression/releases/tag/v1.0.18
 
 ## Study scope
 
@@ -17,7 +17,7 @@ The project integrates:
 - single-cell and single-nucleus directional analysis;
 - single-cell-reference deconvolution;
 - cross-cohort validation of a calibrated, cross-sectional progression-associated readout with ordinal and decision-curve analysis;
-- a JTM/BMC-compatible Additional file package (Supplementary Figs. S1–S3, Tables S1–S7 and Protocol S1);
+- a JTM/BMC-compatible Additional file package (Supplementary Figs. S1–S3, Tables S1–S9 and Protocol S1);
 - exploratory plasma-protein Mendelian randomization;
 - instrument-level MR robustness auditing;
 - communication-level virtual perturbation;
@@ -25,9 +25,10 @@ The project integrates:
 - exploratory TCMSP/HERB/ETCM formula-target annotation;
 - a pre-specified, not-yet-executed Supplementary Protocol S1 with assay order, gates and stop/go rules.
 - a hierarchical priority rule that assigns targets and compounds to evidence tracks without cross-gate weighting.
+- a composite evidence-status matrix that separates positive, null, unresolved and excluded claims.
 - a `paper word` formatted manuscript, Supplementary Materials Word file, cover letter and drawio graphical-abstract package.
 
-The main claim concerns disease progression and immune remodeling at the glomerular endothelial-podocyte interface. Genetic, communication-perturbation and docking results are prioritization layers, not causal or efficacy evidence.
+The positive claim is sufficient for a JTM Methodology framework: reproducible progression stratification, disease classification and target de-risking. It is not sufficient for a causal-target, mechanism-of-action or drug-efficacy article. Genetic, communication-perturbation and docking results are prioritization layers, not causal or efficacy evidence.
 
 ## Repository contents
 
@@ -51,7 +52,9 @@ The repository includes manuscript-ready SVG/PDF figures once. High-resolution T
 - Myeloid signal increases more modestly (g = 0.56, 0.20 to 0.92), while T/NK changes are inconsistent.
 - The five-feature progression readout reaches LOO AUC 0.97 and external rank AUCs of 0.94, 0.83 and 0.86. Its development-cohort calibration slope is 1.03 and ordinal Spearman rho is 0.82. It is cross-sectional and is not a time-to-event model.
 - External probabilities saturate on two platforms, so external performance is reported only as within-cohort rank transport.
+- Paired bootstrap analysis did not resolve immune-only versus combined discrimination. In GSE30529, immune minus combined was +0.08 (95% CI -0.15 to +0.33), whereas vascular minus combined was -0.21 (-0.40 to -0.07), favoring combined.
 - Removing B/plasma from the readout preserves its association with B/plasma in GSE142025, GSE30528 and GSE96804 but not in tubulointerstitial GSE30529.
+- Stage- or disease-status adjustment attenuates the B/plasma association, showing partial disease-severity coupling.
 - MR results are exploratory: 1–3 instruments were available. The fixed-effect KDR–eGFR estimate was heterogeneous and not robust under DerSimonian–Laird random effects (P = 0.349, q = 0.585). SEMA6A–diabetic eGFR retained FDR significance only when the ABO trans instrument was included (q = 0.049; cis-only q = 0.168).
 - GSE131882 is treated as a frozen-cortex single-nucleus reference; marker-only labels are used consistently for deconvolution, direction and perturbation.
 - Communication-level perturbation did not resolve a disease difference (VEGFA–KDR exact P = 0.80).
@@ -97,6 +100,7 @@ The analysis scripts expect the raw public datasets under `data/` using the path
 - Docking uses a single DFG-out, type II inhibitor-bound 2OH4 conformation. ATP-site occupancy cannot establish KDR activation, binding, selectivity, cellular exposure or efficacy.
 - No wet-lab experiment has been executed; the protocol is a future validation plan.
 - KDR and SEMA6A are assigned to different evidence tracks; no single global target ranking is claimed.
+- Causal, directional, communication-perturbation and compound-efficacy conclusions remain null or unresolved.
 
 ## Licensing
 

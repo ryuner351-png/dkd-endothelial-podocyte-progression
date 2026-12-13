@@ -3,15 +3,16 @@
 ## Automated checks
 
 - Word pre-flight and numeric-integrity checks: passed.
-- Key-claim audit: 64/64 checks passed, including the progression-readout calibration, ordinal, decision-curve and B/plasma checks.
+- Key-claim audit: 70/70 checks passed, including progression-readout calibration, ordinal and decision-curve checks, model-comparison bootstrap tests and stage-adjusted B/plasma checks.
 - Reference verification: 52/52 `VERIFIED`.
-- Main PDF: 51 pages and 11 embedded figures.
-- Supplementary PDF: 4 pages.
+- Main PDF: 50 pages and 11 embedded figures (8 main and 3 supplementary).
+- Additional file 2 PDF: 6 pages, containing Supplementary Tables S1-S9.
 - Cover letter PDF: 1 page.
 - Displayed DOI strings in the main PDF: 52.
 - Exact `NaN` tokens: 0.
 - Unicode replacement characters: 0.
-- Stale `v1.0.13`, `v1.0.14`, `v1.0.15` or `v1.0.16` strings in the main manuscript: 0.
+- Stale `v1.0.17` strings in the main manuscript: 0.
+- The visible release URL and clickable PDF annotation both point to `v1.0.18`.
 
 ## Re-review-specific checks
 
@@ -42,21 +43,30 @@
 - GSE142025 ordinal validation uses Spearman ρ = 0.82 and a 20,000-permutation trend test.
 - The leave-B/plasma-out analysis distinguishes glomerular B/plasma coupling from its absence in tubulointerstitial GSE30529.
 - Figure 3 and Supplementary Fig. S3 passed editable-text, 5-pt glyph-floor, panel-alignment and rendered-collision checks.
-- The Abstract is 319 words and opens with DKD progression heterogeneity and translational attrition, not network pharmacology.
+- Table 7 consolidates positive, null, unresolved and excluded evidence into one composite matrix and occupies page 36 alone. Discussion begins on page 37.
+- The Abstract is 311 words excluding the title and keywords (330 including keywords), below the JTM limit of 350. It opens with DKD progression heterogeneity and translational attrition, not network pharmacology.
 - The title and Cover Letter position the paper as a JTM **Methodology** article in the Disease Biomarkers section.
-- Extended Data terminology is absent from the main manuscript; the additional files are named Additional file 1 (Figs. S1–S3), Additional file 2 (Tables S1–S7) and Additional file 3 (Protocol S1).
+- Extended Data terminology is absent from the main manuscript; the additional files are named Additional file 1 (Figs. S1–S3), Additional file 2 (Tables S1–S9) and Additional file 3 (Protocol S1).
 - VEGFR2 is expanded at first use in the Introduction and abbreviated as KDR (VEGFR2) in Methods.
 
 ## Manual checks
 
-- Main PDF pages containing Figures 1-8 and Tables 4-6 were rendered and inspected.
+- Main PDF pages containing Figures 1-8 and Tables 4-7 were rendered and inspected.
 - Tables 5 and 6 were widened after Word generation; the final PDF was re-rendered and checked to prevent identifiers and digits from splitting across lines.
 - Supplementary and cover-letter PDFs were generated from their DOCX sources.
-- Additional file 1 is 4 pages, Additional file 2 is 5 pages and Additional file 3 is 4 pages; Additional file 3 is the wet-lab handoff and was generated from its DOCX source.
+- Additional file 1 is 4 pages, Additional file 2 is 6 pages and Additional file 3 is 4 pages; Additional file 3 is the wet-lab handoff and was generated from its DOCX source.
 - Table 6 was inspected after Word export to confirm that compound names, MOL IDs and the execution order remain readable.
+- Tables 5, 6 and 7 were inspected at full-page resolution after the final v1.0.18 Word export.
+- Table 7 is isolated on its own page and is followed by a page break before Discussion.
 - Paperword format audit: Letter page size, 1-inch margins, Times New Roman 12 pt body, 1.5 line spacing, 18 pt bold title, 14 pt bold first-level headings and no header/footer.
 - Paperword writing audit: Abstract labels are bold while body text is normal; no sentence exceeds 30 words; P-value formatting has no violations.
 
 ## Author-owned fields
 
 Author names, affiliations, CRediT, funding, journal-specific ethics wording and any Zenodo DOI remain explicit submission-time fields and must be completed by the authors.
+
+## Final artifact verification
+
+- Main Markdown, DOCX and PDF are versioned as `v1.0.18`.
+- Main PDF SHA-256: `b8d30d46f2bde18e02ed5473ebe35c35e5b1c7e6ac82be561ea2a81f64b7af96`.
+- Additional file 2 SHA-256: `5ad01723cbedd235bfddd718f480e389a93a18d588454dec926d455ec31a9950`.

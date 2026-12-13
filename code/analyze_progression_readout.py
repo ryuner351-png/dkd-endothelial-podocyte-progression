@@ -143,6 +143,46 @@ def bootstrap_spearman(
     )
 
 
+def partial_spearman_rank(
+    x: np.ndarray,
+    y: np.ndarray,
+    adjustment: np.ndarray,
+) -> float:
+    x_rank = stats.rankdata(x)
+    y_rank = stats.rankdata(y)
+    adjustment_rank = stats.rankdata(adjustment)
+    design = np.column_stack([np.ones(len(adjustment_rank)), adjustment_rank])
+    x_residual = x_rank - design @ np.linalg.lstsq(design, x_rank, rcond=None)[0]
+    y_residual = y_rank - design @ np.linalg.lstsq(design, y_rank, rcond=None)[0]
+    return float(np.corrcoef(x_residual, y_residual)[0, 1])
+
+
+def bootstrap_auc_difference(
+    outcomes: np.ndarray,
+    score_a: np.ndarray,
+    score_b: np.ndarray,
+    n_boot: int = 5000,
+) -> tuple[float, float, float, float]:
+    values = []
+    n = len(outcomes)
+    for _ in range(n_boot):
+        indices = RNG.integers(0, n, n)
+        if len(np.unique(outcomes[indices])) < 2:
+            continue
+        values.append(
+            roc_auc_score(outcomes[indices], score_a[indices])
+            - roc_auc_score(outcomes[indices], score_b[indices])
+        )
+    values = np.asarray(values)
+    point = roc_auc_score(outcomes, score_a) - roc_auc_score(outcomes, score_b)
+    lower, upper = np.quantile(values, [0.025, 0.975])
+    p_value = 2 * min(
+        (np.sum(values <= 0) + 1) / (len(values) + 1),
+        (np.sum(values >= 0) + 1) / (len(values) + 1),
+    )
+    return float(point), float(lower), float(upper), float(p_value)
+
+
 def wilson_interval(successes: int, total: int, z: float = 1.959963984540054) -> tuple[float, float]:
     if total == 0:
         return np.nan, np.nan
@@ -309,6 +349,7 @@ def main() -> None:
     calibration_outputs = []
     dca_outputs = []
     comparison_rows = []
+    comparison_scores: dict[str, dict[str, np.ndarray]] = {}
 
     for model_name, model_features in COMPARISON_MODELS.items():
         final_model = make_model().fit(
@@ -342,6 +383,35 @@ def main() -> None:
                     "probability_saturated": bool(
                         np.ptp(probability) < 1e-6
                     ),
+                }
+            )
+            comparison_scores.setdefault(dataset, {})[model_name] = decision
+
+    comparison_difference_rows = []
+    for dataset, scores in comparison_scores.items():
+        frame = features[features["dataset"] == dataset]
+        outcomes_for_comparison = (
+            frame["group"] != "Control"
+        ).astype(int).to_numpy()
+        for left, right in [
+            ("immune_deconvolution", "combined_deconvolution"),
+            ("vascular", "combined_deconvolution"),
+            ("vascular", "immune_deconvolution"),
+        ]:
+            point, lower, upper, p_value = bootstrap_auc_difference(
+                outcomes_for_comparison,
+                scores[left],
+                scores[right],
+            )
+            comparison_difference_rows.append(
+                {
+                    "dataset": dataset,
+                    "left_model": left,
+                    "right_model": right,
+                    "auc_difference": point,
+                    "ci_low": lower,
+                    "ci_high": upper,
+                    "bootstrap_p": p_value,
                 }
             )
 
@@ -515,6 +585,15 @@ def main() -> None:
                 "spearman_rho": point,
                 "ci_low": low,
                 "ci_high": high,
+                "partial_rho_adjusted_for_stage": partial_spearman_rank(
+                    frame["within_cohort_percentile"].to_numpy(float),
+                    frame["fraction_B_Plasma"].to_numpy(float),
+                    (
+                        frame["stage"].to_numpy(float)
+                        if dataset == "GSE142025"
+                        else frame["observed"].to_numpy(float)
+                    ),
+                ),
             }
         )
 
@@ -547,6 +626,12 @@ def main() -> None:
         index=False,
         encoding="utf-8-sig",
     )
+    comparison_difference = pd.DataFrame(comparison_difference_rows)
+    comparison_difference.to_csv(
+        OUT / "progression_readout_auc_differences.csv",
+        index=False,
+        encoding="utf-8-sig",
+    )
 
     model_metrics = {
         row["model"]: row
@@ -554,7 +639,7 @@ def main() -> None:
     }
     coefficient_stability = summary["risk_coefficient_bootstrap"]
     output_summary = {
-        "release": "v1.0.15",
+        "release": "v1.0.18",
         "random_seed": RANDOM_SEED,
         "outcome_definition": (
             "GSE142025 any non-control stage versus control; used for a "
@@ -569,6 +654,9 @@ def main() -> None:
             "applied to the held-out sample."
         ),
         "comparison_external_auc": comparison.to_dict(orient="records"),
+        "comparison_auc_differences": comparison_difference.to_dict(
+            orient="records"
+        ),
         "models": model_metrics,
         "B_plasma_association": b_association.to_dict(orient="records"),
         "coefficient_stability": coefficient_stability,

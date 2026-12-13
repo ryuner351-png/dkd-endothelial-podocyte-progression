@@ -139,7 +139,7 @@ The Cover Letter identifies the article type as **Methodology** and requests con
 
 ## 18. BMC/JTM additional-file conversion
 
-All Nature-style Extended Data labels were removed. Additional file 1 contains Supplementary Figs. S1–S3; Additional file 2 contains Supplementary Tables S1–S7; Additional file 3 contains Supplementary Protocol S1. The prior supplementary tables were renumbered so that the database consensus table is S1 and the remaining six tables are S2–S7.
+All Nature-style Extended Data labels were removed. Additional file 1 contains Supplementary Figs. S1–S3; Additional file 2 contains Supplementary Tables S1–S9; Additional file 3 contains Supplementary Protocol S1. The prior supplementary tables were renumbered so that the database consensus table is S1 and the remaining six tables are S2–S7.
 
 ## 19. Acronym and clinical-translation polishing
 
@@ -150,3 +150,15 @@ The Abstract no longer includes the docking RMSD. VEGFR2 is expanded in Introduc
 The manuscript was converted to US Letter with 1-inch margins. Header/footer page numbers were removed. Body text uses Times New Roman 12 pt with 1.5 spacing; the title is 18 pt bold and first-level headings are 14 pt bold. Abstract and Keywords labels are bold while their body text is normal. All tables were reapplied as three-line tables.
 
 Long sentences were reduced from 19 to 0 in the main narrative. P-value formatting violations were reduced to 0. Principal readout metrics were rounded to the checklist convention, and long gene lists and BHD composition were moved to Additional file 2: Tables S6–S7. Two direct Discussion comparisons with prior network-pharmacology and single-cohort transcriptomic studies were added.
+
+## 21. Mixed-evidence and negative-result synthesis
+
+The revision now separates framework-level positive evidence from target-level null or unresolved evidence. Table 7 summarizes positive, null, unresolved and excluded claims in one matrix. Paired bootstrap analysis replaced the prior statement that immune-only discrimination exceeded the combined model in GSE30529; that difference was not statistically resolved. B/plasma correlations were also adjusted for stage or disease status and attenuated substantially, showing partial severity confounding. Directional evidence is now described as compatible but imprecise, and docked compounds are assay probes rather than therapeutic candidates.
+
+## 22. Positive sufficiency and remaining logical boundaries
+
+We now state the evidence threshold explicitly. The study has sufficient positive evidence for a JTM Methodology article whose contribution is reproducible progression stratification and a target de-risking framework. It does not have sufficient target-level evidence for a causal VEGFA-KDR mechanism or a compound-efficacy article.
+
+The remaining boundaries are reported rather than hidden: the outcome is cross-sectional; ordinal validation is internal to GSE142025; external cohorts provide binary disease labels; B/plasma signal is stage-coupled; MR uses sparse instruments without colocalization; three-versus-three perturbation tests are low-powered; direction indices do not measure physical signalling; docking used one inhibitor-bound conformation; and no target-engagement or wet-lab efficacy result exists.
+
+Supplementary Table S8 provides all paired AUC differences. Supplementary Table S9 provides stage-adjusted B/plasma correlations. Table 7 maps each positive, null, unresolved and excluded domain to its permitted conclusion. The final Conclusion limits positive claims to progression association, disease classification and decision gating.

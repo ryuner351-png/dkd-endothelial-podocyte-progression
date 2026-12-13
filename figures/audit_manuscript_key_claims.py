@@ -290,6 +290,74 @@ def main() -> None:
             }
         )
 
+    partial_b = b_association[
+        b_association["model"].eq("leave_B_plasma_out")
+    ].set_index("dataset")
+    for dataset, expected in {
+        "GSE142025": 0.489489,
+        "GSE30528": 0.102519,
+        "GSE30529": -0.256707,
+        "GSE96804": 0.509073,
+    }.items():
+        actual = partial_b.loc[dataset, "partial_rho_adjusted_for_stage"]
+        checks.append(
+            {
+                "claim": f"{dataset} stage-adjusted B/plasma association",
+                "actual": actual,
+                "expected": expected,
+                "status": "PASS" if close(actual, expected) else "FAIL",
+            }
+        )
+
+    auc_difference = pd.DataFrame(
+        readout_summary["comparison_auc_differences"]
+    )
+    gse30529_immune_combined = auc_difference[
+        (auc_difference["dataset"] == "GSE30529")
+        & (auc_difference["left_model"] == "immune_deconvolution")
+        & (auc_difference["right_model"] == "combined_deconvolution")
+    ].iloc[0]
+    checks.append(
+        {
+            "claim": "GSE30529 immune-versus-combined AUC difference is unresolved",
+            "actual": {
+                "difference": gse30529_immune_combined["auc_difference"],
+                "ci_low": gse30529_immune_combined["ci_low"],
+                "ci_high": gse30529_immune_combined["ci_high"],
+                "p": gse30529_immune_combined["bootstrap_p"],
+            },
+            "expected": (
+                "positive point estimate, CI crossing zero and P > 0.05"
+            ),
+            "status": "PASS"
+            if gse30529_immune_combined["auc_difference"] > 0
+            and gse30529_immune_combined["ci_low"] < 0
+            and gse30529_immune_combined["ci_high"] > 0
+            and gse30529_immune_combined["bootstrap_p"] > 0.05
+            else "FAIL",
+        }
+    )
+
+    gse30529_vascular_combined = auc_difference[
+        (auc_difference["dataset"] == "GSE30529")
+        & (auc_difference["left_model"] == "vascular")
+        & (auc_difference["right_model"] == "combined_deconvolution")
+    ].iloc[0]
+    checks.append(
+        {
+            "claim": "GSE30529 combined model exceeds vascular-only",
+            "actual": gse30529_vascular_combined["auc_difference"],
+            "expected": -0.208333,
+            "status": "PASS"
+            if close(
+                gse30529_vascular_combined["auc_difference"],
+                -0.208333,
+            )
+            and gse30529_vascular_combined["ci_high"] < 0
+            else "FAIL",
+        }
+    )
+
     coefficient = immune_summary["risk_coefficient_bootstrap"]["VEGFA_KDR"]
     checks.append(
         {
