@@ -89,6 +89,8 @@ ax_a.set_xticklabels(
 )
 ax_a.set_ylim(0.30, 1.02)
 ax_a.set_ylabel("External AUC (95% CI)")
+ax_a.set_title("External model transport", loc="left", fontweight="bold", pad=12)
+ax_a.legend(loc="lower right", fontsize=5.4, handlelength=1.0)
 add_panel_label(ax_a, "a")
 
 # b. Cross-cohort immune effects and marker-score sensitivity.
@@ -115,7 +117,7 @@ ax_b.axvline(0, color=PALETTE["neutral"], ls="--", lw=0.8)
 ax_b.set_xlim(-0.6, 2.2)
 ax_b.set_yticks(y)
 ax_b.set_yticklabels([row[1] for row in immune_rows], fontsize=5.7)
-ax_b.set_xlabel("Hedges g (DKD − control)")
+ax_b.set_xlabel("Hedges' g (DKD − control)")
 ax_b.set_title("Immune remodeling", loc="left", fontweight="bold", pad=12)
 add_panel_label(ax_b, "b")
 
@@ -184,9 +186,14 @@ ax_d.text(
     0.04,
     0.96,
     (
-        f"Slope {metric['calibration_slope']:.2f}\n"
-        f"Intercept {metric['calibration_intercept']:.2f}\n"
-        f"Brier {metric['brier_score']:.2f}; ECE {metric['expected_calibration_error']:.2f}"
+        f"Slope {metric['calibration_slope']:.2f} "
+        f"({metric['calibration_slope_ci_low']:.2f}–{metric['calibration_slope_ci_high']:.2f})\n"
+        f"Intercept {metric['calibration_intercept']:.2f} "
+        f"({metric['calibration_intercept_ci_low']:.2f}–{metric['calibration_intercept_ci_high']:.2f})\n"
+        f"Brier {metric['brier_score']:.2f} "
+        f"({metric['brier_score_ci_low']:.2f}–{metric['brier_score_ci_high']:.2f}); "
+        f"ECE {metric['expected_calibration_error']:.2f} "
+        f"({metric['expected_calibration_error_ci_low']:.2f}–{metric['expected_calibration_error_ci_high']:.2f})"
     ),
     transform=ax_d.transAxes,
     ha="left",
@@ -283,6 +290,7 @@ ax_f.set_xticks(x)
 ax_f.set_xticklabels(cohorts, rotation=25, ha="right", rotation_mode="anchor")
 ax_f.set_ylim(-0.55, 1.0)
 ax_f.set_ylabel("Spearman ρ with B/plasma")
+ax_f.legend(loc="upper right", fontsize=5.2, handlelength=1.0)
 ax_f.set_title(
     "Immune-context coupling",
     loc="left",

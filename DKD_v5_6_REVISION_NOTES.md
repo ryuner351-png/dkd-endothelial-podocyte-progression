@@ -2,10 +2,25 @@
 
 ## Version boundary
 
-- Prior archived release: `v1.0.19`.
-- New source: `DKD_manuscript_paper_word_format_v5_6_v1_0_20.md`.
+- Prior archived release: `v1.0.20`.
+- New source: `DKD_manuscript_paper_word_format_v5_6_v1_0_21.md`.
 - New deliverables: matching v5.6 DOCX, PDF, supplementary tables, cover letter, figures and reference-verification reports.
-- GitHub release target: `v1.0.20`; earlier releases remain unchanged.
+- GitHub release target: `v1.0.21`; earlier releases remain unchanged.
+
+## v1.0.21 supplementary, figure and reference integrity
+
+- Reordered Additional file 2 as Table S1-S9 by first citation in the main text.
+- Reordered Additional file 1 as Fig. S1 (feature stability), Fig. S2 (database consensus) and Fig. S3 (formula-component mapping).
+- Replaced the main manuscript's embedded supplementary material with a complete Additional file manifest.
+- Added main-text citations for every Supplementary Table S1-S9.
+- Fixed six references whose actual author lists exceed six names so that they render the first six authors followed by `et al.`.
+- Made model bootstrap resampling deterministic. Main Fig. 3a and Supplementary Fig. S1b now use the same GSE30529 CI lower bound of 0.61.
+- Added 2,000-resample bootstrap CIs for calibration slope, intercept, Brier score and ECE.
+- Documented the wide calibration intervals, the 27/36 observed prevalence and the DCA treat-all zero crossing at 0.75.
+- Changed Fig. 3 panel order wording so Fig. 3a is cited before Fig. 3b, and Fig. 8c before Fig. 8d.
+- Changed Fig. 5 from directional conservation to directional compatibility and replaced the Supplementary Fig. S3d row `P→E preserved / Not reversal` with `P→E compatible / Small sample; imprecise`.
+- Corrected component, Hedges' g, spatial-localization and MR-axis unit labels in the figure scripts.
+- Added NNLS min-max non-negative mapping, top 2,000-gene TruncatedSVD input and raw feature-scale details for the logistic models.
 
 ## v1.0.20 final reference formatting
 
@@ -196,6 +211,6 @@ No author identity, ethics approval, wet-lab result or Zenodo identifier was fab
 
 ## Technical-review closure for v1.0.14
 
-- Data availability and Code availability now display the complete `v1.0.20` release URLs, and the same URLs are embedded as clickable PDF hyperlinks.
+- Data availability and Code availability now display the complete `v1.0.21` release URLs, and the same URLs are embedded as clickable PDF hyperlinks.
 - The first Figure 7 body citation is now `Fig. 7a–d`. No standalone `(Fig. 7a)` or `(Fig. 7b)` appears before Fig. 6d, and the first-citation order is Fig. 5, Fig. 6a–c, Fig. 6d, Fig. 7a–d.
 - The visible URL text and PDF annotations were both checked after Word export; line wrapping in the PDF does not remove the displayed address.

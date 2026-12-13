@@ -49,8 +49,8 @@ ax_ckd, ax_egfr, ax_dm, ax_evidence = axes.ravel()
 exposure_order = ["VEGFA", "KDR", "SEMA6A", "FGF1", "FGFR3"]
 outcome_specs = [
     (ax_ckd, "CKD", "a", "CKD (log OR; random-effects IVW)"),
-    (ax_egfr, "eGFR", "b", "eGFR (SD units; random-effects IVW)"),
-    (ax_dm, "eGFR_diabetes", "c", "Diabetic eGFR (SD units; random-effects IVW)"),
+    (ax_egfr, "eGFR", "b", "eGFR (log(eGFR); random-effects IVW)"),
+    (ax_dm, "eGFR_diabetes", "c", "Diabetic eGFR (log(eGFR); random-effects IVW)"),
 ]
 for axis, outcome, panel, xlabel in outcome_specs:
     rows = mr[mr["outcome"] == outcome].set_index("exposure").reindex(exposure_order)

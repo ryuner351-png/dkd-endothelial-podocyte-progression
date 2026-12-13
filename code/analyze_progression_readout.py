@@ -115,8 +115,9 @@ def bootstrap_auc(
 ) -> tuple[float, float]:
     values = []
     n = len(outcomes)
+    rng = np.random.default_rng(RANDOM_SEED)
     for _ in range(n_boot):
-        indices = RNG.integers(0, n, n)
+        indices = rng.integers(0, n, n)
         if len(np.unique(outcomes[indices])) < 2:
             continue
         values.append(roc_auc_score(outcomes[indices], scores[indices]))
@@ -165,8 +166,9 @@ def bootstrap_auc_difference(
 ) -> tuple[float, float, float, float]:
     values = []
     n = len(outcomes)
+    rng = np.random.default_rng(RANDOM_SEED)
     for _ in range(n_boot):
-        indices = RNG.integers(0, n, n)
+        indices = rng.integers(0, n, n)
         if len(np.unique(outcomes[indices])) < 2:
             continue
         values.append(
@@ -180,6 +182,7 @@ def bootstrap_auc_difference(
         (np.sum(values <= 0) + 1) / (len(values) + 1),
         (np.sum(values >= 0) + 1) / (len(values) + 1),
     )
+    p_value = min(1.0, float(p_value))
     return float(point), float(lower), float(upper), float(p_value)
 
 
@@ -253,6 +256,43 @@ def calibration_metrics(
         "calibration_slope_p": float(model.pvalues[1]),
         "expected_calibration_error": ece,
     }
+
+
+def bootstrap_calibration_metrics(
+    outcomes: np.ndarray,
+    probabilities: np.ndarray,
+    n_boot: int = 2000,
+) -> dict[str, float]:
+    rng = np.random.default_rng(RANDOM_SEED + 137)
+    records: dict[str, list[float]] = {
+        "brier_score": [],
+        "calibration_intercept": [],
+        "calibration_slope": [],
+        "expected_calibration_error": [],
+    }
+    n = len(outcomes)
+    for _ in range(n_boot):
+        indices = rng.integers(0, n, n)
+        if len(np.unique(outcomes[indices])) < 2:
+            continue
+        try:
+            values = calibration_metrics(outcomes[indices], probabilities[indices])
+        except Exception:
+            continue
+        for key in records:
+            value = values.get(key, np.nan)
+            if np.isfinite(value):
+                records[key].append(float(value))
+    output: dict[str, float] = {}
+    for key, values in records.items():
+        if not values:
+            output[f"{key}_ci_low"] = np.nan
+            output[f"{key}_ci_high"] = np.nan
+            continue
+        lower, upper = np.quantile(values, [0.025, 0.975])
+        output[f"{key}_ci_low"] = float(lower)
+        output[f"{key}_ci_high"] = float(upper)
+    return output
 
 
 def jonckheere_statistic(values: np.ndarray, groups: np.ndarray) -> tuple[float, float]:
@@ -451,6 +491,12 @@ def main() -> None:
                 calibrated_loo_probability,
             )
             metrics.update(calibration)
+            metrics.update(
+                bootstrap_calibration_metrics(
+                    outcomes,
+                    calibrated_loo_probability,
+                )
+            )
             calibration_bins = calibration_table(
                 outcomes,
                 calibrated_loo_probability,
@@ -639,7 +685,7 @@ def main() -> None:
     }
     coefficient_stability = summary["risk_coefficient_bootstrap"]
     output_summary = {
-        "release": "v1.0.18",
+        "release": "v1.0.21",
         "random_seed": RANDOM_SEED,
         "outcome_definition": (
             "GSE142025 any non-control stage versus control; used for a "

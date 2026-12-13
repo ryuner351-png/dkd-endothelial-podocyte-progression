@@ -174,3 +174,11 @@ In-text citations were converted to BMC/Vancouver numeric square brackets with t
 ## 24. Final reference formatting
 
 The reference library used in v1.0.20 applies NLM journal abbreviations to all 64 journal fields. In-text citations remain numeric BMC/Vancouver square brackets. This pass does not alter any estimate, model, table value or permitted conclusion.
+
+## 25. Supplementary integrity, bootstrap and figure-text reconciliation
+
+The supplementary files are now numbered by first main-text citation. Additional file 2 runs continuously as Table S1-S9: BHD composition, shared markers, donor direction indices, complete MR table, top-20 docking screen, compound tractability, database consensus, paired AUC differences and stage-adjusted B/plasma correlations. Additional file 1 runs as Fig. S1 feature stability, Fig. S2 database consensus and Fig. S3 formula-component mapping. The main Additional files section lists all nine tables, and the duplicate embedded Table S1 has been removed.
+
+Six references whose actual author lists exceed six names now show the first six authors followed by `et al.`. A deterministic bootstrap seed now gives the same GSE30529 lower confidence bound in Fig. 3a and Supplementary Fig. S1b. Calibration slope, intercept, Brier score and ECE now have 2,000-resample bootstrap intervals. The intervals are wide and are reported without suggesting clinical precision. The GSE96804 immune-versus-combined result is labelled a boundary finding because its interval nearly touches zero.
+
+Figure 5 now describes directional compatibility rather than conservation. The formula evidence ladder now shows `P→E compatible / Small sample; imprecise`. The panels cite Fig. 3a before 3b, Fig. 8c before 8d, and the methods now disclose NNLS min-max mapping, the 2,000-gene TruncatedSVD input and the unstandardized feature scale entering the logistic training folds.

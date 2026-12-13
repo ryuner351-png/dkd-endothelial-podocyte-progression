@@ -1,54 +1,32 @@
 %% Title Additional file 2: Supplementary Tables S1–S9
 
+This additional file contains the BHD component composition, shared marker genes, donor-level directional indices, complete exploratory MR table, KDR virtual-screen ranking, compound tractability rule, three-database candidate-target consensus, paired AUC differences and stage-adjusted B/plasma correlations.
 
+Tables are numbered in the order of first citation in the main manuscript.
 
-This additional file contains the cross-database candidate-target consensus, complete exploratory MR table, donor-level directional indices, KDR formula virtual-screen ranking and compound priority-rule data.
+%% Table Caption **Supplementary Table S1.** Composition of Buyang Huanwu Decoction
 
-%% Table Caption **Supplementary Table S1.** Three-database candidate-target consensus
+| Pinyin name | Botanical or zoological name | Medicinal part | TCMSP record |
+|---|---|---|---|
+| Huangqi | *Astragalus membranaceus* (Fisch.) Bunge | Root | Yes |
+| Danggui | *Angelica sinensis* (Oliv.) Diels | Root | Yes |
+| Chishao | *Paeonia lactiflora* Pall. | Root | Yes |
+| Chuanxiong | *Ligusticum chuanxiong* Hort. | Rhizome | Yes |
+| Taoren | *Prunus persica* (L.) Batsch | Seed | Yes |
+| Honghua | *Carthamus tinctorius* L. | Flower | Yes |
+| Dilong | *Pheretima aspergillum* (E. Perrier) | Dried body | No |
 
-| Gene | TCMSP | HERB | ETCM | Databases | SwissTarget |
-|----------------|----------------|----------------|----------------|----------------|----------------|
-| *VEGFA* | Yes | Yes | Yes | 3 | 5 |
-| *KDR* | Yes | — | Yes | 2 | 44 |
-| *TGFB1* | Yes | Yes | — | 2 | 0 |
-| *FGF1* | — | — | Yes | 1 | 1 |
-| *FLT1* | — | — | Yes | 1 | 8 |
-| *NOS3* | — | Yes | — | 1 | 0 |
-| *EDN1* | — | — | — | 0 | 0 |
-| *EDNRA* | — | — | — | 0 | 13 |
-| *FGFR3* | — | — | — | 0 | 2 |
-| *PLXNA2* | — | — | — | 0 | 0 |
-| *SEMA6A* | — | — | — | 0 | 0 |
+%% Table Note BHD was treated as a seven-component Tongluo benchmark. Dilong had no TCMSP entry and was not imputed.
 
-%% Table Note *FGF1* has a single ETCM annotation and no cross-database consensus or structural support. SwissTargetPrediction is a separate computational prediction layer and is not counted as database evidence.
+%% Table Caption **Supplementary Table S2.** Shared marker genes for deconvolution and spatial sensitivity
 
+| Gene set | Count | Genes |
+|---|---:|---|
+| Bulk NNLS shared markers | 38 | ACTA2, AQP2, CD14, CD3E, COL1A1, COL3A1, CUBN, DCN, EGF, EGFL7, EMCN, FLT1, GNLY, GPX3, ITGA8, JCHAIN, KDR, KLRD1, KRT7, LRP2, LUM, LYZ, MS4A1, NKG7, NPHS1, NPHS2, PDGFRB, PECAM1, PLA2R1, PODXL, PTPRC, SCNN1G, SLC12A1, SLC12A3, SLC34A1, TAGLN, UMOD, WT1 |
+| Spatial distance-aware signature | 32 | ACTA2, AQP2, COL1A1, COL3A1, CUBN, DCN, EGF, EGFL7, EMCN, FLT1, GPX3, ITGA8, KDR, KRT7, LRP2, LUM, LYZ, MS4A1, NPHS1, NPHS2, PDGFRB, PECAM1, PLA2R1, PODXL, PTPRC, SCNN1G, SLC12A1, SLC12A3, SLC34A1, TAGLN, UMOD, WT1 |
+| Bulk markers absent from spatial signature | 6 | CD14, CD3E, GNLY, JCHAIN, KLRD1, NKG7 |
 
-
-%% Table Caption **Supplementary Table S2.** Complete exploratory plasma-protein MR estimates
-
-| Exposure | Outcome | IVs | Method | Beta | CI low | CI high | P | BH q | I² |
-|----------------|----------------|----------------|----------------|----------------|----------------|----------------|----------------|----------------|----------------|
-| FGF1 | CKD | 2 | RE IVW (DL) | 0.0223 | -0.0584 | 0.103 | 0.589 | 0.736 | 0 |
-| FGFR3 | CKD | 2 | RE IVW (DL) | 0.0437 | -0.0481 | 0.135 | 0.351 | 0.585 | 0 |
-| KDR | CKD | 2 | RE IVW (DL) | 0.00102 | -0.065 | 0.067 | 0.976 | 0.976 | 0.775 |
-| SEMA6A | CKD | 3 | RE IVW (DL) | 0.0501 | 0.00767 | 0.0925 | 0.021 | 0.103 | 0 |
-| VEGFA | CKD | 1 | Wald ratio | -0.000953 | -0.0392 | 0.0373 | 0.961 | 0.976 | — |
-| FGF1 | eGFR | 2 | RE IVW (DL) | -0.0019 | -0.00623 | 0.00244 | 0.392 | 0.587 | 0.346 |
-| FGFR3 | eGFR | 1 | Wald ratio | -0.00345 | -0.00827 | 0.00138 | 0.162 | 0.456 | — |
-| KDR | eGFR | 2 | RE IVW (DL) | -0.00161 | -0.00498 | 0.00176 | 0.349 | 0.585 | 0.883 |
-| SEMA6A | eGFR | 2 | RE IVW (DL) | -0.00121 | -0.0051 | 0.00267 | 0.540 | 0.736 | 0.777 |
-| VEGFA | eGFR | 1 | Wald ratio | 0.000714 | -0.000686 | 0.00211 | 0.317 | 0.585 | — |
-| FGF1 | eGFR_diabetes | 1 | Wald ratio | -0.0171 | -0.0296 | -0.00452 | 0.008 | 0.057 | — |
-| FGFR3 | eGFR_diabetes | 1 | Wald ratio | 0.00295 | -0.0115 | 0.0174 | 0.689 | 0.795 | — |
-| KDR | eGFR_diabetes | 1 | Wald ratio | -0.00275 | -0.00612 | 0.000619 | 0.110 | 0.411 | — |
-| SEMA6A | eGFR_diabetes | 2 | RE IVW (DL) | -0.00763 | -0.0127 | -0.00255 | 0.003 | 0.049 | 0 |
-| VEGFA | eGFR_diabetes | 1 | Wald ratio | -0.00286 | -0.00706 | 0.00134 | 0.182 | 0.456 | — |
-
-
-
-%% Table Note IVs, genetic instruments; IVW, inverse-variance weighting; DL, DerSimonian–Laird; CI, confidence interval. Two or more instruments use DL random-effects IVW, and single instruments use the Wald ratio. I² is not defined for one instrument. P values use three decimals except values below 0.001.
-
-
+%% Table Note Gene symbols follow HGNC nomenclature. The bulk and spatial reference sets were fixed before sensitivity analysis.
 
 %% Table Caption **Supplementary Table S3.** Donor-level directional indices
 
@@ -80,9 +58,31 @@ This additional file contains the cross-database candidate-target consensus, com
 
 %% Table Note Direction indices compare sender-to-receiver with reverse-direction compatibility. GSE195460 contains one control and two DKD libraries.
 
+%% Table Caption **Supplementary Table S4.** Complete exploratory plasma-protein MR estimates
+
+| Exposure | Outcome | IVs | Method | Beta | CI low | CI high | P | BH q | I² |
+|----------------|----------------|----------------|----------------|----------------|----------------|----------------|----------------|----------------|----------------|
+| FGF1 | CKD | 2 | RE IVW (DL) | 0.0223 | -0.0584 | 0.103 | 0.589 | 0.736 | 0 |
+| FGFR3 | CKD | 2 | RE IVW (DL) | 0.0437 | -0.0481 | 0.135 | 0.351 | 0.585 | 0 |
+| KDR | CKD | 2 | RE IVW (DL) | 0.00102 | -0.065 | 0.067 | 0.976 | 0.976 | 0.775 |
+| SEMA6A | CKD | 3 | RE IVW (DL) | 0.0501 | 0.00767 | 0.0925 | 0.021 | 0.103 | 0 |
+| VEGFA | CKD | 1 | Wald ratio | -0.000953 | -0.0392 | 0.0373 | 0.961 | 0.976 | — |
+| FGF1 | eGFR | 2 | RE IVW (DL) | -0.0019 | -0.00623 | 0.00244 | 0.392 | 0.587 | 0.346 |
+| FGFR3 | eGFR | 1 | Wald ratio | -0.00345 | -0.00827 | 0.00138 | 0.162 | 0.456 | — |
+| KDR | eGFR | 2 | RE IVW (DL) | -0.00161 | -0.00498 | 0.00176 | 0.349 | 0.585 | 0.883 |
+| SEMA6A | eGFR | 2 | RE IVW (DL) | -0.00121 | -0.0051 | 0.00267 | 0.540 | 0.736 | 0.777 |
+| VEGFA | eGFR | 1 | Wald ratio | 0.000714 | -0.000686 | 0.00211 | 0.317 | 0.585 | — |
+| FGF1 | eGFR_diabetes | 1 | Wald ratio | -0.0171 | -0.0296 | -0.00452 | 0.008 | 0.057 | — |
+| FGFR3 | eGFR_diabetes | 1 | Wald ratio | 0.00295 | -0.0115 | 0.0174 | 0.689 | 0.795 | — |
+| KDR | eGFR_diabetes | 1 | Wald ratio | -0.00275 | -0.00612 | 0.000619 | 0.110 | 0.411 | — |
+| SEMA6A | eGFR_diabetes | 2 | RE IVW (DL) | -0.00763 | -0.0127 | -0.00255 | 0.003 | 0.049 | 0 |
+| VEGFA | eGFR_diabetes | 1 | Wald ratio | -0.00286 | -0.00706 | 0.00134 | 0.182 | 0.456 | — |
 
 
-%% Table Caption **Supplementary Table S4.** Top 20 KDR formula components from the quick virtual screen
+
+%% Table Note IVs, genetic instruments; IVW, inverse-variance weighting; DL, DerSimonian–Laird; CI, confidence interval. Two or more instruments use DL random-effects IVW, and single instruments use the Wald ratio. I² is not defined for one instrument. P values use three decimals except values below 0.001.
+
+%% Table Caption **Supplementary Table S5.** Top 20 KDR formula components from the quick virtual screen
 
 | MOL_ID | Compound | Vina best | Vina second | Herbs | OB | DL |
 |----------------|----------------|----------------|----------------|----------------|----------------|----------------|
@@ -111,9 +111,7 @@ This additional file contains the cross-database candidate-target consensus, com
 
 %% Table Note Vina values are search scores in kcal/mol. OB, oral bioavailability; DL, drug-likeness.
 
-
-
-%% Table Caption **Supplementary Table S5.** Compound tractability and assay-priority rule
+%% Table Caption **Supplementary Table S6.** Compound tractability and assay-priority rule
 
 | Compound | Vina mean | Seed SD | MW | TPSA | HBD | RotB | CYS917 polar | Assigned use |
 |----------------|----------------|----------------|----------------|----------------|----------------|----------------|----------------|----------------|
@@ -128,45 +126,39 @@ This additional file contains the cross-database candidate-target consensus, com
 
 %% Table Note MW, molecular weight; TPSA, topological polar surface area; HBD, hydrogen-bond donors; RotB, rotatable bonds. TPSA and rotatable-bond counts provide a provisional assay-tractability check.
 
-%% Table Caption **Supplementary Table S6.** Shared marker genes for deconvolution and spatial sensitivity
+%% Table Caption **Supplementary Table S7.** Three-database candidate-target consensus
 
-| Gene set | Count | Genes |
-|---|---:|---|
-| Bulk NNLS shared markers | 38 | ACTA2, AQP2, CD14, CD3E, COL1A1, COL3A1, CUBN, DCN, EGF, EGFL7, EMCN, FLT1, GNLY, GPX3, ITGA8, JCHAIN, KDR, KLRD1, KRT7, LRP2, LUM, LYZ, MS4A1, NKG7, NPHS1, NPHS2, PDGFRB, PECAM1, PLA2R1, PODXL, PTPRC, SCNN1G, SLC12A1, SLC12A3, SLC34A1, TAGLN, UMOD, WT1 |
-| Spatial distance-aware signature | 32 | ACTA2, AQP2, COL1A1, COL3A1, CUBN, DCN, EGF, EGFL7, EMCN, FLT1, GPX3, ITGA8, KDR, KRT7, LRP2, LUM, LYZ, MS4A1, NPHS1, NPHS2, PDGFRB, PECAM1, PLA2R1, PODXL, PTPRC, SCNN1G, SLC12A1, SLC12A3, SLC34A1, TAGLN, UMOD, WT1 |
-| Bulk markers absent from spatial signature | 6 | CD14, CD3E, GNLY, JCHAIN, KLRD1, NKG7 |
+| Gene | TCMSP | HERB | ETCM | Databases | SwissTarget |
+|----------------|----------------|----------------|----------------|----------------|----------------|
+| *VEGFA* | Yes | Yes | Yes | 3 | 5 |
+| *KDR* | Yes | — | Yes | 2 | 44 |
+| *TGFB1* | Yes | Yes | — | 2 | 0 |
+| *FGF1* | — | — | Yes | 1 | 1 |
+| *FLT1* | — | — | Yes | 1 | 8 |
+| *NOS3* | — | Yes | — | 1 | 0 |
+| *EDN1* | — | — | — | 0 | 0 |
+| *EDNRA* | — | — | — | 0 | 13 |
+| *FGFR3* | — | — | — | 0 | 2 |
+| *PLXNA2* | — | — | — | 0 | 0 |
+| *SEMA6A* | — | — | — | 0 | 0 |
 
-%% Table Note Gene symbols follow HGNC nomenclature. The bulk and spatial reference sets were fixed before sensitivity analysis.
-
-%% Table Caption **Supplementary Table S7.** Composition of Buyang Huanwu Decoction
-
-| Pinyin name | Botanical or zoological name | Medicinal part | TCMSP record |
-|---|---|---|---|
-| Huangqi | *Astragalus membranaceus* (Fisch.) Bunge | Root | Yes |
-| Danggui | *Angelica sinensis* (Oliv.) Diels | Root | Yes |
-| Chishao | *Paeonia lactiflora* Pall. | Root | Yes |
-| Chuanxiong | *Ligusticum chuanxiong* Hort. | Rhizome | Yes |
-| Taoren | *Prunus persica* (L.) Batsch | Seed | Yes |
-| Honghua | *Carthamus tinctorius* L. | Flower | Yes |
-| Dilong | *Pheretima aspergillum* (E. Perrier) | Dried body | No |
-
-%% Table Note BHD was treated as a seven-component Tongluo benchmark. Dilong had no TCMSP entry and was not imputed.
+%% Table Note *FGF1* has a single ETCM annotation and no cross-database consensus or structural support. SwissTargetPrediction is a separate computational prediction layer and is not counted as database evidence.
 
 %% Table Caption **Supplementary Table S8.** Paired bootstrap differences in external AUC
 
 | Dataset | Comparison | ΔAUC | 95% CI low | 95% CI high | Bootstrap P |
 |---|---|---:|---:|---:|---:|
-| GSE30528 | Immune minus combined | −0.11 | −0.39 | 0.10 | 0.432 |
-| GSE30528 | Vascular minus combined | 0.00 | −0.03 | 0.03 | 1.000 |
-| GSE30528 | Vascular minus immune | 0.11 | −0.13 | 0.40 | 0.446 |
-| GSE30529 | Immune minus combined | 0.08 | −0.15 | 0.33 | 0.503 |
-| GSE30529 | Vascular minus combined | −0.21 | −0.40 | −0.07 | <0.001 |
-| GSE30529 | Vascular minus immune | −0.29 | −0.59 | 0.02 | 0.066 |
-| GSE96804 | Immune minus combined | −0.12 | −0.25 | 0.00 | 0.056 |
-| GSE96804 | Vascular minus combined | 0.00 | −0.03 | 0.03 | 1.000 |
-| GSE96804 | Vascular minus immune | 0.12 | −0.02 | 0.26 | 0.084 |
+| GSE30528 | Immune minus combined | −0.111 | −0.385 | 0.114 | 0.441 |
+| GSE30528 | Vascular minus combined | 0.000 | −0.036 | 0.035 | 1.000 |
+| GSE30528 | Vascular minus immune | 0.111 | −0.123 | 0.393 | 0.443 |
+| GSE30529 | Immune minus combined | 0.083 | −0.140 | 0.316 | 0.506 |
+| GSE30529 | Vascular minus combined | −0.208 | −0.397 | −0.071 | 0.002 |
+| GSE30529 | Vascular minus immune | −0.292 | −0.590 | 0.017 | 0.068 |
+| GSE96804 | Immune minus combined | −0.118 | −0.247 | −0.001 | 0.049 |
+| GSE96804 | Vascular minus combined | 0.000 | −0.029 | 0.034 | 0.998 |
+| GSE96804 | Vascular minus immune | 0.118 | −0.012 | 0.256 | 0.078 |
 
-%% Table Note Differences use paired within-sample bootstrap resampling with 5,000 replicates. Positive differences favor the left model.
+%% Table Note Differences use paired within-sample bootstrap resampling with 5,000 deterministic replicates. Positive differences favor the left model. The GSE96804 immune-versus-combined interval nearly touches zero and is treated as a boundary result.
 
 %% Table Caption **Supplementary Table S9.** Stage-adjusted association with B/plasma
 

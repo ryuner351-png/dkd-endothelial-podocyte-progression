@@ -93,16 +93,16 @@ add_panel_label(ax, "a", x=0, y=1.01, x_offset_pt=-12, y_offset_pt=5)
 capabilities = [
     "Disease /\nprogression",
     "Immune\nstate",
-    "Spatial\nlocal",
+    "Spatial\nlocalization",
     "Direction",
     "MR\nsupport",
     "Formula",
 ]
 status = {
-    "GSE142025": [2, 2, 0, 0, 0, 0],
-    "GSE30528": [1, 2, 0, 0, 0, 0],
-    "GSE96804": [1, 2, 0, 0, 0, 0],
-    "GSE30529": [1, 2, 0, 0, 0, 0],
+    "GSE142025": [2, 1, 0, 0, 0, 0],
+    "GSE30528": [1, 1, 0, 0, 0, 0],
+    "GSE96804": [1, 1, 0, 0, 0, 0],
+    "GSE30529": [1, 1, 0, 0, 0, 0],
     "GSE261545": [1, 1, 2, 1, 0, 0],
     "GSE307817": [1, 1, 1, 1, 0, 0],
     "GSE131882": [1, 2, 0, 2, 0, 0],

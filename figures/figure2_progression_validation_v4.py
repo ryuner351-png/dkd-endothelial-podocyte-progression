@@ -115,10 +115,10 @@ for axis, dataset, panel, title in [
     estimates = np.asarray([rows.loc[pair, "hedges_g"] for pair in pairs], float)
     low = np.asarray([rows.loc[pair, "bootstrap_ci_low"] for pair in pairs], float)
     high = np.asarray([rows.loc[pair, "bootstrap_ci_high"] for pair in pairs], float)
-    forest_plot(axis, labels, estimates, low, high, "Hedges g (DKD − control)")
+    forest_plot(axis, labels, estimates, low, high, "Hedges' g (DKD − control)")
     axis.set_title(title, loc="left", fontweight="bold", pad=11)
     add_panel_label(axis, panel)
-    axis.set_xlabel("Hedges g (DKD − control)")
+    axis.set_xlabel("Hedges' g (DKD − control)")
 
 # d. Compartment-complementary tubulointerstitial cohort.
 tubular_rows = external[external["dataset"] == "GSE30529"].set_index("metric")
@@ -137,7 +137,7 @@ forest_plot(
     estimates,
     lows,
     highs,
-    "Hedges g (DKD − control)",
+    "Hedges' g (DKD − control)",
 )
 ax_30529.set_title("GSE30529 (tubulointerstitial)", loc="left", fontweight="bold", pad=11)
 add_panel_label(ax_30529, "d")

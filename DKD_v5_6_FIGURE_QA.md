@@ -10,7 +10,13 @@
 - Figure 7: text collisions are removed, target-pair colors are teal/violet, and panel d plots the actual per-donor pair-specific four-gene leave-target-out module excluding VEGFA and KDR.
 - Figure 7 is first cited as the unified `Fig. 7a–d` after Fig. 6d. Premature standalone citations of Fig. 7a and Fig. 7b were removed.
 - Figure 8: restores strongest-to-weakest ordering and a 2.0-4.0 Å threshold-aware contact map with an explicit `>4.0` handling path.
-- Supplementary Fig. S3: built from 500 bootstrap coefficient fits and five-feature versus leave-B/plasma-out external discrimination.
+- Supplementary Fig. S1: built from 500 bootstrap coefficient fits and five-feature versus leave-B/plasma-out external discrimination.
+- v1.0.21 rerendered Fig. 1, Fig. 2, Fig. 3, Fig. 5, Fig. 7 and Supplementary Figs. S1–S3.
+- Fig. 3a and Supplementary Fig. S1b now use deterministic bootstrap resampling and the same GSE30529 CI.
+- Calibration panel d now reports bootstrap intervals for slope, intercept, Brier score and ECE.
+- Fig. 5 is titled as directional compatibility, not conservation.
+- The formula evidence ladder now reports `P→E compatible / Small sample; imprecise`.
+- Bulk resources are marked partial for immune state; `Spatial local` was renamed `Spatial localization`.
 
 ## File integrity
 
@@ -22,8 +28,8 @@
 - Figure 3 static preflight: 21 PASS, 0 FAIL.
 - Figure 3 rendered collision audit: 0 FAIL, 0 WARN.
 - Figure 3 minimum rendered glyph size: 5.7 pt.
-- Supplementary Fig. S3 static preflight: 21 PASS, 0 FAIL.
-- Supplementary Fig. S3 rendered collision audit: 0 FAIL, 0 WARN.
+- Supplementary Fig. S1 static preflight: 21 PASS, 0 FAIL.
+- Supplementary Fig. S1 rendered collision audit: 0 FAIL, 0 WARN.
 
 ## Claim boundary
 
