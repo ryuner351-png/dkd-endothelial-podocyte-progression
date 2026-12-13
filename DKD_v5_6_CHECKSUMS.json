@@ -1,22 +1,22 @@
 {
-  "release": "v1.0.18",
-  "generated_at": "2026-12-13T20:07:00+08:00",
+  "release": "v1.0.19",
+  "generated_at": "2026-12-13T20:29:30+08:00",
   "algorithm": "SHA-256",
   "files": [
     {
-      "file": "DKD_manuscript_paper_word_format_v5_6_v1_0_18.docx",
-      "bytes": 2112204,
-      "sha256": "0ef03e3c02face5e992298a283a56c8bb3c325880c02819627b7a70d68397d9f"
+      "file": "DKD_manuscript_paper_word_format_v5_6_v1_0_19.docx",
+      "bytes": 2113065,
+      "sha256": "03c87a85720cb1fc6bd00e80c7391bf79cca24993635a071f5ba82dba55e807e"
     },
     {
-      "file": "DKD_manuscript_paper_word_format_v5_6_v1_0_18.pdf",
-      "bytes": 1889072,
-      "sha256": "b8d30d46f2bde18e02ed5473ebe35c35e5b1c7e6ac82be561ea2a81f64b7af96"
+      "file": "DKD_manuscript_paper_word_format_v5_6_v1_0_19.pdf",
+      "bytes": 1877515,
+      "sha256": "456263930252266681e12f467b7e31c760b70cd76ac1c74a1863717365553845"
     },
     {
-      "file": "DKD_manuscript_paper_word_format_v5_6_v1_0_18.md",
-      "bytes": 100413,
-      "sha256": "5491770a3f87c8d00b4363d67e1401c08305c822a4fcb5dda5f11a31df3e948c"
+      "file": "DKD_manuscript_paper_word_format_v5_6_v1_0_19.md",
+      "bytes": 102011,
+      "sha256": "95f082d5ee3b3ef8f5b5af0457241a224414bc2a7cd39ce24abcb63f22d64d4e"
     },
     {
       "file": "DKD_cover_letter_v5_6.docx",
@@ -50,38 +50,38 @@
     },
     {
       "file": "DKD_Additional_file_3_Supplementary_Protocol_S1.docx",
-      "bytes": 12819,
-      "sha256": "83c35ca1de7c4cb885df14092969646ecae2a476508c7767854ccde5cba0c7ff"
+      "bytes": 25061,
+      "sha256": "47ae03b3ad7e20c41fd78acaf0398b636e995c125b3c4142bf83b420e9cd2d79"
     },
     {
       "file": "DKD_Additional_file_3_Supplementary_Protocol_S1.pdf",
-      "bytes": 135045,
-      "sha256": "4b8fadc93b7189a53cefd02b2c45b7d770a8fa97b6060cd6ca7af427207b1be1"
+      "bytes": 137858,
+      "sha256": "0ce89a76fa363040646a0b43adc80f968d2e8ed2dc88fb36f634fa41d4ba7b68"
     },
     {
-      "file": "DKD_v5_6_editable_svgs_v1_0_18.zip",
+      "file": "DKD_v5_6_editable_svgs_v1_0_19.zip",
       "bytes": 2583964,
       "sha256": "2ea18c77ac41ea9bfde300921342fc0fd21301604cb3b5d0ae8e509cbf0bf677"
     },
     {
-      "file": "DKD_v1_0_18_pdf_contact_sheet.png",
-      "bytes": 2062596,
-      "sha256": "7167b2ac488e55c2c0da8c17dbe036fd05d4106864ae0ca548d3260e83b8bedc"
+      "file": "DKD_v1_0_19_pdf_contact_sheet.png",
+      "bytes": 2118283,
+      "sha256": "9ebeb707cb4a522ad695cc4d78b6425f6b51e778b35f0a4c18320e30cbafc29a"
     },
     {
       "file": "DKD_v5_6_MANUSCRIPT_QA.md",
-      "bytes": 5936,
-      "sha256": "79702c2becf847f445dc807ba8eb7d0b16ea9d7e14d20c6c604a7c5d1c67499e"
+      "bytes": 6306,
+      "sha256": "b1e90b468b53e6e0fd8a89c4f404c86d8bcdbb530e7f57da8ffecc97c928ea14"
     },
     {
-      "file": "DKD_EVIDENCE_LOGIC_AUDIT_v1_0_18.md",
-      "bytes": 6846,
-      "sha256": "ebab9e1595bd5fe1f2a1e9bf5d6bb4dfa0b21591c4764d61fbc75de51c6e40cc"
+      "file": "DKD_EVIDENCE_LOGIC_AUDIT_v1_0_19.md",
+      "bytes": 7727,
+      "sha256": "cd19a6ffffd475a5da9608df18de52daa54e0484ce37ce5082caeae9d0a29922"
     },
     {
       "file": "DKD_PAPERWORD_COMPLIANCE_AUDIT.md",
-      "bytes": 3029,
-      "sha256": "fea8e7891d4535793977e275831fe9c7c2648416853a442b1307e0ab1f52bcb6"
+      "bytes": 3140,
+      "sha256": "11475b4caca294bf1ecd336567c1f1b3bb3814abadf50008b8a9eb7490d52203"
     },
     {
       "file": "DKD_v5_6_FIGURE_QA.md",
@@ -90,23 +90,23 @@
     },
     {
       "file": "DKD_v5_6_POINT_BY_POINT_RESPONSE.md",
-      "bytes": 15613,
-      "sha256": "93f7490f759b2a9743d216664fb04bb1d887f48d3466bfac4634f0b82b069645"
+      "bytes": 16668,
+      "sha256": "9c285ec98e73c5b166c294ce28813b92341ee80531ac9c98ba8001e5bbb1ff07"
     },
     {
       "file": "DKD_v5_6_REVISION_NOTES.md",
-      "bytes": 14630,
-      "sha256": "dd49f13befaadb2c0e9417f293c03f4e4cf7e37c13abb290166e4839014a1c83"
+      "bytes": 16116,
+      "sha256": "79d07ecb99fb4e2f9fbce18448d6c0f96014c52247f095fc83ff8dce5bfbd850"
     },
     {
-      "file": "DKD_v1_0_18_RELEASE_NOTES.md",
-      "bytes": 3166,
-      "sha256": "7767bcec57e67c866eeadf3f1942323ac833af83ed33d345079d350a11eb6774"
+      "file": "DKD_v1_0_19_RELEASE_NOTES.md",
+      "bytes": 2981,
+      "sha256": "1d7a9434412f2086241ecc65d0cccfd5c5d1bbe9b725a24349faca78b06cea14"
     },
     {
       "file": "DKD_v5_6_DELIVERABLES.md",
       "bytes": 3765,
-      "sha256": "c71c61444263e45cc6080b3d0ac4abf494aa96dedfe324a790e99ed6e070be05"
+      "sha256": "eb47797fcd627444bde4e7597caa102ce290a2783b5e53649ab051364bb34361"
     },
     {
       "file": "DKD_v5_6_reference_verification.csv",
@@ -119,9 +119,14 @@
       "sha256": "95f27a640dc3bf34376262d674788aaa2806a90fa5fd6a0347f970866883a390"
     },
     {
-      "file": "DKD_v5_6_release_bundle_v1_0_18.zip",
-      "bytes": 12205570,
-      "sha256": "ca27eeba1aa72dcd6a39124b75a2458d2a11be5b95972fb0f5f21173d10db567"
+      "file": "biomed-central.csl",
+      "bytes": 5916,
+      "sha256": "ae2c595d97fcb1fd59c96dca5963e3a5e1432e1713273f013f2f3564a6da537c"
+    },
+    {
+      "file": "DKD_v5_6_release_bundle_v1_0_19.zip",
+      "bytes": 9684394,
+      "sha256": "31d6506c71eefd5d31b98b65541501424f19de20f8003f1fb653394f5b817bb6"
     }
   ]
 }

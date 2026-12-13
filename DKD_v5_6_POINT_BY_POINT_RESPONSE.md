@@ -162,3 +162,11 @@ We now state the evidence threshold explicitly. The study has sufficient positiv
 The remaining boundaries are reported rather than hidden: the outcome is cross-sectional; ordinal validation is internal to GSE142025; external cohorts provide binary disease labels; B/plasma signal is stage-coupled; MR uses sparse instruments without colocalization; three-versus-three perturbation tests are low-powered; direction indices do not measure physical signalling; docking used one inhibitor-bound conformation; and no target-engagement or wet-lab efficacy result exists.
 
 Supplementary Table S8 provides all paired AUC differences. Supplementary Table S9 provides stage-adjusted B/plasma correlations. Table 7 maps each positive, null, unresolved and excluded domain to its permitted conclusion. The final Conclusion limits positive claims to progression association, disease classification and decision gating.
+
+## 23. v1.0.19 numerical and style reconciliation
+
+The editorial replacement list was checked against the analysis output before application. One proposed wording reversed the GSE96804 and GSE30529 results and was therefore not adopted. The actual leave-B/plasma-out partial correlations are `0.49` in GSE142025, `0.10` in GSE30528, `0.51` in GSE96804 and `-0.26` in GSE30529.
+
+The Abstract now reports the primary external AUCs (`0.94`, `0.83`, `0.86`) and the label-free sensitivity range (`0.75-0.92`) without conflating them. GSE142025 is described as the bulk kidney discovery cohort. FGFR3 is stated to be non-significant both nominally and after correction. Additional file 3 now reports release `v1.0.19` and expands CETSA and SPR at first use.
+
+In-text citations were converted to BMC/Vancouver numeric square brackets with the BioMed Central CSL style. Additional file 2 remains organized as Supplementary Tables S1-S9 because S6 and S7 are present and the manuscript uses S8 and S9; renumbering to S1-S3 would break existing cross-references.

@@ -3,7 +3,7 @@
 **Project:** Evidence-graded translational framework for diabetic kidney disease progression and the VEGFA–KDR axis  
 **Handoff status:** ready for experimental planning; no experiment has been executed  
 **Receiving team:** glomerular endothelial cell, podocyte and target-engagement laboratory  
-**Source manuscript:** DKD manuscript v5.6 / release v1.0.17
+**Source manuscript:** DKD manuscript v5.6 / release v1.0.19
 
 # 1. Decision objective
 
@@ -21,6 +21,8 @@ Test whether the prioritized formula-derived compounds engage KDR and produce a 
 | 6 | Baicalin | Glycoside and exposure comparator | Solubility, exposure and target engagement | Retain only if cellular exposure and engagement are both measurable |
 
 The order is not an efficacy ranking. Luteolin, quercetin and baicalein form the minimal chemical-contrast panel. Paeoniflorigenone and baicalin are higher-scoring but less tractable comparators.
+
+CETSA, cellular thermal shift assay; SPR, surface plasmon resonance.
 
 # 3. Cell system
 
@@ -48,7 +50,7 @@ The order is not an efficacy ranking. Luteolin, quercetin and baicalein form the
 
 ## Gate 2 — direct target engagement
 
-- CETSA, SPR or ITC across independent protein or cell preparations.
+- Cellular thermal shift assay (CETSA), surface plasmon resonance (SPR) or isothermal titration calorimetry (ITC) across independent protein or cell preparations.
 - Include a known KDR inhibitor as positive control.
 - Include VEGFR-family counterscreens.
 - Use NanoBRET where available.

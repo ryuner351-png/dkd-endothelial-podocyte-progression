@@ -7,12 +7,14 @@
 - Reference verification: 52/52 `VERIFIED`.
 - Main PDF: 50 pages and 11 embedded figures (8 main and 3 supplementary).
 - Additional file 2 PDF: 6 pages, containing Supplementary Tables S1-S9.
+- Additional file 3 PDF: 4 pages and records release `v1.0.19`.
 - Cover letter PDF: 1 page.
 - Displayed DOI strings in the main PDF: 52.
 - Exact `NaN` tokens: 0.
 - Unicode replacement characters: 0.
-- Stale `v1.0.17` strings in the main manuscript: 0.
-- The visible release URL and clickable PDF annotation both point to `v1.0.18`.
+- Stale `v1.0.17` or `v1.0.18` strings in the main manuscript: 0.
+- The visible release URLs and clickable PDF annotations both point to `v1.0.19`.
+- In-text citations use BMC/Vancouver square brackets.
 
 ## Re-review-specific checks
 
@@ -34,17 +36,17 @@
 - FGFR3 is now described as statistically unsupported and inconclusive because of sparse instruments, not as proof of no effect.
 - The first Figure 7 citation is the unified `Fig. 7a–d` after Fig. 6d; no premature standalone `Fig. 7a` or `Fig. 7b` citation remains.
 - HGNC and LOO are defined at first body use; software versions, docking seeds and the GSE307817 percentile threshold are explicit.
-- Data availability and Code availability display the complete `v1.0.17` URLs. The PDF contains working hyperlink annotations for the repository once and the release twice.
+- Data availability and Code availability display the complete `v1.0.19` URLs. The PDF contains working hyperlink annotations for the repository once and the release twice.
 - The first-citation order in the rendered PDF is Fig. 5, Fig. 6a-c, Fig. 6d and then Fig. 7a-d.
 - The title and narrative are framework-first rather than VEGFA-first.
 - The progression readout uses nested leave-one-out Platt calibration; external probabilities saturated in GSE30528 and GSE30529 and are reported only as within-cohort rank transport.
 - Calibration metrics are slope 1.03, intercept 0.05, Brier score 0.064 and expected calibration error 0.038.
 - Decision-curve net benefit exceeds treat-all and treat-none across thresholds 0.05–0.80.
 - GSE142025 ordinal validation uses Spearman ρ = 0.82 and a 20,000-permutation trend test.
-- The leave-B/plasma-out analysis distinguishes glomerular B/plasma coupling from its absence in tubulointerstitial GSE30529.
+- The leave-B/plasma-out analysis distinguishes positive glomerular B/plasma coupling from the near-zero unadjusted GSE30529 correlation. Stage/status adjustment gave `0.49`, `0.10`, `0.51` and `−0.26` in GSE142025, GSE30528, GSE96804 and GSE30529, respectively.
 - Figure 3 and Supplementary Fig. S3 passed editable-text, 5-pt glyph-floor, panel-alignment and rendered-collision checks.
 - Table 7 consolidates positive, null, unresolved and excluded evidence into one composite matrix and occupies page 36 alone. Discussion begins on page 37.
-- The Abstract is 311 words excluding the title and keywords (330 including keywords), below the JTM limit of 350. It opens with DKD progression heterogeneity and translational attrition, not network pharmacology.
+- The Abstract is 321 words including section labels but excluding title and keywords, below the JTM limit of 350. It opens with DKD progression heterogeneity and translational attrition, not network pharmacology.
 - The title and Cover Letter position the paper as a JTM **Methodology** article in the Disease Biomarkers section.
 - Extended Data terminology is absent from the main manuscript; the additional files are named Additional file 1 (Figs. S1–S3), Additional file 2 (Tables S1–S9) and Additional file 3 (Protocol S1).
 - VEGFR2 is expanded at first use in the Introduction and abbreviated as KDR (VEGFR2) in Methods.
@@ -56,7 +58,7 @@
 - Supplementary and cover-letter PDFs were generated from their DOCX sources.
 - Additional file 1 is 4 pages, Additional file 2 is 6 pages and Additional file 3 is 4 pages; Additional file 3 is the wet-lab handoff and was generated from its DOCX source.
 - Table 6 was inspected after Word export to confirm that compound names, MOL IDs and the execution order remain readable.
-- Tables 5, 6 and 7 were inspected at full-page resolution after the final v1.0.18 Word export.
+- Tables 5, 6 and 7 were inspected at full-page resolution after the final v1.0.19 Word export.
 - Table 7 is isolated on its own page and is followed by a page break before Discussion.
 - Paperword format audit: Letter page size, 1-inch margins, Times New Roman 12 pt body, 1.5 line spacing, 18 pt bold title, 14 pt bold first-level headings and no header/footer.
 - Paperword writing audit: Abstract labels are bold while body text is normal; no sentence exceeds 30 words; P-value formatting has no violations.
@@ -67,6 +69,7 @@ Author names, affiliations, CRediT, funding, journal-specific ethics wording and
 
 ## Final artifact verification
 
-- Main Markdown, DOCX and PDF are versioned as `v1.0.18`.
-- Main PDF SHA-256: `b8d30d46f2bde18e02ed5473ebe35c35e5b1c7e6ac82be561ea2a81f64b7af96`.
+- Main Markdown, DOCX and PDF are versioned as `v1.0.19`.
+- Main PDF SHA-256: `456263930252266681e12f467b7e31c760b70cd76ac1c74a1863717365553845`.
 - Additional file 2 SHA-256: `5ad01723cbedd235bfddd718f480e389a93a18d588454dec926d455ec31a9950`.
+- Additional file 3 SHA-256: `0ce89a76fa363040646a0b43adc80f968d2e8ed2dc88fb36f634fa41d4ba7b68`.

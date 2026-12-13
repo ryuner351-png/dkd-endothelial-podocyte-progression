@@ -2,10 +2,24 @@
 
 ## Version boundary
 
-- Prior archived release: `v1.0.17`.
-- New source: `DKD_manuscript_paper_word_format_v5_6_v1_0_18.md`.
+- Prior archived release: `v1.0.18`.
+- New source: `DKD_manuscript_paper_word_format_v5_6_v1_0_19.md`.
 - New deliverables: matching v5.6 DOCX, PDF, supplementary tables, cover letter, figures and reference-verification reports.
-- GitHub release target: `v1.0.18`; earlier releases remain unchanged.
+- GitHub release target: `v1.0.19`; earlier releases remain unchanged.
+
+## v1.0.19 editorial and numerical consistency pass
+
+- Corrected the B/plasma stage-adjustment interpretation. The leave-B/plasma-out partial correlations are `0.49`, `0.10`, `0.51` and `-0.26` in GSE142025, GSE30528, GSE96804 and GSE30529, respectively.
+- Removed the incorrect statement that GSE96804 reversed sign and GSE30529 became positive after adjustment.
+- Replaced the ambiguous `0.78-0.94` summary with the primary external rank-transport AUCs (`0.94`, `0.83`, `0.86`) and the prespecified label-free sensitivity range (`0.75-0.92`).
+- Added the label-free transport sensitivity results to Results and Table 7.
+- Corrected `GSE142025` from a glomerular cohort to the bulk kidney discovery cohort.
+- Corrected FGFR3 wording to show that it was not significant either nominally or after correction (`all P >= 0.16`; `BH q >= 0.456`).
+- Corrected the InChIKey statement to distinguish exact duplicate structures from shared 2D connectivity with different stereochemistry.
+- Expanded MR, CKD, AUC, SD and HGNC at first use and removed the premature Fig. 4c citation from Methods.
+- Corrected Table 1 BHD composition, Table 4 polar-contact ordering, Table 6 descriptor ordering and the CETSA/SPR abbreviation handling in Additional file 3.
+- Switched in-text citations to BMC/Vancouver numeric square brackets using the BioMed Central CSL style.
+- Verified 70/70 key claims, 52/52 references, 52 DOI strings, a 50-page PDF and zero sentences over 30 words in the main narrative.
 
 ## v1.0.18 mixed-evidence synthesis
 
@@ -174,6 +188,6 @@ No author identity, ethics approval, wet-lab result or Zenodo identifier was fab
 
 ## Technical-review closure for v1.0.14
 
-- Data availability and Code availability now display the complete `v1.0.18` release URLs, and the same URLs are embedded as clickable PDF hyperlinks.
+- Data availability and Code availability now display the complete `v1.0.19` release URLs, and the same URLs are embedded as clickable PDF hyperlinks.
 - The first Figure 7 body citation is now `Fig. 7a–d`. No standalone `(Fig. 7a)` or `(Fig. 7b)` appears before Fig. 6d, and the first-citation order is Fig. 5, Fig. 6a–c, Fig. 6d, Fig. 7a–d.
 - The visible URL text and PDF annotations were both checked after Word export; line wrapping in the PDF does not remove the displayed address.

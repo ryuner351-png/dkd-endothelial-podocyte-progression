@@ -6,7 +6,7 @@ This repository contains the reproducible analysis materials for:
 
 Repository URL: https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression
 
-Archived manuscript release: https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression/releases/tag/v1.0.18
+Archived manuscript release: https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression/releases/tag/v1.0.19
 
 ## Study scope
 
@@ -54,7 +54,7 @@ The repository includes manuscript-ready SVG/PDF figures once. High-resolution T
 - External probabilities saturate on two platforms, so external performance is reported only as within-cohort rank transport.
 - Paired bootstrap analysis did not resolve immune-only versus combined discrimination. In GSE30529, immune minus combined was +0.08 (95% CI -0.15 to +0.33), whereas vascular minus combined was -0.21 (-0.40 to -0.07), favoring combined.
 - Removing B/plasma from the readout preserves its association with B/plasma in GSE142025, GSE30528 and GSE96804 but not in tubulointerstitial GSE30529.
-- Stage- or disease-status adjustment attenuates the B/plasma association, showing partial disease-severity coupling.
+- Stage- or disease-status-adjusted leave-B/plasma partial correlations are 0.49, 0.10, 0.51 and -0.26 in GSE142025, GSE30528, GSE96804 and GSE30529, respectively.
 - MR results are exploratory: 1–3 instruments were available. The fixed-effect KDR–eGFR estimate was heterogeneous and not robust under DerSimonian–Laird random effects (P = 0.349, q = 0.585). SEMA6A–diabetic eGFR retained FDR significance only when the ABO trans instrument was included (q = 0.049; cis-only q = 0.168).
 - GSE131882 is treated as a frozen-cortex single-nucleus reference; marker-only labels are used consistently for deconvolution, direction and perturbation.
 - Communication-level perturbation did not resolve a disease difference (VEGFA–KDR exact P = 0.80).
@@ -101,6 +101,7 @@ The analysis scripts expect the raw public datasets under `data/` using the path
 - No wet-lab experiment has been executed; the protocol is a future validation plan.
 - KDR and SEMA6A are assigned to different evidence tracks; no single global target ranking is claimed.
 - Causal, directional, communication-perturbation and compound-efficacy conclusions remain null or unresolved.
+- In-text citations use BMC/Vancouver numeric square brackets and the BioMed Central CSL style.
 
 ## Licensing
 
