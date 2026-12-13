@@ -129,4 +129,18 @@ The B/plasma relationship was also made non-circular. The full readout correlate
 
 ## 16. Executable wet-lab handoff
 
-Table 6 is now a wet-lab handoff matrix with an assay-execution order. Extended Data Protocol 1 is now an executable handoff package with recipient/status information, cell-system criteria, perturbation and co-culture steps, Gates 1–4, endpoint hierarchy, statistical rules and stop/go criteria. A standalone Markdown, Word and PDF handoff file is provided for the receiving laboratory. The manuscript states clearly that no experiment has been performed and that a negative result is not evidence of clinical inefficacy.
+Table 6 is now a wet-lab handoff matrix with an assay-execution order. Additional file 3: Supplementary Protocol S1 is an executable handoff package with recipient/status information, cell-system criteria, perturbation and co-culture steps, Gates 1–4, endpoint hierarchy, statistical rules and stop/go criteria. Markdown, Word and PDF versions are provided for the receiving laboratory. The manuscript states clearly that no experiment has been performed and that a negative result is not evidence of clinical inefficacy.
+
+## 17. JTM first-screen positioning
+
+The title is now “An evidence-graded framework for translational target de-risking in heterogeneous diabetic kidney disease progression.” The Abstract has been reduced to 319 words and opens with DKD progression heterogeneity and preclinical attrition. Network pharmacology no longer occupies the opening position. The multi-component formula is described as a real-world benchmark for applying the framework, not as an efficacy claim.
+
+The Cover Letter identifies the article type as **Methodology** and requests consideration in the Disease Biomarkers section of the *Journal of Translational Medicine*. It emphasizes reduction of early-development risk before expensive primary-cell and animal work.
+
+## 18. BMC/JTM additional-file conversion
+
+All Nature-style Extended Data labels were removed. Additional file 1 contains Supplementary Figs. S1–S3; Additional file 2 contains Supplementary Tables S1–S5; Additional file 3 contains Supplementary Protocol S1. The prior supplementary tables were renumbered so that the database consensus table is S1 and the remaining four tables are S2–S5.
+
+## 19. Acronym and clinical-translation polishing
+
+The Abstract no longer includes the docking RMSD. VEGFR2 is expanded in Introduction paragraph 2 and Methods uses KDR (VEGFR2). Four translational keywords were added: Translational Target Prioritization, Biomarker Stratification, Mendelian Randomization and Preclinical Attrition. A two-sentence early-development value statement was added immediately before Limitations.

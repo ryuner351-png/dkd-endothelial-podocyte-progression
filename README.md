@@ -2,11 +2,11 @@
 
 This repository contains the reproducible analysis materials for:
 
-> An evidence-graded translational framework separating reproducible progression signals from fragile target claims in diabetic kidney disease
+> An evidence-graded framework for translational target de-risking in heterogeneous diabetic kidney disease progression
 
 Repository URL: https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression
 
-Archived manuscript release: https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression/releases/tag/v1.0.15
+Archived manuscript release: https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression/releases/tag/v1.0.16
 
 ## Study scope
 
@@ -17,12 +17,13 @@ The project integrates:
 - single-cell and single-nucleus directional analysis;
 - single-cell-reference deconvolution;
 - cross-cohort validation of a calibrated, cross-sectional progression-associated readout with ordinal and decision-curve analysis;
+- a JTM/BMC-compatible Additional file package (three separate Word/PDF files);
 - exploratory plasma-protein Mendelian randomization;
 - instrument-level MR robustness auditing;
 - communication-level virtual perturbation;
 - AutoDock Vina docking of formula components to KDR;
 - exploratory TCMSP/HERB/ETCM formula-target annotation;
-- a pre-specified, not-yet-executed wet-lab handoff package with assay order, gates and stop/go rules.
+- a pre-specified, not-yet-executed Supplementary Protocol S1 with assay order, gates and stop/go rules.
 - a hierarchical priority rule that assigns targets and compounds to evidence tracks without cross-gate weighting.
 - a `paper word` formatted manuscript, Supplementary Materials Word file, cover letter and drawio graphical-abstract package.
 

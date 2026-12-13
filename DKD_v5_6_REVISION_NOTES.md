@@ -2,10 +2,26 @@
 
 ## Version boundary
 
-- Prior archived release: `v1.0.14`.
+- Prior archived release: `v1.0.15`.
 - New source: `DKD_manuscript_paper_word_format_v5_6.md`.
 - New deliverables: matching v5.6 DOCX, PDF, supplementary tables, cover letter, figures and reference-verification reports.
-- GitHub release target: `v1.0.15`; earlier releases remain unchanged.
+- GitHub release target: `v1.0.16`; earlier releases remain unchanged.
+
+## v1.0.16 JTM formatting and editorial positioning
+
+- Retitled the manuscript as “An evidence-graded framework for translational target de-risking in heterogeneous diabetic kidney disease progression.”
+- Rewrote the Abstract to 319 words, opening with DKD progression heterogeneity and translational attrition rather than network pharmacology.
+- Added the cross-cohort 0.78–0.94 transport range, MR audit, conformational boundary analysis and multi-component formula benchmark.
+- Added Translational Target Prioritization, Biomarker Stratification, Mendelian Randomization and Preclinical Attrition to the keywords.
+- Recast the paper as a Journal of Translational Medicine Methodology article in the Disease Biomarkers section.
+- Added a two-sentence early-development value statement before Limitations.
+- Moved the full VEGFR2 expansion to the Introduction and used KDR (VEGFR2) in Methods.
+
+## v1.0.16 additional-file conversion
+
+- Replaced all Extended Data naming with Additional file 1: Supplementary Figs. S1–S3, Additional file 2: Supplementary Tables S1–S5 and Additional file 3: Supplementary Protocol S1.
+- Rebuilt the supplementary table file so the database consensus table is S1 and the prior tables become S2–S5.
+- Created separate Word and PDF packages for the three additional files.
 
 ## v1.0.15 narrative and readout revision
 

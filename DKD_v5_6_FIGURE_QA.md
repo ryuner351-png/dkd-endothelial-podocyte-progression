@@ -10,7 +10,7 @@
 - Figure 7: text collisions are removed, target-pair colors are teal/violet, and panel d plots the actual per-donor pair-specific four-gene leave-target-out module excluding VEGFA and KDR.
 - Figure 7 is first cited as the unified `Fig. 7a–d` after Fig. 6d. Premature standalone citations of Fig. 7a and Fig. 7b were removed.
 - Figure 8: restores strongest-to-weakest ordering and a 2.0-4.0 Å threshold-aware contact map with an explicit `>4.0` handling path.
-- Extended Data Figure 3: built from 500 bootstrap coefficient fits and five-feature versus leave-B/plasma-out external discrimination.
+- Supplementary Fig. S3: built from 500 bootstrap coefficient fits and five-feature versus leave-B/plasma-out external discrimination.
 
 ## File integrity
 
@@ -22,8 +22,8 @@
 - Figure 3 static preflight: 21 PASS, 0 FAIL.
 - Figure 3 rendered collision audit: 0 FAIL, 0 WARN.
 - Figure 3 minimum rendered glyph size: 5.7 pt.
-- Extended Data Figure 3 static preflight: 21 PASS, 0 FAIL.
-- Extended Data Figure 3 rendered collision audit: 0 FAIL, 0 WARN.
+- Supplementary Fig. S3 static preflight: 21 PASS, 0 FAIL.
+- Supplementary Fig. S3 rendered collision audit: 0 FAIL, 0 WARN.
 
 ## Claim boundary
 
