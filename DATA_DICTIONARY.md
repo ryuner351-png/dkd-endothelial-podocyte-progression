@@ -16,7 +16,24 @@
 - `fraction_*`: deconvolution weights.
 - `marker_*`: cohort-standardized marker-score sensitivity features.
 - `z_*`: within-cohort standardized model inputs.
-- `risk_score`: combined cross-sectional progression-associated score.
+- `risk_score`: probability-scale output from the original five-feature model. The manuscript treats the calibrated output as a cross-sectional progression-associated readout, not an outcome model.
+
+`results/algorithm_upgrade_v2/progression_readout/progression_readout_predictions.csv`
+
+- `model`: five-feature or leave-B/plasma-out readout.
+- `base_probability`: base-model probability before Platt calibration.
+- `calibrated_probability`: nested leave-one-out Platt-calibrated probability in GSE142025; missing for external cohorts.
+- `decision_score`: continuous model score used for external within-cohort rank transport.
+- `within_cohort_percentile`: within-cohort percentile of the decision score.
+- `fraction_B_Plasma`: marker-constrained B/plasma fraction from NNLS.
+
+`results/algorithm_upgrade_v2/progression_readout/progression_readout_summary.json`
+
+- `models.five_feature`: LOO AUC, calibration metrics, ordinal validation, decision-curve range and external rank AUC.
+- `models.leave_B_plasma_out`: sensitivity readout without the B/plasma component.
+- `B_plasma_association`: within-cohort Spearman correlations for the full and leave-B/plasma-out readouts.
+- `probability_scale`: nested leave-one-out Platt calibration definition.
+- `external_probability_policy`: explains why external probabilities are not interpreted as calibrated absolute risk.
 
 `results/bulk_progression_risk_performance.csv`
 

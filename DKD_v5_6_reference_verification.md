@@ -1,7 +1,7 @@
 # DKD v5 reference verification
 
-- References: 50
-- VERIFIED: 50
+- References: 52
+- VERIFIED: 52
 
 | Key | Status | DOI | Issues |
 |---|---|---|---|
@@ -43,6 +43,8 @@
 | traag2019 | VERIFIED | 10.1038/s41598-019-41695-z |  |
 | trott2010 | VERIFIED | 10.1002/jcc.21334 |  |
 | turei2021 | VERIFIED | 10.15252/msb.20209923 |  |
+| vancalster2019 | VERIFIED | 10.1186/s12916-019-1466-7 |  |
+| vickers2006 | VERIFIED | 10.1177/0272989X06295361 |  |
 | wang2019 | VERIFIED | 10.1038/s41467-018-08023-x |  |
 | weil2012 | VERIFIED | 10.1038/ki.2012.234 |  |
 | wilson2019 | VERIFIED | 10.1073/pnas.1908706116 |  |

@@ -2,11 +2,11 @@
 
 This repository contains the reproducible analysis materials for:
 
-> Cross-cohort progression-associated VEGFA attenuation, immune remodeling and evidence-ladder prioritization of a VEGFA–KDR axis in diabetic kidney disease
+> An evidence-graded translational framework separating reproducible progression signals from fragile target claims in diabetic kidney disease
 
 Repository URL: https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression
 
-Archived manuscript release: https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression/releases/tag/v1.0.14
+Archived manuscript release: https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression/releases/tag/v1.0.15
 
 ## Study scope
 
@@ -16,13 +16,13 @@ The project integrates:
 - glomerular spatial transcriptomic resources;
 - single-cell and single-nucleus directional analysis;
 - single-cell-reference deconvolution;
-- cross-cohort validation of a progression-associated composite score;
+- cross-cohort validation of a calibrated, cross-sectional progression-associated readout with ordinal and decision-curve analysis;
 - exploratory plasma-protein Mendelian randomization;
 - instrument-level MR robustness auditing;
 - communication-level virtual perturbation;
 - AutoDock Vina docking of formula components to KDR;
 - exploratory TCMSP/HERB/ETCM formula-target annotation;
-- a pre-specified, not-yet-executed wet-lab validation protocol.
+- a pre-specified, not-yet-executed wet-lab handoff package with assay order, gates and stop/go rules.
 - a hierarchical priority rule that assigns targets and compounds to evidence tracks without cross-gate weighting.
 - a `paper word` formatted manuscript, Supplementary Materials Word file, cover letter and drawio graphical-abstract package.
 
@@ -48,7 +48,9 @@ The repository includes manuscript-ready SVG/PDF figures once. High-resolution T
 - GSE30529 provides compartment-complementary tubulointerstitial support and is not pooled with glomerular cohorts.
 - B/plasma-cell signal increases across four cohorts (pooled Hedges g = 1.15, 95% CI 0.77 to 1.52, I2 = 0).
 - Myeloid signal increases more modestly (g = 0.56, 0.20 to 0.92), while T/NK changes are inconsistent.
-- The combined progression-associated score reaches external AUCs of 0.94, 0.78 and 0.86, but VEGFA-KDR remains its stable coefficient. It is not a time-to-event prognostic model.
+- The five-feature progression readout reaches LOO AUC 0.97 and external rank AUCs of 0.94, 0.83 and 0.86. Its development-cohort calibration slope is 1.03 and ordinal Spearman rho is 0.82. It is cross-sectional and is not a time-to-event model.
+- External probabilities saturate on two platforms, so external performance is reported only as within-cohort rank transport.
+- Removing B/plasma from the readout preserves its association with B/plasma in GSE142025, GSE30528 and GSE96804 but not in tubulointerstitial GSE30529.
 - MR results are exploratory: 1–3 instruments were available. The fixed-effect KDR–eGFR estimate was heterogeneous and not robust under DerSimonian–Laird random effects (P = 0.349, q = 0.585). SEMA6A–diabetic eGFR retained FDR significance only when the ABO trans instrument was included (q = 0.049; cis-only q = 0.168).
 - GSE131882 is treated as a frozen-cortex single-nucleus reference; marker-only labels are used consistently for deconvolution, direction and perturbation.
 - Communication-level perturbation did not resolve a disease difference (VEGFA–KDR exact P = 0.80).
@@ -77,7 +79,7 @@ The analysis scripts expect the raw public datasets under `data/` using the path
 |---|---|---|
 | Fig. 1 | `Figure1_evidence_design` | `results/bulk_immune_risk_summary.json` |
 | Fig. 2 | `Figure2_progression_validation` | `results/external_bulk_validation.csv`, `results/GSE142025_stage_results.csv` |
-| Fig. 3 | `Figure3_immune_progression_risk` | `results/bulk_immune_risk_summary.json`, `results/bulk_immune_disease_random_effects.csv` |
+| Fig. 3 | `Figure3_progression_readout_v6` | `results/algorithm_upgrade_v2/progression_readout/`, `results/algorithm_upgrade_v2/bulk_immune_disease_random_effects.csv` |
 | Fig. 4 | `Figure4_spatial_validation_v4` | `results/GSE261545_*`, `results/GSE307817_sample_metrics.csv` |
 | Fig. 5 | `Figure5_singlecell_direction_v4` | `results/GSE131882_*`, `results/GSE209781_*`, `results/GSE195460_*` |
 | Fig. 6 | `Figure6_exploratory_triangulation` | `results/D9_exploratory_MR_results.csv`, `results/TCM_three_database_target_consensus.csv` |
@@ -87,7 +89,7 @@ The analysis scripts expect the raw public datasets under `data/` using the path
 ## Availability boundaries
 
 - GSE30529 is tubulointerstitial and not a glomerular replication cohort.
-- The progression score is cross-sectional and progression-associated, not a validated clinical prediction model.
+- The progression readout is cross-sectional and progression-associated, not a validated clinical prediction model or calibrated incident-outcome risk tool.
 - Deconvolution is marker-constrained NNLS, not histological quantification.
 - MR uses the Sun et al. 2018 OpenGWAS pQTL source and approximate physical-distance pruning.
 - Formula-target presence does not establish activation, exposure, efficacy or safety.

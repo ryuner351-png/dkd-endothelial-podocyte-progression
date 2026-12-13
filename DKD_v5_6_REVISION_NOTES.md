@@ -2,10 +2,28 @@
 
 ## Version boundary
 
-- Prior archived release: `v1.0.13`.
+- Prior archived release: `v1.0.14`.
 - New source: `DKD_manuscript_paper_word_format_v5_6.md`.
 - New deliverables: matching v5.6 DOCX, PDF, supplementary tables, cover letter, figures and reference-verification reports.
-- GitHub release target: `v1.0.14`; earlier releases remain unchanged.
+- GitHub release target: `v1.0.15`; earlier releases remain unchanged.
+
+## v1.0.15 narrative and readout revision
+
+- Replaced the molecule-first title with “An evidence-graded translational framework separating reproducible progression signals from fragile target claims in diabetic kidney disease.”
+- Repositioned the Abstract, Introduction, Results and Discussion around cohort reproducibility, ordinal progression, calibration and claim ceilings rather than VEGFA attenuation.
+- Replaced the five-feature score narrative with a cross-sectional progression-associated readout. The underlying model retained the same five prespecified features.
+- Added nested leave-one-out Platt calibration: inner leave-one-out fits the calibrator within each outer training fold, and the calibrator is applied to the held-out sample.
+- Added calibration intercept/slope, Brier score, expected calibration error, a three-bin calibration curve and decision-curve analysis over thresholds 0.05–0.80.
+- Added ordinal validation across control, early and advanced GSE142025 samples (Spearman ρ = 0.82; 20,000-permutation trend P < 0.001).
+- Added a leave-B/plasma-out readout. B/plasma association persisted in GSE142025, GSE30528 and GSE96804 but not in tubulointerstitial GSE30529.
+- Rebuilt Figure 3 as a six-panel readout figure and added Extended Data Figure 3 for coefficient stability and component dependence.
+- Repositioned the cover letter for the Disease Biomarkers section of the Journal of Translational Medicine.
+
+## v1.0.15 wet-lab handoff
+
+- Rewrote Table 6 as a handoff matrix with an execution order.
+- Rewrote Extended Data Protocol 1 as an executable handoff containing cell-system requirements, Gates 1–4, endpoint hierarchy and stop/go rules.
+- Added a standalone wet-lab handoff file in Markdown, Word and PDF.
 
 ## Core re-review corrections
 

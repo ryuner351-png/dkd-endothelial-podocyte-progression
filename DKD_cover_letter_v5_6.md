@@ -2,13 +2,13 @@
 
 Dear Editor,
 
-We submit our manuscript, “Cross-cohort progression-associated VEGFA attenuation, immune remodeling and evidence-ladder prioritization of a VEGFA–KDR axis in diabetic kidney disease,” for consideration.
+We submit our manuscript, “An evidence-graded translational framework separating reproducible progression signals from fragile target claims in diabetic kidney disease,” for consideration in the **Disease Biomarkers** section of the *Journal of Translational Medicine*.
 
-The study integrates four bulk kidney cohorts, spatial data, single-cell data, plasma-protein MR, communication perturbation and KDR docking. Across cohorts, DKD progression was associated with lower VEGFA–KDR abundance and reproducible immune remodeling.
+The manuscript is organized around a translational evidence-grading framework rather than a molecule-first VEGFA narrative. It integrates four bulk kidney cohorts, spatial data, single-cell data, plasma-protein MR, communication perturbation, KDR docking and a formula-derived assay handoff.
 
-The revision applies DerSimonian–Laird random-effects IVW as the primary MR estimator: KDR–eGFR is no longer significant (P = 0.349, q = 0.585), whereas SEMA6A–diabetic eGFR remains exploratory and ABO-dependent (q = 0.049; cis-only q = 0.168). The manuscript makes three contributions. First, it separates cross-cohort disease association from genetic and structural evidence. Second, it assigns KDR and SEMA6A to distinct evidence tracks through a transparent decision rule. Third, it converts docking results into a chemically contrasted panel of compounds for direct experimental testing.
+The study makes three contributions. First, it separates reproducible progression signals from fragile target claims across observational, genetic, perturbation, structural and formula evidence tiers. Second, it converts the five-feature score into a progression-associated readout evaluated by ordinal staging, nested cross-validated calibration, decision-curve analysis and B/plasma component sensitivity. The readout is explicitly bounded as cross-sectional: external probabilities saturated on two platforms and no incident-outcome data were available. Third, it turns the formula analysis into an executable wet-lab handoff file containing candidate order, CETSA/SPR target-engagement steps, orthogonal KDR perturbation, endpoint hierarchy and stop/go gates.
 
-A detailed wet-lab protocol accompanies the manuscript. The protocol specifies KDR perturbation, podocyte–endothelial co-culture, direct target-engagement assays and candidate dose-response experiments.
+The primary MR estimator is DerSimonian–Laird random-effects IVW: KDR–eGFR is not significant (P = 0.349, q = 0.585), whereas SEMA6A–diabetic eGFR is exploratory and ABO-dependent (q = 0.049; cis-only q = 0.168). These results illustrate the framework's claim ceiling rather than serving as efficacy evidence.
 
 All human datasets are public. The analysis code, processed tables, figure source data, docking results and editable figures are available in the linked repository.
 

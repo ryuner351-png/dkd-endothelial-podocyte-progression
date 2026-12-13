@@ -116,3 +116,17 @@ The premature standalone citations of Fig. 7a and Fig. 7b were removed. Figure 7
 ### 13. Technical-review links and figure ordering
 
 Data availability and Code availability now show the complete `v1.0.14` release URL rather than a hidden Markdown target. The same addresses are embedded as clickable PDF hyperlinks. The standalone Fig. 7a and Fig. 7b citations before Fig. 6d were removed, and Figure 7 is first cited as `Fig. 7a–d` in the next results section. This closes the two remaining technical-review items without changing any scientific estimate.
+
+## 14. Framework-first narrative
+
+We agree that the paper should sell the evidence-graded translational framework rather than a VEGFA attenuation result. The title is now “An evidence-graded translational framework separating reproducible progression signals from fragile target claims in diabetic kidney disease.” The Abstract, Introduction, Results headings and Discussion now prioritize cohort reproducibility, ordinal progression, a calibrated readout and explicit claim ceilings. VEGFA–KDR is retained as one reproducible interface component and as the anchor for a bounded experimental program, not as the primary claim. The cover letter has been repositioned for the **Disease Biomarkers** section of the *Journal of Translational Medicine*.
+
+## 15. Progression-associated readout
+
+We converted the five-feature score into a cross-sectional progression-associated readout. The underlying five prespecified features are unchanged, but the analysis now includes nested leave-one-out Platt calibration, calibration intercept and slope, Brier score, expected calibration error, calibration curves, decision-curve analysis over thresholds 0.05–0.80 and ordinal validation across control, early and advanced GSE142025 stage. The readout achieved LOO AUC 0.97 and external rank AUC 0.94/0.83/0.86. Calibration showed slope 1.03, intercept 0.05, Brier score 0.064 and expected calibration error 0.038; ordinal Spearman ρ was 0.82 with a 20,000-permutation trend P < 0.001. Because absolute probabilities saturated externally, external results are named rank transport and are not described as calibrated clinical risk.
+
+The B/plasma relationship was also made non-circular. The full readout correlates with B/plasma because the component is included. We therefore fitted a leave-B/plasma-out readout. Its correlation with B/plasma persisted in GSE142025, GSE30528 and GSE96804 but not in tubulointerstitial GSE30529. The manuscript now states this compartment difference explicitly.
+
+## 16. Executable wet-lab handoff
+
+Table 6 is now a wet-lab handoff matrix with an assay-execution order. Extended Data Protocol 1 is now an executable handoff package with recipient/status information, cell-system criteria, perturbation and co-culture steps, Gates 1–4, endpoint hierarchy, statistical rules and stop/go criteria. A standalone Markdown, Word and PDF handoff file is provided for the receiving laboratory. The manuscript states clearly that no experiment has been performed and that a negative result is not evidence of clinical inefficacy.

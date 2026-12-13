@@ -1,0 +1,346 @@
+{
+  "release": "v1.0.15",
+  "random_seed": 20261213,
+  "outcome_definition": "GSE142025 any non-control stage versus control; used for a cross-sectional progression-associated readout, not a time-to-event clinical outcome.",
+  "training_n": 36,
+  "probability_scale": "Nested leave-one-out Platt calibration. For each outer leave-one-out fold, inner leave-one-out predictions from the outer-training samples fit the Platt calibrator, which is then applied to the held-out sample.",
+  "comparison_external_auc": [
+    {
+      "model": "vascular",
+      "dataset": "GSE30528",
+      "n": 22,
+      "auc": 0.9401709401709402,
+      "ci_low": 0.8033854166666667,
+      "ci_high": 1.0,
+      "probability_min": 0.9999999999999496,
+      "probability_max": 1.0,
+      "probability_saturated": true
+    },
+    {
+      "model": "vascular",
+      "dataset": "GSE30529",
+      "n": 22,
+      "auc": 0.6166666666666667,
+      "ci_low": 0.3619047619047619,
+      "ci_high": 0.8583333333333334,
+      "probability_min": 0.9999999999999964,
+      "probability_max": 0.9999999999999998,
+      "probability_saturated": true
+    },
+    {
+      "model": "vascular",
+      "dataset": "GSE96804",
+      "n": 61,
+      "auc": 0.8634146341463415,
+      "ci_low": 0.7630952380952382,
+      "ci_high": 0.9463879870129871,
+      "probability_min": 0.7036506608454253,
+      "probability_max": 0.9999995224381566,
+      "probability_saturated": false
+    },
+    {
+      "model": "immune_deconvolution",
+      "dataset": "GSE30528",
+      "n": 22,
+      "auc": 0.8290598290598291,
+      "ci_low": 0.5897206959706959,
+      "ci_high": 1.0,
+      "probability_min": 0.4107621181305332,
+      "probability_max": 0.9262577622385605,
+      "probability_saturated": false
+    },
+    {
+      "model": "immune_deconvolution",
+      "dataset": "GSE30529",
+      "n": 22,
+      "auc": 0.9083333333333333,
+      "ci_low": 0.75,
+      "ci_high": 1.0,
+      "probability_min": 0.41697338919005494,
+      "probability_max": 0.9700092204860237,
+      "probability_saturated": false
+    },
+    {
+      "model": "immune_deconvolution",
+      "dataset": "GSE96804",
+      "n": 61,
+      "auc": 0.7451219512195122,
+      "ci_low": 0.618504336867077,
+      "ci_high": 0.8677448156682026,
+      "probability_min": 0.4119441899280846,
+      "probability_max": 0.9605014458827588,
+      "probability_saturated": false
+    },
+    {
+      "model": "combined_deconvolution",
+      "dataset": "GSE30528",
+      "n": 22,
+      "auc": 0.9401709401709402,
+      "ci_low": 0.8016528925619835,
+      "ci_high": 1.0,
+      "probability_min": 0.9999999999999312,
+      "probability_max": 1.0,
+      "probability_saturated": true
+    },
+    {
+      "model": "combined_deconvolution",
+      "dataset": "GSE30529",
+      "n": 22,
+      "auc": 0.8250000000000001,
+      "ci_low": 0.6094940476190477,
+      "ci_high": 1.0,
+      "probability_min": 0.9999999999999973,
+      "probability_max": 0.9999999999999998,
+      "probability_saturated": true
+    },
+    {
+      "model": "combined_deconvolution",
+      "dataset": "GSE96804",
+      "n": 61,
+      "auc": 0.8634146341463415,
+      "ci_low": 0.7630803571428572,
+      "ci_high": 0.9476441102756891,
+      "probability_min": 0.663699500016029,
+      "probability_max": 0.99999982333161,
+      "probability_saturated": false
+    }
+  ],
+  "models": {
+    "five_feature": {
+      "model": "five_feature",
+      "features": [
+        "VEGFA_KDR",
+        "EDN1_EDNRA",
+        "fraction_Myeloid",
+        "fraction_B_Plasma",
+        "fraction_T_NK"
+      ],
+      "training_loo_auc": 0.9711934156378601,
+      "training_loo_auc_ci_low": 0.906351902173913,
+      "training_loo_auc_ci_high": 1.0,
+      "ordinal_validation": {
+        "statistic": 0.9512195121951219,
+        "possible_pairs": 369,
+        "permutation_p": 4.999750012499375e-05,
+        "null_mean": 0.500789972899729,
+        "standardized_z": 5.11786816275327,
+        "spearman_rho": 0.8217831331891552,
+        "spearman_p": 8.075983707172948e-10,
+        "group_n": {
+          "0": 9,
+          "1": 6,
+          "2": 21
+        },
+        "group_medians": {
+          "0": 0.23281775373011954,
+          "1": 0.7121343829374726,
+          "2": 0.9997890775858179
+        },
+        "monotonic_medians": true
+      },
+      "brier_score": 0.06415154948145613,
+      "calibration_intercept": 0.04530207199006325,
+      "calibration_slope": 1.0327707201256509,
+      "calibration_slope_p": 0.02791682735752794,
+      "expected_calibration_error": 0.037894008878703346,
+      "decision_curve_advantage_threshold_min": 0.05,
+      "decision_curve_advantage_threshold_max": 0.8,
+      "external_transport": [
+        {
+          "dataset": "GSE30528",
+          "n": 22,
+          "auc": 0.9401709401709402,
+          "auc_ci_low": 0.7948717948717948,
+          "auc_ci_high": 1.0,
+          "probability_min": 0.9999999999999312,
+          "probability_max": 1.0,
+          "probability_saturated": true
+        },
+        {
+          "dataset": "GSE30529",
+          "n": 22,
+          "auc": 0.8250000000000001,
+          "auc_ci_low": 0.5892594537815127,
+          "auc_ci_high": 1.0,
+          "probability_min": 0.9999999999999973,
+          "probability_max": 0.9999999999999998,
+          "probability_saturated": true
+        },
+        {
+          "dataset": "GSE96804",
+          "n": 61,
+          "auc": 0.8634146341463415,
+          "auc_ci_low": 0.7656440034194013,
+          "auc_ci_high": 0.9422571983077302,
+          "probability_min": 0.663699500016029,
+          "probability_max": 0.99999982333161,
+          "probability_saturated": false
+        }
+      ]
+    },
+    "leave_B_plasma_out": {
+      "model": "leave_B_plasma_out",
+      "features": [
+        "VEGFA_KDR",
+        "EDN1_EDNRA",
+        "fraction_Myeloid",
+        "fraction_T_NK"
+      ],
+      "training_loo_auc": 0.9794238683127572,
+      "training_loo_auc_ci_low": 0.9290207373271889,
+      "training_loo_auc_ci_high": 1.0,
+      "ordinal_validation": {
+        "statistic": 0.962059620596206,
+        "possible_pairs": 369,
+        "permutation_p": 4.999750012499375e-05,
+        "null_mean": 0.5002720867208672,
+        "standardized_z": 5.291564562453603,
+        "spearman_rho": 0.8379393371891546,
+        "spearman_p": 1.8321511171750067e-10,
+        "group_n": {
+          "0": 9,
+          "1": 6,
+          "2": 21
+        },
+        "group_medians": {
+          "0": 0.1199728494833757,
+          "1": 0.8661065679528334,
+          "2": 0.9999928993547725
+        },
+        "monotonic_medians": true
+      },
+      "external_transport": [
+        {
+          "dataset": "GSE30528",
+          "n": 22,
+          "auc": 0.9316239316239316,
+          "auc_ci_low": 0.78328125,
+          "auc_ci_high": 1.0,
+          "probability_min": 0.999999999999923,
+          "probability_max": 1.0,
+          "probability_saturated": true
+        },
+        {
+          "dataset": "GSE30529",
+          "n": 22,
+          "auc": 0.6916666666666667,
+          "auc_ci_low": 0.4380036157024793,
+          "auc_ci_high": 0.8941605392156861,
+          "probability_min": 0.9999999999999971,
+          "probability_max": 0.9999999999999998,
+          "probability_saturated": true
+        },
+        {
+          "dataset": "GSE96804",
+          "n": 61,
+          "auc": 0.8621951219512195,
+          "auc_ci_low": 0.7511888674388675,
+          "auc_ci_high": 0.9486359615616581,
+          "probability_min": 0.44058062567852635,
+          "probability_max": 0.99999966035354,
+          "probability_saturated": false
+        }
+      ]
+    }
+  },
+  "B_plasma_association": [
+    {
+      "model": "five_feature",
+      "dataset": "GSE142025",
+      "n": 36,
+      "spearman_rho": 0.8678808178084748,
+      "ci_low": 0.7255138796270635,
+      "ci_high": 0.9254277641177038
+    },
+    {
+      "model": "five_feature",
+      "dataset": "GSE30528",
+      "n": 22,
+      "spearman_rho": 0.5043773146624165,
+      "ci_low": 0.03600900913510088,
+      "ci_high": 0.7996841303837694
+    },
+    {
+      "model": "five_feature",
+      "dataset": "GSE30529",
+      "n": 22,
+      "spearman_rho": 0.3721061547148504,
+      "ci_low": -0.11755018967916765,
+      "ci_high": 0.7579623522856846
+    },
+    {
+      "model": "five_feature",
+      "dataset": "GSE96804",
+      "n": 61,
+      "spearman_rho": 0.6696456901110522,
+      "ci_low": 0.46947580537324135,
+      "ci_high": 0.8075704778116967
+    },
+    {
+      "model": "leave_B_plasma_out",
+      "dataset": "GSE142025",
+      "n": 36,
+      "spearman_rho": 0.7918141466940141,
+      "ci_low": 0.5940726405597608,
+      "ci_high": 0.8848506160701671
+    },
+    {
+      "model": "leave_B_plasma_out",
+      "dataset": "GSE30528",
+      "n": 22,
+      "spearman_rho": 0.46540527131224096,
+      "ci_low": 0.005120517793297496,
+      "ci_high": 0.7737212298207188
+    },
+    {
+      "model": "leave_B_plasma_out",
+      "dataset": "GSE30529",
+      "n": 22,
+      "spearman_rho": 0.06154714850367025,
+      "ci_low": -0.38522738655877603,
+      "ci_high": 0.5065966782748635
+    },
+    {
+      "model": "leave_B_plasma_out",
+      "dataset": "GSE96804",
+      "n": 61,
+      "spearman_rho": 0.6121099947117926,
+      "ci_low": 0.3970811285611207,
+      "ci_high": 0.7664952649411909
+    }
+  ],
+  "coefficient_stability": {
+    "VEGFA_KDR": {
+      "bootstrap_median": -1.356956153300977,
+      "bootstrap_ci_low": -1.6875682524899958,
+      "bootstrap_ci_high": -0.8904678414245603,
+      "same_sign_fraction": 1.0
+    },
+    "EDN1_EDNRA": {
+      "bootstrap_median": -0.01666401044586284,
+      "bootstrap_ci_low": -0.31263803015352676,
+      "bootstrap_ci_high": 0.29758343248523783,
+      "same_sign_fraction": 0.528
+    },
+    "fraction_Myeloid": {
+      "bootstrap_median": -0.09602409240178753,
+      "bootstrap_ci_low": -0.21613557302337452,
+      "bootstrap_ci_high": 0.013308683123509732,
+      "same_sign_fraction": 0.942
+    },
+    "fraction_B_Plasma": {
+      "bootstrap_median": 0.35607839719504275,
+      "bootstrap_ci_low": -0.019165718092982384,
+      "bootstrap_ci_high": 0.7074819155984441,
+      "same_sign_fraction": 0.964
+    },
+    "fraction_T_NK": {
+      "bootstrap_median": -0.2799807248235643,
+      "bootstrap_ci_low": -0.574050700554991,
+      "bootstrap_ci_high": 0.02342675090016944,
+      "same_sign_fraction": 0.968
+    }
+  },
+  "external_probability_policy": "Absolute probabilities were not recalibrated in independent cohorts. Frozen training-scale probabilities saturated at 1 in GSE30528 and GSE30529. External performance is therefore reported as within-cohort rank discrimination.",
+  "interpretation_boundary": "The readout is a cross-sectional progression-associated index. Calibration and decision-curve estimates are exploratory and are reported only for the GSE142025 binary progression label. They do not establish calibration for incident progression, eGFR decline, kidney failure or treatment benefit."
+}

@@ -39,6 +39,7 @@ The processed results needed to inspect the reported analyses are already in `re
 
 ```bash
 python code/upgrade_immune_deconvolution_risk.py
+python code/analyze_progression_readout.py
 python code/run_d9_exploratory_mr.py
 python code/audit_d9_mr_robustness.py
 python code/run_virtual_perturbation.py
@@ -60,6 +61,8 @@ Run scripts from the repository root or from `code/`:
 python code/figure1_evidence_design_v4.py
 python code/figure2_progression_validation_v4.py
 python code/figure3_immune_risk_v4.py
+python code/figure3_progression_readout_v6.py
+python code/figure_ed3_progression_readout_stability_v6.py
 python code/figure3_spatial_direction.py
 python code/figure4_singlecell_direction.py
 python code/figure6_exploratory_triangulation_v4.py
@@ -71,4 +74,4 @@ python code/figure6_database_crossvalidation.py
 
 ## Version
 
-The files in this repository correspond to manuscript release v1.0.14. Commit hash, tag and release metadata provide the exact computational snapshot.
+The files in this repository correspond to manuscript release v1.0.15. Commit hash, tag and release metadata provide the exact computational snapshot.

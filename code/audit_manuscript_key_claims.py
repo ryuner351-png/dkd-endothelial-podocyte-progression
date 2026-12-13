@@ -168,22 +168,122 @@ def main() -> None:
             }
         )
 
-    performance = pd.read_csv(
-        UPGRADE / "bulk_progression_risk_performance.csv"
+    readout_summary = json.loads(
+        (
+            UPGRADE
+            / "progression_readout"
+            / "progression_readout_summary.json"
+        ).read_text(encoding="utf-8")
     )
-    combined = performance[
-        performance["model"].eq("combined_deconvolution")
-    ].set_index("dataset")
+    combined = pd.DataFrame(
+        readout_summary["models"]["five_feature"]["external_transport"]
+    ).set_index("dataset")
     auc_expected = {
-        "GSE30528": 0.944444,
-        "GSE30529": 0.783333,
+        "GSE30528": 0.940171,
+        "GSE30529": 0.825000,
         "GSE96804": 0.863415,
     }
     for dataset, expected in auc_expected.items():
         actual = combined.loc[dataset, "auc"]
         checks.append(
             {
-                "claim": f"{dataset} combined-score AUC",
+                "claim": f"{dataset} progression-readout rank AUC",
+                "actual": actual,
+                "expected": expected,
+                "status": "PASS" if close(actual, expected) else "FAIL",
+            }
+        )
+
+    five_feature = readout_summary["models"]["five_feature"]
+    checks.extend(
+        [
+            {
+                "claim": "progression readout leave-one-out AUC",
+                "actual": five_feature["training_loo_auc"],
+                "expected": 0.971193,
+                "status": "PASS"
+                if close(five_feature["training_loo_auc"], 0.971193)
+                else "FAIL",
+            },
+            {
+                "claim": "progression readout calibration slope and intercept",
+                "actual": [
+                    five_feature["calibration_slope"],
+                    five_feature["calibration_intercept"],
+                ],
+                "expected": [1.032771, 0.045302],
+                "status": "PASS"
+                if close(five_feature["calibration_slope"], 1.032771)
+                and close(five_feature["calibration_intercept"], 0.045302)
+                else "FAIL",
+            },
+            {
+                "claim": "progression readout Brier and expected calibration error",
+                "actual": [
+                    five_feature["brier_score"],
+                    five_feature["expected_calibration_error"],
+                ],
+                "expected": [0.064152, 0.037894],
+                "status": "PASS"
+                if close(five_feature["brier_score"], 0.064152)
+                and close(
+                    five_feature["expected_calibration_error"],
+                    0.037894,
+                )
+                else "FAIL",
+            },
+            {
+                "claim": "progression readout ordinal Spearman and trend P",
+                "actual": [
+                    five_feature["ordinal_validation"]["spearman_rho"],
+                    five_feature["ordinal_validation"]["permutation_p"],
+                ],
+                "expected": [0.821783, "<0.001"],
+                "status": "PASS"
+                if close(
+                    five_feature["ordinal_validation"]["spearman_rho"],
+                    0.821783,
+                )
+                and five_feature["ordinal_validation"]["permutation_p"] < 0.001
+                else "FAIL",
+            },
+            {
+                "claim": "progression readout decision-curve threshold range",
+                "actual": [
+                    five_feature["decision_curve_advantage_threshold_min"],
+                    five_feature["decision_curve_advantage_threshold_max"],
+                ],
+                "expected": [0.05, 0.80],
+                "status": "PASS"
+                if close(
+                    five_feature["decision_curve_advantage_threshold_min"],
+                    0.05,
+                )
+                and close(
+                    five_feature["decision_curve_advantage_threshold_max"],
+                    0.80,
+                )
+                else "FAIL",
+            },
+        ]
+    )
+
+    b_association = pd.DataFrame(
+        readout_summary["B_plasma_association"]
+    )
+    b_no_component = b_association[
+        b_association["model"].eq("leave_B_plasma_out")
+    ].set_index("dataset")
+    for dataset, expected in {
+        "GSE142025": 0.791814,
+        "GSE30528": 0.465405,
+        "GSE30529": 0.061547,
+        "GSE96804": 0.612110,
+    }.items():
+        actual = b_no_component.loc[dataset, "spearman_rho"]
+        checks.append(
+            {
+                "claim": f"{dataset} leave-B/plasma-out association",
                 "actual": actual,
                 "expected": expected,
                 "status": "PASS" if close(actual, expected) else "FAIL",

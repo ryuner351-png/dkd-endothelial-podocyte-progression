@@ -3,15 +3,15 @@
 ## Automated checks
 
 - Word pre-flight and numeric-integrity checks: passed.
-- Key-claim audit: 55/55 checks passed after adding all-non-control meta-analysis, leave-target-out module and 27-metric GSE307817 checks.
-- Reference verification: 50/50 `VERIFIED`.
-- Main PDF: 47 pages and 10 embedded figures.
+- Key-claim audit: 64/64 checks passed, including the progression-readout calibration, ordinal, decision-curve and B/plasma checks.
+- Reference verification: 52/52 `VERIFIED`.
+- Main PDF: 50 pages and 11 embedded figures.
 - Supplementary PDF: 4 pages.
 - Cover letter PDF: 1 page.
-- Displayed DOI strings in the main PDF: 50.
+- Displayed DOI strings in the main PDF: 52.
 - Exact `NaN` tokens: 0.
 - Unicode replacement characters: 0.
-- Stale `v1.0.13` strings in the main manuscript: 0.
+- Stale `v1.0.13` or `v1.0.14` strings in the main manuscript: 0.
 
 ## Re-review-specific checks
 
@@ -33,14 +33,23 @@
 - FGFR3 is now described as statistically unsupported and inconclusive because of sparse instruments, not as proof of no effect.
 - The first Figure 7 citation is the unified `Fig. 7a–d` after Fig. 6d; no premature standalone `Fig. 7a` or `Fig. 7b` citation remains.
 - HGNC and LOO are defined at first body use; software versions, docking seeds and the GSE307817 percentile threshold are explicit.
-- Data availability and Code availability display the complete `v1.0.14` URLs. The PDF contains working hyperlink annotations for the repository once and the release twice.
+- Data availability and Code availability display the complete `v1.0.15` URLs. The PDF contains working hyperlink annotations for the repository once and the release twice.
 - The first-citation order in the rendered PDF is Fig. 5, Fig. 6a-c, Fig. 6d and then Fig. 7a-d.
+- The title and narrative are framework-first rather than VEGFA-first.
+- The progression readout uses nested leave-one-out Platt calibration; external probabilities saturated in GSE30528 and GSE30529 and are reported only as within-cohort rank transport.
+- Calibration metrics are slope 1.03, intercept 0.05, Brier score 0.064 and expected calibration error 0.038.
+- Decision-curve net benefit exceeds treat-all and treat-none across thresholds 0.05–0.80.
+- GSE142025 ordinal validation uses Spearman ρ = 0.82 and a 20,000-permutation trend test.
+- The leave-B/plasma-out analysis distinguishes glomerular B/plasma coupling from its absence in tubulointerstitial GSE30529.
+- Figure 3 and Extended Data Figure 3 passed editable-text, 5-pt glyph-floor, panel-alignment and rendered-collision checks.
 
 ## Manual checks
 
 - Main PDF pages containing Figures 1-8 and Tables 4-6 were rendered and inspected.
 - Tables 5 and 6 were widened after Word generation; the final PDF was re-rendered and checked to prevent identifiers and digits from splitting across lines.
 - Supplementary and cover-letter PDFs were generated from their DOCX sources.
+- The standalone wet-lab handoff PDF is 4 pages and was generated from its DOCX source.
+- Table 6 was inspected after Word export to confirm that compound names, MOL IDs and the execution order remain readable.
 
 ## Author-owned fields
 
