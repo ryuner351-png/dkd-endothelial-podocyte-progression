@@ -3,7 +3,7 @@
 **Project:** Evidence-graded translational framework for diabetic kidney disease progression and the VEGFA–KDR axis  
 **Handoff status:** ready for experimental planning; no experiment has been executed  
 **Receiving team:** glomerular endothelial cell, podocyte and target-engagement laboratory  
-**Source manuscript:** DKD manuscript v5.6 / release v1.0.22
+**Source manuscript:** DKD manuscript v5.6 / release v1.0.23
 
 # 1. Decision objective
 

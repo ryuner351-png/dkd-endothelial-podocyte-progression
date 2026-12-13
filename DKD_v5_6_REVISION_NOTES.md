@@ -2,10 +2,22 @@
 
 ## Version boundary
 
-- Prior archived release: `v1.0.21`.
-- New source: `DKD_manuscript_paper_word_format_v5_6_v1_0_22.md`.
+- Prior archived release: `v1.0.22`.
+- New source: `DKD_manuscript_paper_word_format_v5_6_v1_0_23.md`.
 - New deliverables: matching v5.6 DOCX, PDF, supplementary tables, cover letter, figures and reference-verification reports.
-- GitHub release target: `v1.0.22`; earlier releases remain unchanged.
+- GitHub release target: `v1.0.23`; earlier releases remain unchanged.
+
+## v1.0.23 final editorial consistency
+
+- Expanded ITC at first use in the Additional files section.
+- Replaced legacy `extended analyses` and `progression-score model` with `supplementary analyses` and `progression-associated readout`.
+- Added the calibration-separation limitation to the Discussion.
+- Defined the pair-mean expression scale entering the logistic models.
+- Added Additional file 2: Table S4 to MR source-data statements.
+- Changed `|beta|` to `|β|`.
+- Ordered Fig. 3a before Fig. 3b in first-citation order.
+- Changed Additional file labels to en-dashes and a single PDF upload format.
+- Programmatically verified that *Scutellaria* renders in italic.
 
 ## v1.0.22 final source-data reconciliation
 
@@ -223,6 +235,6 @@ No author identity, ethics approval, wet-lab result or Zenodo identifier was fab
 
 ## Technical-review closure for v1.0.14
 
-- Data availability and Code availability now display the complete `v1.0.22` release URLs, and the same URLs are embedded as clickable PDF hyperlinks.
+- Data availability and Code availability now display the complete `v1.0.23` release URLs, and the same URLs are embedded as clickable PDF hyperlinks.
 - The first Figure 7 body citation is now `Fig. 7a–d`. No standalone `(Fig. 7a)` or `(Fig. 7b)` appears before Fig. 6d, and the first-citation order is Fig. 5, Fig. 6a–c, Fig. 6d, Fig. 7a–d.
 - The visible URL text and PDF annotations were both checked after Word export; line wrapping in the PDF does not remove the displayed address.

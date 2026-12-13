@@ -8,13 +8,13 @@
 - Main PDF: 49 pages and 8 main figures; supplementary figures are separate.
 - Additional file 1 PDF: 3 pages, containing Supplementary Figs. S1-S3.
 - Additional file 2 PDF: 5 pages, containing Supplementary Tables S1-S9.
-- Additional file 3 PDF: 4 pages and records release `v1.0.22`.
+- Additional file 3 PDF: 4 pages and records release `v1.0.23`.
 - Cover letter PDF: 1 page.
 - Displayed DOI strings in the main PDF: 52.
 - Exact `NaN` tokens: 0.
 - Unicode replacement characters: 0.
-- Stale `v1.0.17` through `v1.0.21` strings in the main manuscript: 0.
-- The visible release URLs and clickable PDF annotations both point to `v1.0.22`.
+- Stale `v1.0.17` through `v1.0.22` strings in the main manuscript: 0.
+- The visible release URLs and clickable PDF annotations both point to `v1.0.23`.
 - In-text citations use BMC/Vancouver square brackets.
 - Reference journal titles use NLM abbreviations.
 
@@ -38,7 +38,7 @@
 - FGFR3 is now described as statistically unsupported and inconclusive because of sparse instruments, not as proof of no effect.
 - The first Figure 7 citation is the unified `Fig. 7a–d` after Fig. 6d; no premature standalone `Fig. 7a` or `Fig. 7b` citation remains.
 - HGNC and LOO are defined at first body use; software versions, docking seeds and the GSE307817 percentile threshold are explicit.
-- Data availability and Code availability display the complete `v1.0.22` URLs. The PDF contains working hyperlink annotations for the repository once and the release twice.
+- Data availability and Code availability display the complete `v1.0.23` URLs. The PDF contains working hyperlink annotations for the repository once and the release twice.
 - The first-citation order in the rendered PDF is Fig. 5, Fig. 6a-c, Fig. 6d and then Fig. 7a-d.
 - The title and narrative are framework-first rather than VEGFA-first.
 - The progression readout uses nested leave-one-out Platt calibration; external probabilities saturated in GSE30528 and GSE30529 and are reported only as within-cohort rank transport.
@@ -60,7 +60,7 @@
 - Supplementary and cover-letter PDFs were generated from their DOCX sources.
 - Additional file 1 is 3 pages, Additional file 2 is 5 pages and Additional file 3 is 4 pages; all were generated from their DOCX sources.
 - Table 6 was inspected after Word export to confirm that compound names, MOL IDs and the execution order remain readable.
-- Tables 5, 6 and 7 were inspected at full-page resolution after the final v1.0.22 Word export.
+- Tables 5, 6 and 7 were inspected at full-page resolution after the final v1.0.23 Word export.
 - Table 7 is isolated on its own page and is followed by a page break before Discussion.
 - Paperword format audit: Letter page size, 1-inch margins, Times New Roman 12 pt body, 1.5 line spacing, 18 pt bold title, 14 pt bold first-level headings and no header/footer.
 - Paperword writing audit: Abstract labels are bold while body text is normal; no sentence exceeds 30 words; P-value formatting has no violations.
@@ -70,6 +70,9 @@
 - Calibration slope, intercept, Brier and ECE include 2,000-resample bootstrap intervals.
 - The wide calibration intervals are explained by small-sample bootstrap separation at n = 36.
 - GSE307817 values match Source Data to three decimal places.
+- Additional file formatting uses en-dashes and one PDF format per upload.
+- ITC is expanded at first use.
+- *Scutellaria* italic-font check passed in the rendered PDF.
 
 ## Author-owned fields
 
@@ -77,8 +80,8 @@ Author names, affiliations, CRediT, funding, journal-specific ethics wording and
 
 ## Final artifact verification
 
-- Main Markdown, DOCX and PDF are versioned as `v1.0.22`.
-- Main PDF SHA-256: `cee730d1b91ce55d4ac04e2926cb99fe2693df2b92f3c3c89313200bbea12b45`.
+- Main Markdown, DOCX and PDF are versioned as `v1.0.23`.
+- Main PDF SHA-256: `ad21482b9e9d1d59bad125e3c812c93d4a1ecd5d3224f5653f2ff1b47ceb93bd`.
 - Additional file 1 SHA-256: `73c2095623b5217a995bd5ed96b5d00b6e34e9f2854daa62958d9ac32c4b0361`.
 - Additional file 2 SHA-256: `3a081807d0647dc534d91df23fc54b06ac0dd8bac46fcb7cb45dee2699f687b0`.
-- Additional file 3 SHA-256: `baac85f5476ddb41b7deb9cb66965321db07dd9a03ede9e448b1df61c92afd09`.
+- Additional file 3 SHA-256: `175674977496d72511ac928f1749f05d98fdba4c79ad68399c49a35585717950`.
