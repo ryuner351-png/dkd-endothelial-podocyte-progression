@@ -182,3 +182,9 @@ The supplementary files are now numbered by first main-text citation. Additional
 Six references whose actual author lists exceed six names now show the first six authors followed by `et al.`. A deterministic bootstrap seed now gives the same GSE30529 lower confidence bound in Fig. 3a and Supplementary Fig. S1b. Calibration slope, intercept, Brier score and ECE now have 2,000-resample bootstrap intervals. The intervals are wide and are reported without suggesting clinical precision. The GSE96804 immune-versus-combined result is labelled a boundary finding because its interval nearly touches zero.
 
 Figure 5 now describes directional compatibility rather than conservation. The formula evidence ladder now shows `P→E compatible / Small sample; imprecise`. The panels cite Fig. 3a before 3b, Fig. 8c before 8d, and the methods now disclose NNLS min-max mapping, the 2,000-gene TruncatedSVD input and the unstandardized feature scale entering the logistic training folds.
+
+## 26. Final source-data and panel-level closure
+
+Figure 8 references now match the rendered panels: RMSD and the 2 Å threshold cite Fig. 8a, GIG affinity cites Fig. 8b, pocket contacts cite Fig. 8c and the Top 15 ranking cites Fig. 8d. The text distinguishes Top 15 from Top 20 and from the complete Source Data ranking.
+
+GSE307817 is restored to source precision: `-0.018` (`-0.295` to `+0.245`), `+0.447` (`+0.308` to `+0.571`) and `+0.529` (`+0.347` to `+0.741`). The calibration section now explains that the extreme slope and intercept upper tails arise from small-sample bootstrap separation at n = 36. Abstract, Table 2 and Table 7 state the same limitation. GSE96804 is explicitly labelled an immune-minus-combined boundary result. Additional file 3 is now listed only as a separately uploaded file, and its protocol body has been removed from the main manuscript.

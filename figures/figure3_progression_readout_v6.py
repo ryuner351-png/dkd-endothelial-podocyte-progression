@@ -290,7 +290,7 @@ ax_f.set_xticks(x)
 ax_f.set_xticklabels(cohorts, rotation=25, ha="right", rotation_mode="anchor")
 ax_f.set_ylim(-0.55, 1.0)
 ax_f.set_ylabel("Spearman ρ with B/plasma")
-ax_f.legend(loc="upper right", fontsize=5.2, handlelength=1.0)
+ax_f.legend(loc="lower left", fontsize=5.2, handlelength=1.0)
 ax_f.set_title(
     "Immune-context coupling",
     loc="left",

@@ -2,10 +2,22 @@
 
 ## Version boundary
 
-- Prior archived release: `v1.0.20`.
-- New source: `DKD_manuscript_paper_word_format_v5_6_v1_0_21.md`.
+- Prior archived release: `v1.0.21`.
+- New source: `DKD_manuscript_paper_word_format_v5_6_v1_0_22.md`.
 - New deliverables: matching v5.6 DOCX, PDF, supplementary tables, cover letter, figures and reference-verification reports.
-- GitHub release target: `v1.0.21`; earlier releases remain unchanged.
+- GitHub release target: `v1.0.22`; earlier releases remain unchanged.
+
+## v1.0.22 final source-data reconciliation
+
+- Corrected Figure 8 panel references to 8a for RMSD, 8b for GIG affinity, 8c for contacts and 8d for the Top 15 ranking.
+- Distinguished the Top 15 figure from the Top 20 supplementary table and complete Source Data ranking.
+- Restored GSE307817 values from source data: `-0.018`, `+0.447` and `+0.529` with their exact intervals.
+- Explained the calibration slope and intercept tail behavior as small-sample bootstrap separation at n = 36.
+- Added the same calibration limitation to the Abstract, Table 2 and Table 7.
+- Labelled GSE96804 immune-minus-combined as a boundary difference.
+- Ordered baicalin polar contacts as ASN921 and ARG1049 in the Table 4 note.
+- Replaced the embedded Additional file 3 protocol text with a compact file manifest in the main manuscript.
+- Moved the Fig. 3f legend to the lower-left.
 
 ## v1.0.21 supplementary, figure and reference integrity
 
@@ -211,6 +223,6 @@ No author identity, ethics approval, wet-lab result or Zenodo identifier was fab
 
 ## Technical-review closure for v1.0.14
 
-- Data availability and Code availability now display the complete `v1.0.21` release URLs, and the same URLs are embedded as clickable PDF hyperlinks.
+- Data availability and Code availability now display the complete `v1.0.22` release URLs, and the same URLs are embedded as clickable PDF hyperlinks.
 - The first Figure 7 body citation is now `Fig. 7a–d`. No standalone `(Fig. 7a)` or `(Fig. 7b)` appears before Fig. 6d, and the first-citation order is Fig. 5, Fig. 6a–c, Fig. 6d, Fig. 7a–d.
 - The visible URL text and PDF annotations were both checked after Word export; line wrapping in the PDF does not remove the displayed address.

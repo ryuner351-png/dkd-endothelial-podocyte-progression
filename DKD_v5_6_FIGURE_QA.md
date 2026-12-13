@@ -17,6 +17,8 @@
 - Fig. 5 is titled as directional compatibility, not conservation.
 - The formula evidence ladder now reports `P→E compatible / Small sample; imprecise`.
 - Bulk resources are marked partial for immune state; `Spatial local` was renamed `Spatial localization`.
+- Figure 8 panel citations now run a, b, c, d.
+- Fig. 3f legend moved to the lower-left to avoid the GSE96804 confidence limit.
 
 ## File integrity
 
