@@ -2,10 +2,22 @@
 
 ## Version boundary
 
-- Prior archived release: `v1.0.15`.
+- Prior archived release: `v1.0.16`.
 - New source: `DKD_manuscript_paper_word_format_v5_6.md`.
 - New deliverables: matching v5.6 DOCX, PDF, supplementary tables, cover letter, figures and reference-verification reports.
-- GitHub release target: `v1.0.16`; earlier releases remain unchanged.
+- GitHub release target: `v1.0.17`; earlier releases remain unchanged.
+
+## v1.0.17 Paperword formatting and language audit
+
+- Converted the manuscript to US Letter with 1-inch margins.
+- Removed header/footer page numbers.
+- Verified Times New Roman 12 pt body text, 1.5 spacing, 18 pt bold title and 14 pt bold first-level headings.
+- Restricted Abstract and Keywords bolding to their labels.
+- Reapplied three-line table borders.
+- Reduced main-narrative sentences over 30 words from 19 to 0.
+- Corrected P-value precision and rounded principal readout metrics to the checklist convention.
+- Added two direct Discussion comparisons with prior network-pharmacology and single-cohort DKD transcriptomic studies.
+- Moved the long marker-gene lists and BHD composition into Additional file 2: Tables S6–S7.
 
 ## v1.0.16 JTM formatting and editorial positioning
 
@@ -19,7 +31,7 @@
 
 ## v1.0.16 additional-file conversion
 
-- Replaced all Extended Data naming with Additional file 1: Supplementary Figs. S1–S3, Additional file 2: Supplementary Tables S1–S5 and Additional file 3: Supplementary Protocol S1.
+- Replaced all Extended Data naming with Additional file 1: Supplementary Figs. S1–S3, Additional file 2: Supplementary Tables S1–S7 and Additional file 3: Supplementary Protocol S1.
 - Rebuilt the supplementary table file so the database consensus table is S1 and the prior tables become S2–S5.
 - Created separate Word and PDF packages for the three additional files.
 

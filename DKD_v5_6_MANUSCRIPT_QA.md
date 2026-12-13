@@ -5,13 +5,13 @@
 - Word pre-flight and numeric-integrity checks: passed.
 - Key-claim audit: 64/64 checks passed, including the progression-readout calibration, ordinal, decision-curve and B/plasma checks.
 - Reference verification: 52/52 `VERIFIED`.
-- Main PDF: 50 pages and 11 embedded figures.
+- Main PDF: 51 pages and 11 embedded figures.
 - Supplementary PDF: 4 pages.
 - Cover letter PDF: 1 page.
 - Displayed DOI strings in the main PDF: 52.
 - Exact `NaN` tokens: 0.
 - Unicode replacement characters: 0.
-- Stale `v1.0.13`, `v1.0.14` or `v1.0.15` strings in the main manuscript: 0.
+- Stale `v1.0.13`, `v1.0.14`, `v1.0.15` or `v1.0.16` strings in the main manuscript: 0.
 
 ## Re-review-specific checks
 
@@ -33,7 +33,7 @@
 - FGFR3 is now described as statistically unsupported and inconclusive because of sparse instruments, not as proof of no effect.
 - The first Figure 7 citation is the unified `Fig. 7a–d` after Fig. 6d; no premature standalone `Fig. 7a` or `Fig. 7b` citation remains.
 - HGNC and LOO are defined at first body use; software versions, docking seeds and the GSE307817 percentile threshold are explicit.
-- Data availability and Code availability display the complete `v1.0.16` URLs. The PDF contains working hyperlink annotations for the repository once and the release twice.
+- Data availability and Code availability display the complete `v1.0.17` URLs. The PDF contains working hyperlink annotations for the repository once and the release twice.
 - The first-citation order in the rendered PDF is Fig. 5, Fig. 6a-c, Fig. 6d and then Fig. 7a-d.
 - The title and narrative are framework-first rather than VEGFA-first.
 - The progression readout uses nested leave-one-out Platt calibration; external probabilities saturated in GSE30528 and GSE30529 and are reported only as within-cohort rank transport.
@@ -44,7 +44,7 @@
 - Figure 3 and Supplementary Fig. S3 passed editable-text, 5-pt glyph-floor, panel-alignment and rendered-collision checks.
 - The Abstract is 319 words and opens with DKD progression heterogeneity and translational attrition, not network pharmacology.
 - The title and Cover Letter position the paper as a JTM **Methodology** article in the Disease Biomarkers section.
-- Extended Data terminology is absent from the main manuscript; the additional files are named Additional file 1 (Figs. S1–S3), Additional file 2 (Tables S1–S5) and Additional file 3 (Protocol S1).
+- Extended Data terminology is absent from the main manuscript; the additional files are named Additional file 1 (Figs. S1–S3), Additional file 2 (Tables S1–S7) and Additional file 3 (Protocol S1).
 - VEGFR2 is expanded at first use in the Introduction and abbreviated as KDR (VEGFR2) in Methods.
 
 ## Manual checks
@@ -52,8 +52,10 @@
 - Main PDF pages containing Figures 1-8 and Tables 4-6 were rendered and inspected.
 - Tables 5 and 6 were widened after Word generation; the final PDF was re-rendered and checked to prevent identifiers and digits from splitting across lines.
 - Supplementary and cover-letter PDFs were generated from their DOCX sources.
-- Additional file 1, Additional file 2 and Additional file 3 are each 4 pages; Additional file 3 is the wet-lab handoff and was generated from its DOCX source.
+- Additional file 1 is 4 pages, Additional file 2 is 5 pages and Additional file 3 is 4 pages; Additional file 3 is the wet-lab handoff and was generated from its DOCX source.
 - Table 6 was inspected after Word export to confirm that compound names, MOL IDs and the execution order remain readable.
+- Paperword format audit: Letter page size, 1-inch margins, Times New Roman 12 pt body, 1.5 line spacing, 18 pt bold title, 14 pt bold first-level headings and no header/footer.
+- Paperword writing audit: Abstract labels are bold while body text is normal; no sentence exceeds 30 words; P-value formatting has no violations.
 
 ## Author-owned fields
 

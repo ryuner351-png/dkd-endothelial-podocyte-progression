@@ -6,7 +6,7 @@ This repository contains the reproducible analysis materials for:
 
 Repository URL: https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression
 
-Archived manuscript release: https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression/releases/tag/v1.0.16
+Archived manuscript release: https://github.com/ryuner351-png/dkd-endothelial-podocyte-progression/releases/tag/v1.0.17
 
 ## Study scope
 
@@ -17,7 +17,7 @@ The project integrates:
 - single-cell and single-nucleus directional analysis;
 - single-cell-reference deconvolution;
 - cross-cohort validation of a calibrated, cross-sectional progression-associated readout with ordinal and decision-curve analysis;
-- a JTM/BMC-compatible Additional file package (three separate Word/PDF files);
+- a JTM/BMC-compatible Additional file package (Supplementary Figs. S1–S3, Tables S1–S7 and Protocol S1);
 - exploratory plasma-protein Mendelian randomization;
 - instrument-level MR robustness auditing;
 - communication-level virtual perturbation;

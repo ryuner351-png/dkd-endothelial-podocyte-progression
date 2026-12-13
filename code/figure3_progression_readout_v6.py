@@ -186,7 +186,7 @@ ax_d.text(
     (
         f"Slope {metric['calibration_slope']:.2f}\n"
         f"Intercept {metric['calibration_intercept']:.2f}\n"
-        f"Brier {metric['brier_score']:.3f}; ECE {metric['expected_calibration_error']:.3f}"
+        f"Brier {metric['brier_score']:.2f}; ECE {metric['expected_calibration_error']:.2f}"
     ),
     transform=ax_d.transAxes,
     ha="left",

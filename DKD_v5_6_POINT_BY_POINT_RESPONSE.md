@@ -139,8 +139,14 @@ The Cover Letter identifies the article type as **Methodology** and requests con
 
 ## 18. BMC/JTM additional-file conversion
 
-All Nature-style Extended Data labels were removed. Additional file 1 contains Supplementary Figs. S1–S3; Additional file 2 contains Supplementary Tables S1–S5; Additional file 3 contains Supplementary Protocol S1. The prior supplementary tables were renumbered so that the database consensus table is S1 and the remaining four tables are S2–S5.
+All Nature-style Extended Data labels were removed. Additional file 1 contains Supplementary Figs. S1–S3; Additional file 2 contains Supplementary Tables S1–S7; Additional file 3 contains Supplementary Protocol S1. The prior supplementary tables were renumbered so that the database consensus table is S1 and the remaining six tables are S2–S7.
 
 ## 19. Acronym and clinical-translation polishing
 
 The Abstract no longer includes the docking RMSD. VEGFR2 is expanded in Introduction paragraph 2 and Methods uses KDR (VEGFR2). Four translational keywords were added: Translational Target Prioritization, Biomarker Stratification, Mendelian Randomization and Preclinical Attrition. A two-sentence early-development value statement was added immediately before Limitations.
+
+## 20. Paperword compliance audit
+
+The manuscript was converted to US Letter with 1-inch margins. Header/footer page numbers were removed. Body text uses Times New Roman 12 pt with 1.5 spacing; the title is 18 pt bold and first-level headings are 14 pt bold. Abstract and Keywords labels are bold while their body text is normal. All tables were reapplied as three-line tables.
+
+Long sentences were reduced from 19 to 0 in the main narrative. P-value formatting violations were reduced to 0. Principal readout metrics were rounded to the checklist convention, and long gene lists and BHD composition were moved to Additional file 2: Tables S6–S7. Two direct Discussion comparisons with prior network-pharmacology and single-cohort transcriptomic studies were added.

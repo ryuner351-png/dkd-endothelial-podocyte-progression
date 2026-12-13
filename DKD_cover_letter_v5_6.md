@@ -14,7 +14,7 @@ The primary MR estimator is DerSimonian–Laird random-effects IVW: KDR–eGFR i
 
 The translational value is prospective: the framework allows development teams to remove heterogeneity-driven or ABO-pleiotropic false positives before committing to expensive primary human glomerular co-culture and animal studies, and it prevents ATP-site inhibitor docking from being misread as evidence of receptor activation.
 
-Three additional files are provided: Additional file 1 contains Supplementary Figures S1–S3; Additional file 2 contains Supplementary Tables S1–S5; Additional file 3 contains Supplementary Protocol S1 for the wet-lab handoff.
+Three additional files are provided: Additional file 1 contains Supplementary Figures S1–S3; Additional file 2 contains Supplementary Tables S1–S7; Additional file 3 contains Supplementary Protocol S1 for the wet-lab handoff.
 
 All human datasets are public. The analysis code, processed tables, figure source data, docking results and editable figures are available in the linked repository.
 

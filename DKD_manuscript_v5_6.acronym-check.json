@@ -1,7 +1,7 @@
 {
   "checker": "ars-acronym-check/1.0",
-  "input": "C:\\Users\\yunar\\Documents\\Codex\\2026-12-07\\c-users-yunar-desktop-1204\\outputs\\DKD_manuscript_paper_word_format_v5_6.md",
-  "input_sha256": "c422c20922567e0a51f643668ea3a6889c555e4ee83f91e86e2260e7d2b642dd",
+  "input": "C:\\Users\\yunar\\Documents\\Codex\\2026-12-07\\c-users-yunar-desktop-1204\\outputs\\DKD_manuscript_paper_word_format_v5_6_v1_0_17.md",
+  "input_sha256": "e1e78fa59e49774e2a796692128899f4c786473b6b9f9e9364ff8224dac1e5b1",
   "status": "partial",
   "allowlist": {
     "default": 29,
@@ -20,118 +20,110 @@
       ],
       [
         23,
-        33
+        37
       ],
       [
-        35,
-        35
+        39,
+        39
       ],
       [
-        37,
-        45
+        41,
+        49
       ],
       [
-        47,
-        53
+        51,
+        57
       ],
       [
-        55,
-        67
+        59,
+        71
       ],
       [
-        69,
-        73
-      ],
-      [
-        75,
+        73,
         77
       ],
       [
         79,
-        83
+        81
       ],
       [
-        85,
+        83,
         87
       ],
       [
         89,
-        95
+        91
       ],
       [
-        97,
-        105
+        93,
+        99
       ],
       [
-        107,
-        111
+        101,
+        109
       ],
       [
-        113,
-        136
+        111,
+        115
       ],
       [
-        138,
-        138
+        117,
+        140
       ],
       [
-        140,
-        148
+        142,
+        142
       ],
       [
-        150,
-        162
+        144,
+        152
       ],
       [
-        164,
-        196
+        154,
+        166
       ],
       [
-        198,
-        210
+        168,
+        200
       ],
       [
-        212,
-        226
+        202,
+        214
       ],
       [
-        228,
-        242
+        216,
+        230
       ],
       [
-        244,
-        252
+        232,
+        246
       ],
       [
-        254,
-        262
+        248,
+        256
       ],
       [
-        264,
-        268
+        258,
+        266
       ],
       [
-        270,
-        336
+        268,
+        272
       ],
       [
-        338,
-        362
+        274,
+        340
       ],
       [
-        364,
-        366
+        342,
+        370
       ],
       [
-        368,
-        368
+        372,
+        374
       ],
       [
-        370,
-        372
-      ],
-      [
-        374,
+        376,
         376
       ],
       [
@@ -160,10 +152,10 @@
       ],
       [
         402,
-        406
+        404
       ],
       [
-        408,
+        406,
         408
       ],
       [
@@ -172,19 +164,31 @@
       ],
       [
         416,
-        422
+        416
       ],
       [
-        424,
-        428
+        418,
+        418
       ],
       [
-        430,
-        452
+        420,
+        424
       ],
       [
-        454,
-        473
+        426,
+        432
+      ],
+      [
+        434,
+        438
+      ],
+      [
+        440,
+        462
+      ],
+      [
+        464,
+        483
       ]
     ]
   },
@@ -192,109 +196,109 @@
   "coverage_limits": [
     {
       "scope": "body",
-      "line": 26,
-      "acronym": "VEGFR2",
-      "reason": "unconfirmed_definition"
-    },
-    {
-      "scope": "body",
-      "line": 40,
+      "line": 44,
       "acronym": "GWAS",
       "reason": "unconfirmed_definition"
     },
     {
       "scope": "body",
-      "line": 42,
+      "line": 46,
       "acronym": "DL",
       "reason": "unconfirmed_definition"
     },
     {
       "scope": "body",
-      "line": 50,
+      "line": 54,
       "acronym": "BCa",
       "reason": "unconfirmed_definition"
     },
     {
       "scope": "body",
-      "line": 56,
+      "line": 60,
       "acronym": "NNLS",
       "reason": "unconfirmed_definition"
     },
     {
       "scope": "body",
-      "line": 80,
+      "line": 84,
       "acronym": "IVW",
       "reason": "unconfirmed_definition"
     },
     {
       "scope": "body",
-      "line": 90,
+      "line": 94,
       "acronym": "DFG",
       "reason": "unconfirmed_definition"
     },
     {
       "scope": "body",
-      "line": 90,
+      "line": 94,
       "acronym": "RMSD",
       "reason": "unconfirmed_definition"
     },
     {
       "scope": "body",
-      "line": 167,
+      "line": 94,
+      "acronym": "VEGFR2",
+      "reason": "unconfirmed_definition"
+    },
+    {
+      "scope": "body",
+      "line": 171,
       "acronym": "LOO",
       "reason": "unconfirmed_definition"
     },
     {
       "scope": "body",
-      "line": 203,
+      "line": 207,
       "acronym": "FFPE",
       "reason": "unconfirmed_definition"
     },
     {
       "scope": "body",
-      "line": 217,
+      "line": 221,
       "acronym": "NM03",
       "reason": "unconfirmed_definition"
     },
     {
       "scope": "body",
-      "line": 361,
+      "line": 369,
       "acronym": "CETSA",
       "reason": "unconfirmed_definition"
     },
     {
       "scope": "body",
-      "line": 361,
+      "line": 369,
       "acronym": "RNAi",
       "reason": "unconfirmed_definition"
     },
     {
       "scope": "body",
-      "line": 383,
+      "line": 391,
       "acronym": "CRediT",
       "reason": "unconfirmed_definition"
     },
     {
       "scope": "body",
-      "line": 461,
+      "line": 471,
       "acronym": "sgRNA",
       "reason": "unconfirmed_definition"
     },
     {
       "scope": "body",
-      "line": 461,
+      "line": 471,
       "acronym": "siRNA",
       "reason": "unconfirmed_definition"
     },
     {
       "scope": "body",
-      "line": 465,
+      "line": 475,
       "acronym": "TEER",
       "reason": "unconfirmed_definition"
     },
     {
       "scope": "body",
-      "line": 467,
+      "line": 477,
       "acronym": "DMSO",
       "reason": "unconfirmed_definition"
     }
@@ -304,17 +308,9 @@
       "scope": "body",
       "line": 14,
       "rule": "undefined",
-      "acronym": "BHD",
-      "expansion": null,
-      "occurrences": 8
-    },
-    {
-      "scope": "body",
-      "line": 14,
-      "rule": "undefined",
       "acronym": "KDR",
       "expansion": null,
-      "occurrences": 89
+      "occurrences": 88
     },
     {
       "scope": "body",
@@ -322,7 +318,15 @@
       "rule": "undefined",
       "acronym": "ABO",
       "expansion": null,
-      "occurrences": 14
+      "occurrences": 15
+    },
+    {
+      "scope": "body",
+      "line": 16,
+      "rule": "undefined",
+      "acronym": "ATP",
+      "expansion": null,
+      "occurrences": 8
     },
     {
       "scope": "body",
@@ -346,19 +350,27 @@
       "rule": "defined_again",
       "acronym": "DKD",
       "expansion": "Diabetic kidney disease",
-      "occurrences": 42
+      "occurrences": 43
     },
     {
       "scope": "body",
-      "line": 26,
+      "line": 30,
       "rule": "undefined",
       "acronym": "FLT1",
       "expansion": null,
-      "occurrences": 16
+      "occurrences": 14
     },
     {
       "scope": "body",
-      "line": 38,
+      "line": 34,
+      "rule": "undefined",
+      "acronym": "BHD",
+      "expansion": null,
+      "occurrences": 8
+    },
+    {
+      "scope": "body",
+      "line": 42,
       "rule": "undefined",
       "acronym": "GPL571",
       "expansion": null,
@@ -366,7 +378,15 @@
     },
     {
       "scope": "body",
-      "line": 40,
+      "line": 44,
+      "rule": "undefined",
+      "acronym": "CKD",
+      "expansion": null,
+      "occurrences": 15
+    },
+    {
+      "scope": "body",
+      "line": 44,
       "rule": "undefined",
       "acronym": "CKDGen",
       "expansion": null,
@@ -374,7 +394,7 @@
     },
     {
       "scope": "body",
-      "line": 40,
+      "line": 44,
       "rule": "undefined",
       "acronym": "ETCM",
       "expansion": null,
@@ -382,7 +402,7 @@
     },
     {
       "scope": "body",
-      "line": 40,
+      "line": 44,
       "rule": "undefined",
       "acronym": "FGF1",
       "expansion": null,
@@ -390,7 +410,7 @@
     },
     {
       "scope": "body",
-      "line": 40,
+      "line": 44,
       "rule": "undefined",
       "acronym": "FGFR3",
       "expansion": null,
@@ -398,7 +418,7 @@
     },
     {
       "scope": "body",
-      "line": 40,
+      "line": 44,
       "rule": "undefined",
       "acronym": "HERB",
       "expansion": null,
@@ -406,7 +426,7 @@
     },
     {
       "scope": "body",
-      "line": 40,
+      "line": 44,
       "rule": "undefined",
       "acronym": "ID",
       "expansion": null,
@@ -414,7 +434,7 @@
     },
     {
       "scope": "body",
-      "line": 40,
+      "line": 44,
       "rule": "undefined",
       "acronym": "TCMSP",
       "expansion": null,
@@ -422,207 +442,39 @@
     },
     {
       "scope": "body",
-      "line": 40,
-      "rule": "defined_again",
-      "acronym": "eGFR",
-      "expansion": "estimated glomerular filtration rate",
-      "occurrences": 41
-    },
-    {
-      "scope": "body",
-      "line": 50,
+      "line": 54,
       "rule": "undefined",
       "acronym": "EMCN",
-      "expansion": null,
-      "occurrences": 7
-    },
-    {
-      "scope": "body",
-      "line": 50,
-      "rule": "undefined",
-      "acronym": "PECAM1",
-      "expansion": null,
-      "occurrences": 8
-    },
-    {
-      "scope": "body",
-      "line": 50,
-      "rule": "undefined",
-      "acronym": "PODXL",
-      "expansion": null,
-      "occurrences": 4
-    },
-    {
-      "scope": "body",
-      "line": 50,
-      "rule": "undefined",
-      "acronym": "WT1",
-      "expansion": null,
-      "occurrences": 6
-    },
-    {
-      "scope": "body",
-      "line": 56,
-      "rule": "undefined",
-      "acronym": "ACTA2",
-      "expansion": null,
-      "occurrences": 2
-    },
-    {
-      "scope": "body",
-      "line": 56,
-      "rule": "undefined",
-      "acronym": "AQP2",
-      "expansion": null,
-      "occurrences": 2
-    },
-    {
-      "scope": "body",
-      "line": 56,
-      "rule": "undefined",
-      "acronym": "CD14",
-      "expansion": null,
-      "occurrences": 2
-    },
-    {
-      "scope": "body",
-      "line": 56,
-      "rule": "undefined",
-      "acronym": "CD3E",
-      "expansion": null,
-      "occurrences": 2
-    },
-    {
-      "scope": "body",
-      "line": 56,
-      "rule": "undefined",
-      "acronym": "COL1A1",
-      "expansion": null,
-      "occurrences": 2
-    },
-    {
-      "scope": "body",
-      "line": 56,
-      "rule": "undefined",
-      "acronym": "COL3A1",
-      "expansion": null,
-      "occurrences": 2
-    },
-    {
-      "scope": "body",
-      "line": 56,
-      "rule": "undefined",
-      "acronym": "CUBN",
-      "expansion": null,
-      "occurrences": 2
-    },
-    {
-      "scope": "body",
-      "line": 56,
-      "rule": "undefined",
-      "acronym": "DCN",
-      "expansion": null,
-      "occurrences": 2
-    },
-    {
-      "scope": "body",
-      "line": 56,
-      "rule": "undefined",
-      "acronym": "EGF",
-      "expansion": null,
-      "occurrences": 2
-    },
-    {
-      "scope": "body",
-      "line": 56,
-      "rule": "undefined",
-      "acronym": "EGFL7",
       "expansion": null,
       "occurrences": 5
     },
     {
       "scope": "body",
-      "line": 56,
+      "line": 54,
       "rule": "undefined",
-      "acronym": "GNLY",
+      "acronym": "PECAM1",
+      "expansion": null,
+      "occurrences": 6
+    },
+    {
+      "scope": "body",
+      "line": 54,
+      "rule": "undefined",
+      "acronym": "PODXL",
       "expansion": null,
       "occurrences": 2
     },
     {
       "scope": "body",
-      "line": 56,
+      "line": 54,
       "rule": "undefined",
-      "acronym": "GPX3",
+      "acronym": "WT1",
       "expansion": null,
-      "occurrences": 2
+      "occurrences": 4
     },
     {
       "scope": "body",
-      "line": 56,
-      "rule": "undefined",
-      "acronym": "ITGA8",
-      "expansion": null,
-      "occurrences": 2
-    },
-    {
-      "scope": "body",
-      "line": 56,
-      "rule": "undefined",
-      "acronym": "JCHAIN",
-      "expansion": null,
-      "occurrences": 2
-    },
-    {
-      "scope": "body",
-      "line": 56,
-      "rule": "undefined",
-      "acronym": "KLRD1",
-      "expansion": null,
-      "occurrences": 2
-    },
-    {
-      "scope": "body",
-      "line": 56,
-      "rule": "undefined",
-      "acronym": "KRT7",
-      "expansion": null,
-      "occurrences": 2
-    },
-    {
-      "scope": "body",
-      "line": 56,
-      "rule": "undefined",
-      "acronym": "LRP2",
-      "expansion": null,
-      "occurrences": 2
-    },
-    {
-      "scope": "body",
-      "line": 56,
-      "rule": "undefined",
-      "acronym": "LUM",
-      "expansion": null,
-      "occurrences": 2
-    },
-    {
-      "scope": "body",
-      "line": 56,
-      "rule": "undefined",
-      "acronym": "LYZ",
-      "expansion": null,
-      "occurrences": 2
-    },
-    {
-      "scope": "body",
-      "line": 56,
-      "rule": "undefined",
-      "acronym": "MS4A1",
-      "expansion": null,
-      "occurrences": 2
-    },
-    {
-      "scope": "body",
-      "line": 56,
+      "line": 60,
       "rule": "undefined",
       "acronym": "NK",
       "expansion": null,
@@ -630,63 +482,7 @@
     },
     {
       "scope": "body",
-      "line": 56,
-      "rule": "undefined",
-      "acronym": "NKG7",
-      "expansion": null,
-      "occurrences": 2
-    },
-    {
-      "scope": "body",
-      "line": 56,
-      "rule": "undefined",
-      "acronym": "PDGFRB",
-      "expansion": null,
-      "occurrences": 2
-    },
-    {
-      "scope": "body",
-      "line": 56,
-      "rule": "undefined",
-      "acronym": "PLA2R1",
-      "expansion": null,
-      "occurrences": 3
-    },
-    {
-      "scope": "body",
-      "line": 56,
-      "rule": "undefined",
-      "acronym": "PTPRC",
-      "expansion": null,
-      "occurrences": 2
-    },
-    {
-      "scope": "body",
-      "line": 56,
-      "rule": "undefined",
-      "acronym": "SCNN1G",
-      "expansion": null,
-      "occurrences": 2
-    },
-    {
-      "scope": "body",
-      "line": 56,
-      "rule": "undefined",
-      "acronym": "TAGLN",
-      "expansion": null,
-      "occurrences": 2
-    },
-    {
-      "scope": "body",
-      "line": 56,
-      "rule": "undefined",
-      "acronym": "UMOD",
-      "expansion": null,
-      "occurrences": 2
-    },
-    {
-      "scope": "body",
-      "line": 58,
+      "line": 62,
       "rule": "undefined",
       "acronym": "EDN1",
       "expansion": null,
@@ -694,7 +490,7 @@
     },
     {
       "scope": "body",
-      "line": 58,
+      "line": 62,
       "rule": "undefined",
       "acronym": "EDNRA",
       "expansion": null,
@@ -702,7 +498,7 @@
     },
     {
       "scope": "body",
-      "line": 62,
+      "line": 66,
       "rule": "undefined",
       "acronym": "AUC",
       "expansion": null,
@@ -710,7 +506,7 @@
     },
     {
       "scope": "body",
-      "line": 76,
+      "line": 80,
       "rule": "undefined",
       "acronym": "PLXNA2",
       "expansion": null,
@@ -718,7 +514,7 @@
     },
     {
       "scope": "body",
-      "line": 80,
+      "line": 84,
       "rule": "undefined",
       "acronym": "PPP",
       "expansion": null,
@@ -726,7 +522,7 @@
     },
     {
       "scope": "body",
-      "line": 80,
+      "line": 84,
       "rule": "undefined",
       "acronym": "UKB",
       "expansion": null,
@@ -734,7 +530,7 @@
     },
     {
       "scope": "body",
-      "line": 82,
+      "line": 86,
       "rule": "undefined",
       "acronym": "GRCh37",
       "expansion": null,
@@ -744,13 +540,21 @@
       "scope": "body",
       "line": 90,
       "rule": "undefined",
+      "acronym": "EGFL7",
+      "expansion": null,
+      "occurrences": 3
+    },
+    {
+      "scope": "body",
+      "line": 94,
+      "rule": "undefined",
       "acronym": "GIG",
       "expansion": null,
       "occurrences": 9
     },
     {
       "scope": "body",
-      "line": 90,
+      "line": 94,
       "rule": "undefined",
       "acronym": "PDBQT",
       "expansion": null,
@@ -758,7 +562,7 @@
     },
     {
       "scope": "body",
-      "line": 90,
+      "line": 94,
       "rule": "undefined",
       "acronym": "RDKit",
       "expansion": null,
@@ -766,15 +570,7 @@
     },
     {
       "scope": "body",
-      "line": 92,
-      "rule": "undefined",
-      "acronym": "ATP",
-      "expansion": null,
-      "occurrences": 6
-    },
-    {
-      "scope": "body",
-      "line": 92,
+      "line": 96,
       "rule": "undefined",
       "acronym": "GLU883",
       "expansion": null,
@@ -782,7 +578,7 @@
     },
     {
       "scope": "body",
-      "line": 92,
+      "line": 96,
       "rule": "undefined",
       "acronym": "MM",
       "expansion": null,
@@ -790,7 +586,7 @@
     },
     {
       "scope": "body",
-      "line": 92,
+      "line": 96,
       "rule": "undefined",
       "acronym": "PBSA",
       "expansion": null,
@@ -798,7 +594,7 @@
     },
     {
       "scope": "body",
-      "line": 108,
+      "line": 112,
       "rule": "undefined",
       "acronym": "TGFB1",
       "expansion": null,
@@ -806,7 +602,7 @@
     },
     {
       "scope": "body",
-      "line": 110,
+      "line": 114,
       "rule": "undefined",
       "acronym": "DGIdb",
       "expansion": null,
@@ -814,7 +610,7 @@
     },
     {
       "scope": "body",
-      "line": 110,
+      "line": 114,
       "rule": "undefined",
       "acronym": "MSigDB",
       "expansion": null,
@@ -822,7 +618,7 @@
     },
     {
       "scope": "body",
-      "line": 110,
+      "line": 114,
       "rule": "undefined",
       "acronym": "STRING",
       "expansion": null,
@@ -830,7 +626,7 @@
     },
     {
       "scope": "body",
-      "line": 110,
+      "line": 114,
       "rule": "undefined",
       "acronym": "scRNA",
       "expansion": null,
@@ -838,7 +634,7 @@
     },
     {
       "scope": "body",
-      "line": 207,
+      "line": 211,
       "rule": "undefined",
       "acronym": "NS",
       "expansion": null,
@@ -846,7 +642,15 @@
     },
     {
       "scope": "body",
-      "line": 257,
+      "line": 221,
+      "rule": "undefined",
+      "acronym": "PLA2R1",
+      "expansion": null,
+      "occurrences": 1
+    },
+    {
+      "scope": "body",
+      "line": 261,
       "rule": "undefined",
       "acronym": "GLU915",
       "expansion": null,
@@ -854,7 +658,7 @@
     },
     {
       "scope": "body",
-      "line": 257,
+      "line": 261,
       "rule": "undefined",
       "acronym": "PHE916",
       "expansion": null,
@@ -862,7 +666,7 @@
     },
     {
       "scope": "body",
-      "line": 261,
+      "line": 265,
       "rule": "undefined",
       "acronym": "BAI",
       "expansion": null,
@@ -870,7 +674,7 @@
     },
     {
       "scope": "body",
-      "line": 261,
+      "line": 265,
       "rule": "undefined",
       "acronym": "BCL",
       "expansion": null,
@@ -878,7 +682,7 @@
     },
     {
       "scope": "body",
-      "line": 261,
+      "line": 265,
       "rule": "undefined",
       "acronym": "KAE",
       "expansion": null,
@@ -886,7 +690,7 @@
     },
     {
       "scope": "body",
-      "line": 261,
+      "line": 265,
       "rule": "undefined",
       "acronym": "LUT",
       "expansion": null,
@@ -894,7 +698,7 @@
     },
     {
       "scope": "body",
-      "line": 261,
+      "line": 265,
       "rule": "undefined",
       "acronym": "PAE",
       "expansion": null,
@@ -902,7 +706,7 @@
     },
     {
       "scope": "body",
-      "line": 261,
+      "line": 265,
       "rule": "undefined",
       "acronym": "QUE",
       "expansion": null,
@@ -910,7 +714,7 @@
     },
     {
       "scope": "body",
-      "line": 307,
+      "line": 311,
       "rule": "undefined",
       "acronym": "ASN921",
       "expansion": null,
@@ -918,7 +722,7 @@
     },
     {
       "scope": "body",
-      "line": 335,
+      "line": 339,
       "rule": "undefined",
       "acronym": "HBD",
       "expansion": null,
@@ -926,7 +730,7 @@
     },
     {
       "scope": "body",
-      "line": 335,
+      "line": 339,
       "rule": "undefined",
       "acronym": "MOL",
       "expansion": null,
@@ -934,7 +738,7 @@
     },
     {
       "scope": "body",
-      "line": 335,
+      "line": 339,
       "rule": "undefined",
       "acronym": "MW",
       "expansion": null,
@@ -942,7 +746,7 @@
     },
     {
       "scope": "body",
-      "line": 335,
+      "line": 339,
       "rule": "undefined",
       "acronym": "RotB",
       "expansion": null,
@@ -950,7 +754,7 @@
     },
     {
       "scope": "body",
-      "line": 391,
+      "line": 399,
       "rule": "undefined",
       "acronym": "OpenAI",
       "expansion": null,
@@ -958,7 +762,7 @@
     },
     {
       "scope": "body",
-      "line": 459,
+      "line": 469,
       "rule": "undefined",
       "acronym": "CDH5",
       "expansion": null,
@@ -966,7 +770,7 @@
     },
     {
       "scope": "body",
-      "line": 459,
+      "line": 469,
       "rule": "undefined",
       "acronym": "SYNPO",
       "expansion": null,
@@ -974,7 +778,7 @@
     },
     {
       "scope": "body",
-      "line": 459,
+      "line": 469,
       "rule": "undefined",
       "acronym": "VE",
       "expansion": null,
@@ -982,7 +786,7 @@
     },
     {
       "scope": "body",
-      "line": 459,
+      "line": 469,
       "rule": "undefined",
       "acronym": "VWF",
       "expansion": null,
@@ -990,7 +794,7 @@
     },
     {
       "scope": "body",
-      "line": 465,
+      "line": 475,
       "rule": "undefined",
       "acronym": "AKT",
       "expansion": null,
@@ -998,7 +802,7 @@
     },
     {
       "scope": "body",
-      "line": 465,
+      "line": 475,
       "rule": "undefined",
       "acronym": "CCL2",
       "expansion": null,
@@ -1006,7 +810,7 @@
     },
     {
       "scope": "body",
-      "line": 465,
+      "line": 475,
       "rule": "undefined",
       "acronym": "ICAM1",
       "expansion": null,
@@ -1014,7 +818,7 @@
     },
     {
       "scope": "body",
-      "line": 465,
+      "line": 475,
       "rule": "undefined",
       "acronym": "IL6",
       "expansion": null,
@@ -1022,7 +826,7 @@
     },
     {
       "scope": "body",
-      "line": 465,
+      "line": 475,
       "rule": "undefined",
       "acronym": "VCAM1",
       "expansion": null,
@@ -1030,7 +834,7 @@
     },
     {
       "scope": "body",
-      "line": 465,
+      "line": 475,
       "rule": "undefined",
       "acronym": "pKDR",
       "expansion": null,
